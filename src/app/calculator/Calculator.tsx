@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import GameImage from "@/components/GameImage";
@@ -431,10 +432,10 @@ export default function Calculator({ agents, agent, wEngines, discs, mechanics, 
                     const alts = (t.alternatives?.[slot] ?? []).map((a) => agents.find((x) => x.id === a)?.nameKo ?? a);
                     return (
                       <div key={slot} className="flex w-24 flex-col items-center gap-1.5 text-center">
-                        <a href={`/calculator?agent=${id}`} className="flex flex-col items-center gap-1.5 hover:text-accent">
+                        <Link href={`/calculator/${id}`} className="flex flex-col items-center gap-1.5 hover:text-accent">
                           <GameImage path={m?.icon} alt={m?.nameKo ?? id} label={m?.nameKo ?? id} size={56} round color={m ? ATTRIBUTE_COLOR[m.attribute] : undefined} />
                           <span className={`text-sm ${id === agent.id ? "font-bold text-accent" : ""}`}>{m?.nameKo ?? id}</span>
-                        </a>
+                        </Link>
                         {alts.length > 0 && <span className="text-[11px] leading-snug text-subtle">대체: {alts.join(", ")}</span>}
                       </div>
                     );

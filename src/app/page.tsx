@@ -14,7 +14,7 @@ export default function Home() {
       <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         {agents.map((a) => (
           <li key={a.id}>
-            <Link href={`/calculator?agent=${a.id}`}
+            <Link href={`/calculator/${a.id}`}
               className="group flex items-center gap-3 rounded-2xl border border-line bg-surface p-4 transition hover:-translate-y-0.5 hover:border-accent/60 hover:bg-raised">
               <GameImage path={a.icon} alt={a.nameKo} label={a.nameKo} size={52} round color={ATTRIBUTE_COLOR[a.attribute]} />
               <span className="min-w-0">

@@ -42,7 +42,10 @@ export function readSavedList(): SavedBuild[] {
   }
 }
 
-export const buildUrl = (b: Build) => `/calculator?agent=${encodeURIComponent(b.agent)}&b=${encodeURIComponent(JSON.stringify(b))}`;
+/** Path for router.push (Next adds basePath itself). */
+export const buildUrl = (b: Build) => `/calculator/${encodeURIComponent(b.agent)}/?b=${encodeURIComponent(JSON.stringify(b))}`;
+// The raw History API doesn't know about basePath (e.g. "/zzz-guide" on GitHub Pages).
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 /** URL `b` wins over localStorage; anything unparsable falls back to defaults. */
 export function readSavedBuild(): Build {
@@ -57,7 +60,7 @@ export function readSavedBuild(): Build {
 }
 
 export function saveBuild(b: Build) {
-  window.history.replaceState(null, "", buildUrl(b));
+  window.history.replaceState(null, "", BASE + buildUrl(b));
   try {
     localStorage.setItem(KEY, JSON.stringify(b));
   } catch {
