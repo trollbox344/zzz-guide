@@ -1,0 +1,5975 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-swiftedge",
+      "type": "basic",
+      "name": "Basic Attack: Swiftedge",
+      "description": "Press to activate:\nLaunches up to four forward slashes, dealing Physical DMG.\nCan be chained into Dash Attack: Phantasm Dash after the 4th hit.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.4,
+              "dazePct": 26.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 244.1,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 124.6,
+              "dazePct": 35.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 368,
+              "dazePct": 107.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.7,
+              "dazePct": 27.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 266.3,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 136,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 401.5,
+              "dazePct": 112.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 94,
+              "dazePct": 29.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 288.5,
+              "dazePct": 84.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147.4,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 435,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 101.3,
+              "dazePct": 30.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 310.7,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 158.8,
+              "dazePct": 40.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 468.5,
+              "dazePct": 122,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 108.6,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 332.9,
+              "dazePct": 91.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 170.2,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 502,
+              "dazePct": 126.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 115.9,
+              "dazePct": 33,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 355.1,
+              "dazePct": 95.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 181.6,
+              "dazePct": 43.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 535.5,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 123.2,
+              "dazePct": 34.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 377.3,
+              "dazePct": 99.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 193,
+              "dazePct": 45.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 569,
+              "dazePct": 136.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 130.5,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 399.5,
+              "dazePct": 102.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 204.4,
+              "dazePct": 47.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 602.5,
+              "dazePct": 141.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 137.8,
+              "dazePct": 36.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 421.7,
+              "dazePct": 106.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 215.8,
+              "dazePct": 49,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 636,
+              "dazePct": 146.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 145.1,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 443.9,
+              "dazePct": 109.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 227.2,
+              "dazePct": 50.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 669.5,
+              "dazePct": 151.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 152.4,
+              "dazePct": 39.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 466.1,
+              "dazePct": 113.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 238.6,
+              "dazePct": 52.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 703,
+              "dazePct": 156.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 159.7,
+              "dazePct": 40.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 488.3,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 250,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 736.5,
+              "dazePct": 161.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 167,
+              "dazePct": 42.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 510.5,
+              "dazePct": 120.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 261.4,
+              "dazePct": 55.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 770,
+              "dazePct": 166.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 174.3,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 532.7,
+              "dazePct": 124.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 272.8,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 803.5,
+              "dazePct": 171,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 181.6,
+              "dazePct": 44.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 554.9,
+              "dazePct": 127.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 284.2,
+              "dazePct": 59.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 837,
+              "dazePct": 175.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 188.9,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 577.1,
+              "dazePct": 131.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 295.6,
+              "dazePct": 60.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 870.5,
+              "dazePct": 180.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-cloudstream-sword-will",
+      "type": "basic",
+      "name": "Basic Attack: Cloudstream Sword Will",
+      "description": "Hold to activate:\nLaunches a flurry of blade shockwaves, dealing Physical DMG. Hold to extend the attack.\nAnti-Interrupt Level is increased during this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 16.6,
+              "dazePct": 5.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 18.2,
+              "dazePct": 5.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 19.7,
+              "dazePct": 5.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 21.3,
+              "dazePct": 6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 22.8,
+              "dazePct": 6.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 24.3,
+              "dazePct": 6.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 25.8,
+              "dazePct": 6.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 27.4,
+              "dazePct": 6.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 28.9,
+              "dazePct": 7.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 30.4,
+              "dazePct": 7.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 32,
+              "dazePct": 7.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 33.5,
+              "dazePct": 7.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 35,
+              "dazePct": 8.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 36.5,
+              "dazePct": 8.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 38.1,
+              "dazePct": 8.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Individual Blade Energy",
+              "dmgPct": 39.6,
+              "dazePct": 8.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-enlightened-mind-splitting-currents",
+      "type": "basic",
+      "name": "Basic Attack: Enlightened Mind - Splitting Currents",
+      "description": "While in the Enlightened Mind state and on the ground, press to activate:\nPerforms up to three forward slashes, dealing Physical DMG.\nIf struck by an enemy attack during the 3rd hit, triggers a block, negating that instance of DMG.\nIf she possesses Qingming Sword Force, the 3rd hit is replaced with Basic Attack: Enlightened Mind - Skyward Ascent.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 112.6,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 155.9,
+              "dazePct": 49.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 216.6,
+              "dazePct": 68.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 122.9,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 170.1,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 236.3,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 133.2,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 184.3,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 256,
+              "dazePct": 75.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 143.5,
+              "dazePct": 40.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 198.5,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 275.7,
+              "dazePct": 78.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 153.8,
+              "dazePct": 42.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 212.7,
+              "dazePct": 58.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 295.4,
+              "dazePct": 81.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 164.1,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 226.9,
+              "dazePct": 61,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 315.1,
+              "dazePct": 84.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 174.4,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 241.1,
+              "dazePct": 63.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 334.8,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 184.7,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 255.3,
+              "dazePct": 65.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 354.5,
+              "dazePct": 91.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 195,
+              "dazePct": 49.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 269.5,
+              "dazePct": 67.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 374.2,
+              "dazePct": 94.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 205.3,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 283.7,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 393.9,
+              "dazePct": 97.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 215.6,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 297.9,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 413.6,
+              "dazePct": 100.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 225.9,
+              "dazePct": 54.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 312.1,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 433.3,
+              "dazePct": 104,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 236.2,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 326.3,
+              "dazePct": 77.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 453,
+              "dazePct": 107.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 246.5,
+              "dazePct": 57.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 340.5,
+              "dazePct": 79.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 472.7,
+              "dazePct": 110.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 256.8,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 354.7,
+              "dazePct": 81.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 492.4,
+              "dazePct": 113.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 267.1,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 368.9,
+              "dazePct": 84,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 512.1,
+              "dazePct": 116.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-enlightened-mind-skyward-ascent",
+      "type": "basic",
+      "name": "Basic Attack: Enlightened Mind - Skyward Ascent",
+      "description": "While in the Enlightened Mind state and with Qingming Sword Force, after the 2nd hit of Basic Attack: Enlightened Mind - Splitting Currents, press to activate:\nLaunches a swift rising attack, dealing Physical DMG and entering an airborne state.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.3,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.6,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115.9,
+              "dazePct": 40.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.2,
+              "dazePct": 42.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.5,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.8,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.1,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.4,
+              "dazePct": 49.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.7,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 174,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 182.3,
+              "dazePct": 54.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190.6,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 198.9,
+              "dazePct": 57.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 207.2,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.5,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-enlightened-mind-sunderlight-maximum",
+      "type": "basic",
+      "name": "Basic Attack: Enlightened Mind - Sunderlight Maximum",
+      "description": "After activating Basic Attack: Enlightened Mind - Sunderlight Annihilation, and with Qingming Sword Force, press to activate:\nLaunches a wide sweeping slash forward, dealing massive Physical DMG. On hit, 1 point of Qingming Sword Force is consumed.\nIf struck by an enemy during the skill, triggers a block, negating that instance of DMG and increasing the skill's Interrupt Level.\nAfter using this skill and with Qingming Sword Force, press to consume 1 point of Qingming Sword Force and launch a hit of EX Special Attack: Enlightened Mind - Soaring Light. This skill is automatically followed up with Basic Attack: Enlightened Mind - Skyward Ascent, and Ye Shunguang enters an airborne state.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 604.8,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 659.8,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 714.8,
+              "dazePct": 84,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 769.8,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 824.8,
+              "dazePct": 91,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 879.8,
+              "dazePct": 94.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 934.8,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 989.8,
+              "dazePct": 101.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1044.8,
+              "dazePct": 105,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1099.8,
+              "dazePct": 108.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1154.8,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1209.8,
+              "dazePct": 115.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1264.8,
+              "dazePct": 119,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1319.8,
+              "dazePct": 122.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1374.8,
+              "dazePct": 126,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1429.8,
+              "dazePct": 129.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-enlightened-mind-sunderlight",
+      "type": "basic",
+      "name": "Basic Attack: Enlightened Mind - Sunderlight",
+      "description": "In the Enlightened Mind state, and while airborne, press to activate:\nLaunches up to two downward slashes in front, dealing Physical DMG.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nPress or to follow up with Basic Attack: Enlightened Mind - Sunderlight Annihilation.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 120.7,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 156.5,
+              "dazePct": 44,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 131.7,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 170.8,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 142.7,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 185.1,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 153.7,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 199.4,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 164.7,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 213.7,
+              "dazePct": 52,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 175.7,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 228,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 186.7,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 242.3,
+              "dazePct": 56,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 197.7,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 256.6,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 208.7,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 270.9,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 219.7,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 285.2,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 230.7,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 299.5,
+              "dazePct": 64,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 241.7,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 313.8,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 252.7,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 328.1,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 263.7,
+              "dazePct": 54.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 342.4,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 274.7,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 356.7,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 285.7,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 371,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-enlightened-mind-sunderlight-annihilation",
+      "type": "basic",
+      "name": "Basic Attack: Enlightened Mind - Sunderlight Annihilation",
+      "description": "After the 2nd hit of Basic Attack: Enlightened Mind - Sunderlight, press to activate:\nPerforms a falling attack in front, entering a grounded state, and dealing Physical DMG.\nWhen launching this skill with 2 or more points of Qingming Sword Force, Ye Shunguang will perform a downward falling strike across a large area in front instead, dealing massive Physical DMG. On hit, 2 points of Qingming Sword Force are consumed, granting the Culmination effect. After using this skill, if Ye Shunguang possesses Qingming Sword Force, press to consume 1 point of Qingming Sword Force and launch a hit of EX Special Attack: Enlightened Mind - Soaring Light, which can be quickly followed up with Basic Attack: Enlightened Mind - Sunderlight Maximum.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nDuring this skill, if attacked by enemies, triggers a block, negating that instance of DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 891.2,
+              "dazePct": 57.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 159.9,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 972.3,
+              "dazePct": 60.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 174.5,
+              "dazePct": 47.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1053.4,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 189.1,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1134.5,
+              "dazePct": 65.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 203.7,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1215.6,
+              "dazePct": 68.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 218.3,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1296.7,
+              "dazePct": 71.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 232.9,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1377.8,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 247.5,
+              "dazePct": 57.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1458.9,
+              "dazePct": 76.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 262.1,
+              "dazePct": 59.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1540,
+              "dazePct": 79.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 276.7,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1621.1,
+              "dazePct": 82.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 291.3,
+              "dazePct": 63.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1702.2,
+              "dazePct": 84.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 305.9,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1783.3,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 320.5,
+              "dazePct": 68.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1864.4,
+              "dazePct": 90.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 335.1,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 1945.5,
+              "dazePct": 92.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 349.7,
+              "dazePct": 72.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 2026.6,
+              "dazePct": 95.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 364.3,
+              "dazePct": 74.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "With Qingming Sword Force (%)",
+              "dmgPct": 2107.7,
+              "dazePct": 98.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Without Qingming Sword Force (%)",
+              "dmgPct": 378.9,
+              "dazePct": 76.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culmination",
+      "type": "basic",
+      "name": "Culmination",
+      "description": "During EX Special Attack: Enlightened Mind - Soaring Light, each time Qingming Sword Force is consumed while Culmination is active, the Qingming Sword Force cost is replaced by consuming Culmination instead. This effect does not stack, and lasts until the current Enlightened Mind ends.",
+      "levels": []
+    },
+    {
+      "id": "dodge-leave-no-trace",
+      "type": "dodge",
+      "name": "Dodge: Leave No Trace",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.\nDuring the Enlightened Mind state, and if a Perfect Dodge is triggered, press to activate Basic Attack: Enlightened Mind - Skyward Ascent.",
+      "levels": []
+    },
+    {
+      "id": "dodge-wandering-cloud",
+      "type": "dodge",
+      "name": "Dodge: Wandering Cloud",
+      "description": "While tilting the joystick, hold to activate:\nEnters a high-speed movement state. Steer with the joystick, and release the joystick to stop.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-phantasm-dash",
+      "type": "dodge",
+      "name": "Dash Attack: Phantasm Dash",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105,
+              "dazePct": 20.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.6,
+              "dazePct": 21.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.2,
+              "dazePct": 22.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.8,
+              "dazePct": 23.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.4,
+              "dazePct": 24.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153,
+              "dazePct": 25.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.6,
+              "dazePct": 26.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.2,
+              "dazePct": 27.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.8,
+              "dazePct": 28.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.4,
+              "dazePct": 29.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201,
+              "dazePct": 30.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210.6,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 220.2,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.8,
+              "dazePct": 33.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 239.4,
+              "dazePct": 34.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249,
+              "dazePct": 35.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-swallow-strike",
+      "type": "dodge",
+      "name": "Dodge Counter: Swallow Strike",
+      "description": "Press during a Perfect Dodge to activate:\nLeaps into the air and thrusts forward, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 346.3,
+              "dazePct": 117.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 377.8,
+              "dazePct": 122.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 409.3,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 440.8,
+              "dazePct": 133.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 472.3,
+              "dazePct": 139,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 503.8,
+              "dazePct": 144.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.3,
+              "dazePct": 149.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 566.8,
+              "dazePct": 155.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 598.3,
+              "dazePct": 160.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 629.8,
+              "dazePct": 166,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 661.3,
+              "dazePct": 171.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 692.8,
+              "dazePct": 176.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 724.3,
+              "dazePct": 182.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 755.8,
+              "dazePct": 187.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 787.3,
+              "dazePct": 193,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 818.8,
+              "dazePct": 198.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entry-skill-illuminating-darkness",
+      "type": "assist",
+      "name": "Entry Skill: Illuminating Darkness",
+      "description": "With 6 Qingming Sword Force and while not in the Enlightened Mind state, hold to activate, or press while in combat and switch on-field from off-field to activate:\nEnters the Enlightened Mind state and activates Ether Veil: Verdict.\nDeals Physical DMG to enemies in a large area in front.\nActivating this skill is considered as activating a Quick Assist.\nEnters the airborne state after using this skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 400.4,
+              "dazePct": 121,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 436.8,
+              "dazePct": 126.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 473.2,
+              "dazePct": 132,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 509.6,
+              "dazePct": 137.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 546,
+              "dazePct": 143,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 582.4,
+              "dazePct": 148.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 618.8,
+              "dazePct": 154,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655.2,
+              "dazePct": 159.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 691.6,
+              "dazePct": 165,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 728,
+              "dazePct": 170.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 764.4,
+              "dazePct": 176,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 800.8,
+              "dazePct": 181.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 837.2,
+              "dazePct": 187,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 873.6,
+              "dazePct": 192.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 910,
+              "dazePct": 198,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 946.4,
+              "dazePct": 203.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-support-guard",
+      "type": "assist",
+      "name": "Quick Assist: Support Guard",
+      "description": "When the active character is launched, press to activate:\nLeaps into the air and thrusts forward, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.5,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.9,
+              "dazePct": 33.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.3,
+              "dazePct": 34.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.7,
+              "dazePct": 36.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.1,
+              "dazePct": 37.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.5,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.9,
+              "dazePct": 40.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.3,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.7,
+              "dazePct": 43.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.1,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.5,
+              "dazePct": 46.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.9,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 169.3,
+              "dazePct": 49.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176.7,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.1,
+              "dazePct": 52.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.5,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-cease-hostility",
+      "type": "assist",
+      "name": "Assist Follow-Up: Cease Hostility",
+      "description": "Press after a Defensive Assist to activate:\nDeals massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413.7,
+              "dazePct": 140,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 451.4,
+              "dazePct": 146.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 489.1,
+              "dazePct": 152.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 526.8,
+              "dazePct": 159.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 564.5,
+              "dazePct": 165.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 602.2,
+              "dazePct": 172,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 639.9,
+              "dazePct": 178.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 677.6,
+              "dazePct": 184.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 715.3,
+              "dazePct": 191.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 753,
+              "dazePct": 197.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 790.7,
+              "dazePct": 204,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 828.4,
+              "dazePct": 210.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866.1,
+              "dazePct": 216.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 903.8,
+              "dazePct": 223.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 941.5,
+              "dazePct": 229.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 979.2,
+              "dazePct": 236,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-when-i-return",
+      "type": "assist",
+      "name": "Defensive Assist: When I Return",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "quick-assist-enlightened-mind-tactical-support",
+      "type": "assist",
+      "name": "Quick Assist: Enlightened Mind - Tactical Support",
+      "description": "While in the Enlightened Mind state, when the active character is launched, press to activate:\nLaunches a forward slash, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.3,
+              "dazePct": 33.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.5,
+              "dazePct": 34.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.7,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.9,
+              "dazePct": 37.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.1,
+              "dazePct": 39.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.3,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.5,
+              "dazePct": 42.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.7,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.9,
+              "dazePct": 45.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.1,
+              "dazePct": 47.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.3,
+              "dazePct": 49.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135.5,
+              "dazePct": 50.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.7,
+              "dazePct": 52.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.9,
+              "dazePct": 53.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.1,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160.3,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-enlightened-mind-unification",
+      "type": "assist",
+      "name": "Assist Follow-Up: Enlightened Mind - Unification",
+      "description": "While in the Enlightened Mind state and after a Defensive Assist, press to activate:\nDeals massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 430,
+              "dazePct": 146,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.1,
+              "dazePct": 152.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 508.2,
+              "dazePct": 159.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 547.3,
+              "dazePct": 166.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 586.4,
+              "dazePct": 172.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 625.5,
+              "dazePct": 179.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 664.6,
+              "dazePct": 186.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 703.7,
+              "dazePct": 192.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 742.8,
+              "dazePct": 199.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 781.9,
+              "dazePct": 206.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 821,
+              "dazePct": 213,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 860.1,
+              "dazePct": 219.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 899.2,
+              "dazePct": 226.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 938.3,
+              "dazePct": 233.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977.4,
+              "dazePct": 239.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1016.5,
+              "dazePct": 246.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-guiding-tides",
+      "type": "special",
+      "name": "Special Attack: Guiding Tides",
+      "description": "Press to activate:\nIf a dodge is available, 1 dodge chance is consumed, and the action is counted as activating a Dodge.\nIf no dodge is available or a Perfect Dodge is not triggered, launches a quick sword energy attack that deals Physical DMG.\nIf a Perfect Dodge is triggered at this time, launches a flying sword attack, dealing Physical DMG, and immediately follow up with the 2nd hit of Basic Attack: Swiftedge.\nCharacter is briefly invulnerable during the skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.9,
+              "dazePct": 24.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 315.9,
+              "dazePct": 132.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.9,
+              "dazePct": 25.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 344.7,
+              "dazePct": 138.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.9,
+              "dazePct": 26.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 373.5,
+              "dazePct": 144.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.9,
+              "dazePct": 27.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 402.3,
+              "dazePct": 150.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.9,
+              "dazePct": 29.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 431.1,
+              "dazePct": 156.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.9,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 459.9,
+              "dazePct": 162.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.9,
+              "dazePct": 31.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 488.7,
+              "dazePct": 168.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.9,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 517.5,
+              "dazePct": 174.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 170.9,
+              "dazePct": 33.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 546.3,
+              "dazePct": 180.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.9,
+              "dazePct": 35.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 575.1,
+              "dazePct": 187,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 188.9,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 603.9,
+              "dazePct": 193.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 197.9,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 632.7,
+              "dazePct": 199.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.9,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 661.5,
+              "dazePct": 205.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.9,
+              "dazePct": 39.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 690.3,
+              "dazePct": 211.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224.9,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 719.1,
+              "dazePct": 217.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 233.9,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Perfect Dodge Triggered",
+              "dmgPct": 747.9,
+              "dazePct": 223.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-gale-suppression",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Gale Suppression",
+      "description": "With enough Energy, press to activate:\nLaunches a rushing slash and a flying sword attack at the enemy, dealing massive Physical DMG.\nEnemy attacks can be dodged during this skill.\nAfter this skill is used, gain 1 point of Qingming Sword Force.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1178.4,
+              "dazePct": 340.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1285.6,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1392.8,
+              "dazePct": 371.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1500,
+              "dazePct": 386.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1607.2,
+              "dazePct": 402.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1714.4,
+              "dazePct": 417.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1821.6,
+              "dazePct": 433.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1928.8,
+              "dazePct": 448.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2036,
+              "dazePct": 464.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2143.2,
+              "dazePct": 479.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2250.4,
+              "dazePct": 495.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2357.6,
+              "dazePct": 510.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2464.8,
+              "dazePct": 526.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2572,
+              "dazePct": 541.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2679.2,
+              "dazePct": 557.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2786.4,
+              "dazePct": 572.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-enlightened-mind-clean-exit",
+      "type": "special",
+      "name": "Special Attack: Enlightened Mind - Clean Exit",
+      "description": "While in the Enlightened Mind state and grounded, press to activate:\nPerforms a swift backstep slash, dealing Physical DMG.\nIf a dodge is available, 1 dodge chance is consumed, and the action is counted as activating a Dodge.\nIf a Perfect Dodge is triggered at this time, press to quickly activate Enlightened Mind - Sunderlight Maximum and enter Vital View.\nAfter this Enlightened Mind - Sunderlight Maximum activates, it can be immediately followed up with Basic Attack: Enlightened Mind - Skyward Ascent.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71,
+              "dazePct": 17.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.5,
+              "dazePct": 18.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84,
+              "dazePct": 19.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.5,
+              "dazePct": 19.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97,
+              "dazePct": 20.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.5,
+              "dazePct": 21.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 22.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.5,
+              "dazePct": 23.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123,
+              "dazePct": 23.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.5,
+              "dazePct": 24.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136,
+              "dazePct": 25.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.5,
+              "dazePct": 26.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149,
+              "dazePct": 27.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 155.5,
+              "dazePct": 27.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162,
+              "dazePct": 28.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 168.5,
+              "dazePct": 29.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-enlightened-mind-soaring-light",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Enlightened Mind - Soaring Light",
+      "description": "In the Enlightened Mind state and with Qingming Sword Force, hold to activate:\nPerforms quick consecutive slashes, dealing massive Physical DMG while rapidly consuming Qingming Sword Force until none remains.\nThe skill ends early if Qingming Sword Force is insufficient or if is released.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 176.3,
+              "dazePct": 18,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1058,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 192.4,
+              "dazePct": 18.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1154.2,
+              "dazePct": 113.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 208.4,
+              "dazePct": 19.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1250.4,
+              "dazePct": 118.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 224.4,
+              "dazePct": 20.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1346.6,
+              "dazePct": 123.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 240.5,
+              "dazePct": 21.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1442.8,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 256.5,
+              "dazePct": 22.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1539,
+              "dazePct": 133.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 272.5,
+              "dazePct": 23,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1635.2,
+              "dazePct": 138.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 288.6,
+              "dazePct": 23.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1731.4,
+              "dazePct": 143.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 304.6,
+              "dazePct": 24.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1827.6,
+              "dazePct": 148.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 320.6,
+              "dazePct": 25.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 1923.8,
+              "dazePct": 153.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 336.7,
+              "dazePct": 26.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2020,
+              "dazePct": 158.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 352.7,
+              "dazePct": 27.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2116.2,
+              "dazePct": 163.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 368.7,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2212.4,
+              "dazePct": 168.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 384.8,
+              "dazePct": 28.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2308.6,
+              "dazePct": 173.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 400.8,
+              "dazePct": 29.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2404.8,
+              "dazePct": 178.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1 Qingming Sword Force Consumed",
+              "dmgPct": 416.8,
+              "dazePct": 30.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "6 Qingming Sword Force Consumed",
+              "dmgPct": 2501,
+              "dazePct": 183.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-enlightened-mind-return-to-dust",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Enlightened Mind - Return to Dust",
+      "description": "In the Enlightened Mind state, press or hold when all Qingming Sword Force is expended to activate:\nDeals massive Physical DMG to enemies in a large area.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nAfter using this skill, Ether Veil: Verdict is removed and the Enlightened Mind state ends.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1161.1,
+              "dazePct": 139.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1266.7,
+              "dazePct": 145.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1372.3,
+              "dazePct": 152.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1477.9,
+              "dazePct": 158.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1583.5,
+              "dazePct": 165,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1689.1,
+              "dazePct": 171.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1794.7,
+              "dazePct": 177.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1900.3,
+              "dazePct": 184.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2005.9,
+              "dazePct": 190.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2111.5,
+              "dazePct": 197,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2217.1,
+              "dazePct": 203.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2322.7,
+              "dazePct": 209.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2428.3,
+              "dazePct": 216.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2533.9,
+              "dazePct": 222.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2639.5,
+              "dazePct": 229,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2745.1,
+              "dazePct": 235.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-smite-the-wicked",
+      "type": "chain",
+      "name": "Chain Attack: Smite the Wicked",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful slash at enemies ahead in a large area, dealing massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 871.6,
+              "dazePct": 181.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 950.9,
+              "dazePct": 189.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1030.2,
+              "dazePct": 198.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1109.5,
+              "dazePct": 206.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1188.8,
+              "dazePct": 214.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1268.1,
+              "dazePct": 223,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1347.4,
+              "dazePct": 231.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1426.7,
+              "dazePct": 239.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1506,
+              "dazePct": 247.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1585.3,
+              "dazePct": 256.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1664.6,
+              "dazePct": 264.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1743.9,
+              "dazePct": 272.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1823.2,
+              "dazePct": 281.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1902.5,
+              "dazePct": 289.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1981.8,
+              "dazePct": 297.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2061.1,
+              "dazePct": 306,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-chasing-storms",
+      "type": "ultimate",
+      "name": "Ultimate: Chasing Storms",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nSummons a sword formation and enter the Enlightened Mind state, activating an Ether Veil: Verdict while also gaining 6 Qingming Sword Force. This skill deals massive Physical DMG.\nUpon activating this skill, if Decibels are consumed, press while in this Enlightened Mind state to launch an Ultimate: Cleaving Heavens that doesn't consume Decibels.\nEnter the airborne state after using this skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1925,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2100,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2275,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2450,
+              "dazePct": 62.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2625,
+              "dazePct": 65,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2800,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2975,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3150,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3325,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3500,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3675,
+              "dazePct": 80,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3850,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4025,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4200,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4375,
+              "dazePct": 90,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4550,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-enlightened-mind-lure-thunder",
+      "type": "chain",
+      "name": "Chain Attack: Enlightened Mind - Lure Thunder",
+      "description": "While in the Enlightened Mind state, and when a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful slash at enemies ahead in a large area, dealing massive Physical DMG.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nEnter the airborne state after using this skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 908.6,
+              "dazePct": 137.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 991.2,
+              "dazePct": 143.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1073.8,
+              "dazePct": 150.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1156.4,
+              "dazePct": 156.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1239,
+              "dazePct": 162.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1321.6,
+              "dazePct": 169,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1404.2,
+              "dazePct": 175.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1486.8,
+              "dazePct": 181.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1569.4,
+              "dazePct": 187.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1652,
+              "dazePct": 194.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1734.6,
+              "dazePct": 200.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1817.2,
+              "dazePct": 206.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1899.8,
+              "dazePct": 213.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1982.4,
+              "dazePct": 219.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2065,
+              "dazePct": 225.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2147.6,
+              "dazePct": 232,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-cleaving-heavens",
+      "type": "ultimate",
+      "name": "Ultimate: Cleaving Heavens",
+      "description": "After consuming Decibels to launch Ultimate: Chasing Storms and while in the Enlightened Mind state, press or hold when all Qingming Sword Force is expended to activate:\nSummons a massive blade, dealing massive Physical DMG to enemies.\nYe Shunguang will not exit the Enlightened Mind state during this skill.\nAfter using this skill, the Enlightened Mind state ends, and Ether Veil: Verdict is removed.\nThis skill doesn't consume Decibels.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3084.3,
+              "dazePct": 151.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3364.7,
+              "dazePct": 158.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3645.1,
+              "dazePct": 165.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3925.5,
+              "dazePct": 172,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4205.9,
+              "dazePct": 178.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4486.3,
+              "dazePct": 185.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4766.7,
+              "dazePct": 192.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5047.1,
+              "dazePct": 199.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5327.5,
+              "dazePct": 206.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5607.9,
+              "dazePct": 213.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5888.3,
+              "dazePct": 220.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6168.7,
+              "dazePct": 227.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6449.1,
+              "dazePct": 234.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6729.5,
+              "dazePct": 241,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 7009.9,
+              "dazePct": 247.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 7290.3,
+              "dazePct": 254.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 15% and DMG by 10%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.15,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 15% and DMG by 10%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.1,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 15% and DMG by 10%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 17.5% and DMG by 12.5%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.175,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 17.5% and DMG by 12.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.125,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 17.5% and DMG by 12.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 20% and DMG by 15%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.2,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 20% and DMG by 15%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.15,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 20% and DMG by 15%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 22.5% and DMG by 17.5%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.225,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 22.5% and DMG by 17.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.175,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 22.5% and DMG by 17.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 25% and DMG by 20%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.25,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 25% and DMG by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 25% and DMG by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 27.5% and DMG by 22.5%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.275,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 27.5% and DMG by 22.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.225,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 27.5% and DMG by 22.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When not in the Enlightened Mind state and with fewer than 6 points of Qingming Sword Force, certain attacks slowly build Qingming Sword Force. Whenever Qingming Sword Force is gained by any means, each 1 point of Qingming Sword Force that exceeds the limit is converted into 1 stack of , stacking up to 3 times. Upon leaving the Enlightened Mind state, all Bearer stacks are consumed to grant the same number of Qingming Sword Force stacks.\nUpon entering the battlefield, gain Unity, increasing CRIT Rate by 30% and DMG by 25%.\nWhen Ultimate: Chasing Storms or Entry Skill: Illuminating Darkness is unleashed, Ye Shunguang enters the Enlightened Mind state and activates Ether Veil: Verdict. Ether Veil: Verdict has the same duration as Enlightened Mind. The duration lasts 16s, and the duration timer pauses while she is off-field. During the Enlightened Mind state, Ye Shunguang's skills are enhanced, all Physical DMG dealt by her skills becomes Honed Edge DMG.\nWhile Ether Veil: Verdict is active, when an enemy enters Ether Veil: Verdict, they gain a Veil Vulnerability effect based on their current Stun DMG Multiplier. During this, when Ye Shunguang deals DMG to enemies with her skills, enemy Stun DMG Multiplier is ignored and replaced with the Veil Vulnerability bonus. Veil Vulnerability caps at 110%. The effect is removed when Ether Veil: Verdict ends.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.3,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 30% and DMG by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Upon entering the battlefield, gain Unity, increasing CRIT Rate by 30% and DMG by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Burning Clarity",
+    "additionalAbility": {
+      "name": "Additional Ability: Shadowtrace Flight",
+      "description": "When another character in your squad is a Support or Defense character:\nWhen a squadmate activates any Ether Veil, gain 3 points of Qingming Sword Force. If already in the Enlightened Mind state, this is instead converted into 3 stacks of ."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Dreambound Self",
+      "description": "Upon entering the battlefield, gains 6 Qingming Sword Force. This effect can trigger once every 180s in Investigation Zone mode.\nThe Unity effect from Core Passive: Burning Clarity increases DMG dealt by an additional 10%, and they ignore 20% of the target's DEF.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.2,
+          "condition": "The Unity effect from Core Passive: Burning Clarity increases DMG dealt by an additional 10%, and they ignore 20% of the target's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Light & Shadow",
+      "description": "The max stack count of Bearer increases to 6, and Culmination can stack up to 9 times.\nWhile in the Enlightened Mind state, each point of Qingming Sword Force consumed grants 1 stack of Culmination.\nEX Special Attack: Enlightened Mind - Soaring Light and Ultimate: Cleaving Heavens's DMG ignore 40% of the target's DEF.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.4,
+          "condition": "EX Special Attack: Enlightened Mind - Soaring Light and Ultimate: Cleaving Heavens's DMG ignore 40% of the target's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Swordswoman",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Together into the Dust",
+      "description": "Upon entering the battlefield, gains 1,000 Decibels. In Investigation Zone mode, this effect can trigger once every 180s.\nThe Vulnerability bonus provided by Ether Veil: Verdict is increased to a maximum of 200%.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Guiding Glimmer",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Lantern Wish",
+      "description": "Upon entering the battlefield, gains 2 stacks of Lantern Wish.\nWhen entering the Enlightened Mind state, gains 1 stack of Lantern Wish, stacking up to 4 times.\nWith 3 stacks of Lantern Wish, EX Special Attack: Enlightened Mind - Return to Dust is replaced with Ultimate: Cleaving Heavens. When this Ultimate: Cleaving Heavens is activated, it consumes 3 stacks of Lantern Wish.\nThe last hit of Enlightened Mind - Return to Dust and Ultimate: Cleaving Heavens deal 1,500% of ATK as additional Physical DMG.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "ye-shunguang",
+  "gameId": 1431,
+  "nameKo": "엽빛나",
+  "nameEn": "Ye Shunguang",
+  "rarity": "S",
+  "attribute": "physical",
+  "attributeVariant": "honedEdge",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 135,
+      "impact": 83,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 94
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 8.2578,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 48,
+        "def": 33
+      },
+      {
+        "hp": 847,
+        "atk": 96,
+        "def": 67
+      },
+      {
+        "hp": 1270,
+        "atk": 145,
+        "def": 100
+      },
+      {
+        "hp": 1694,
+        "atk": 193,
+        "def": 134
+      },
+      {
+        "hp": 2117,
+        "atk": 241,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle55.png"
+}

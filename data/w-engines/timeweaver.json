@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Electric Anomaly Buildup Rate increases by 30%. When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 75 for 15s.\nWhen the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 25%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 75,
+          "condition": "When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 75 for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.25,
+          "condition": "When the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 25%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Electric Anomaly Buildup Rate increases by 35%. When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 85 for 15s.\nWhen the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 27.5%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 85,
+          "condition": "When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 85 for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.275,
+          "condition": "When the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 27.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Electric Anomaly Buildup Rate increases by 40%. When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 95 for 15s.\nWhen the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 30%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 95,
+          "condition": "When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 95 for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.3,
+          "condition": "When the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Electric Anomaly Buildup Rate increases by 45%. When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 105 for 15s.\nWhen the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 32.5%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 105,
+          "condition": "When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 105 for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.325,
+          "condition": "When the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 32.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Electric Anomaly Buildup Rate increases by 50%. When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 115 for 15s.\nWhen the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 35%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 115,
+          "condition": "When Special Attacks or EX Special Attacks hit enemies under Attribute Anomalies, the equipper's Anomaly Proficiency increases by 115 for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.35,
+          "condition": "When the equipper's Anomaly Proficiency is greater than or equal to 375, Disorder DMG inflicted by the equipper increases by 35%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "timeweaver",
+  "gameId": 14122,
+  "nameKo": "시류의 현자",
+  "nameEn": "Timeweaver",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.12
+  },
+  "signatureFor": "yanagi",
+  "icon": "/ui/zzz/Weapon_S_1221.png"
+}

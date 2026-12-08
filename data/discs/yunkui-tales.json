@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "yunkui-tales",
+  "gameId": 33100,
+  "nameKo": "운규 이야기",
+  "nameEn": "Yunkui Tales",
+  "twoPiece": [
+    {
+      "stat": "hpPct",
+      "value": 0.1,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When using EX Special Attack, Chain Attack, or Ultimate, CRIT Rate increases by 4%, stacking up to 3 times and lasting 15s. Repeated triggers reset the duration. When having 3 stacks of this effect, Sheer DMG increases by 10%.",
+    "effects": [
+      {
+        "stat": "critRate",
+        "value": 0.04,
+        "condition": "When using EX Special Attack, Chain Attack, or Ultimate, CRIT Rate increases by 4%, stacking up to 3 times and lasting 15s.",
+        "stacks": {
+          "max": 3,
+          "default": 3
+        },
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "sheerDmgBonus",
+        "value": 0.1,
+        "condition": "When having 3 stacks of this effect, Sheer DMG increases by 10%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitYunkuiTales.png"
+}

@@ -1,0 +1,95 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "hugo",
+        "lighter",
+        "lycaon"
+      ],
+      "note": "시유 방어전 사용률 0.02% · 평균 점수 26222 / 위험 강습 사용률 0.02% · 평균 점수 20751"
+    },
+    {
+      "members": [
+        "hugo",
+        "lycaon",
+        "roxy"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 25768"
+    },
+    {
+      "members": [
+        "hugo",
+        "dialyn",
+        "lighter"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 28276 / 위험 강습 사용률 0.01% · 평균 점수 20388"
+    },
+    {
+      "members": [
+        "hugo",
+        "lighter",
+        "norma"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 21751"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/hugo"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "hugo",
+  "discSets": [
+    {
+      "fourPc": "hormone-punk",
+      "twoPc": [
+        "polar-metal",
+        "woodpecker-electro",
+        "puffer-electro",
+        "astral-voice",
+        "branch-blade-song"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "polar-metal",
+        "woodpecker-electro",
+        "hormone-punk",
+        "astral-voice",
+        "branch-blade-song"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critDmg",
+      "critRate"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct",
+      "penRatio"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "atkFlat",
+    "penFlat"
+  ]
+}

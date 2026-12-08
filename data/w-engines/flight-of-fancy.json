@@ -1,0 +1,125 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Anomaly Buildup Rate by 40%. When the equipper deals Ether DMG, their Anomaly Proficiency increases by 20 for 5s, stacking up to 6 times. This effect can trigger once every 0.5s, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 20,
+          "condition": "When the equipper deals Ether DMG, their Anomaly Proficiency increases by 20 for 5s, stacking up to 6 times.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Anomaly Buildup Rate by 46%. When the equipper deals Ether DMG, their Anomaly Proficiency increases by 23 for 5s, stacking up to 6 times. This effect can trigger once every 0.5s, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 23,
+          "condition": "When the equipper deals Ether DMG, their Anomaly Proficiency increases by 23 for 5s, stacking up to 6 times.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Anomaly Buildup Rate by 52%. When the equipper deals Ether DMG, their Anomaly Proficiency increases by 26 for 5s, stacking up to 6 times. This effect can trigger once every 0.5s, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 26,
+          "condition": "When the equipper deals Ether DMG, their Anomaly Proficiency increases by 26 for 5s, stacking up to 6 times.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Anomaly Buildup Rate by 58%. When the equipper deals Ether DMG, their Anomaly Proficiency increases by 29 for 5s, stacking up to 6 times. This effect can trigger once every 0.5s, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 29,
+          "condition": "When the equipper deals Ether DMG, their Anomaly Proficiency increases by 29 for 5s, stacking up to 6 times.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Anomaly Buildup Rate by 64%. When the equipper deals Ether DMG, their Anomaly Proficiency increases by 32 for 5s, stacking up to 6 times. This effect can trigger once every 0.5s, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 32,
+          "condition": "When the equipper deals Ether DMG, their Anomaly Proficiency increases by 32 for 5s, stacking up to 6 times.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "flight-of-fancy",
+  "gameId": 14133,
+  "nameKo": "별빛 꿈을 누비는 새",
+  "nameEn": "Flight of Fancy",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyProficiency",
+    "value": 36
+  },
+  "signatureFor": "vivian",
+  "icon": "/ui/zzz/Weapon_S_1331.png"
+}

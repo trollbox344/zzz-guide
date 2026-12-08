@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When attacked, equipper's DEF increases by 20% for 8s.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.2,
+          "condition": "When attacked, equipper's DEF increases by 20% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When attacked, equipper's DEF increases by 23% for 8s.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.23,
+          "condition": "When attacked, equipper's DEF increases by 23% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When attacked, equipper's DEF increases by 26% for 8s.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.26,
+          "condition": "When attacked, equipper's DEF increases by 26% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When attacked, equipper's DEF increases by 29% for 8s.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.29,
+          "condition": "When attacked, equipper's DEF increases by 29% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When attacked, equipper's DEF increases by 32% for 8s.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.32,
+          "condition": "When attacked, equipper's DEF increases by 32% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "identity-base",
+  "gameId": 12013,
+  "nameKo": "「아이덴티티」-베이스",
+  "nameEn": "[Identity] Base",
+  "rarity": "B",
+  "specialty": "defense",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.128
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_13.png"
+}

@@ -1,0 +1,149 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "DEF increases by 8%. When using EX Special Attack, DEF increases by an additional 8% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.08,
+          "condition": "DEF increases by 8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defPct",
+          "value": 0.08,
+          "condition": "When using EX Special Attack, DEF increases by an additional 8% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "DEF increases by 9%. When using EX Special Attack, DEF increases by an additional 9% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.09,
+          "condition": "DEF increases by 9%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defPct",
+          "value": 0.09,
+          "condition": "When using EX Special Attack, DEF increases by an additional 9% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "DEF increases by 10%. When using EX Special Attack, DEF increases by an additional 10% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.1,
+          "condition": "DEF increases by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defPct",
+          "value": 0.1,
+          "condition": "When using EX Special Attack, DEF increases by an additional 10% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "DEF increases by 11%. When using EX Special Attack, DEF increases by an additional 11% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.11,
+          "condition": "DEF increases by 11%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defPct",
+          "value": 0.11,
+          "condition": "When using EX Special Attack, DEF increases by an additional 11% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "DEF increases by 12%. When using EX Special Attack, DEF increases by an additional 12% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defPct",
+          "value": 0.12,
+          "condition": "DEF increases by 12%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defPct",
+          "value": 0.12,
+          "condition": "When using EX Special Attack, DEF increases by an additional 12% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "catty-luck",
+  "gameId": 13017,
+  "nameKo": "묘운이 눈앞에",
+  "nameEn": "Catty Luck",
+  "rarity": "A",
+  "specialty": "armorer",
+  "mainStat": {
+    "stat": "def",
+    "value": 24
+  },
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.16
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_17.png"
+}

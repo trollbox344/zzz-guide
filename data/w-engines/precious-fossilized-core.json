@@ -1,0 +1,54 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the target's HP is no lower than 50%, the equipper inflicts 10% more Daze. When the target's HP is no lower than 75%, this bonus is further enhanced by 10%.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "When the target's HP is no lower than 50%, the equipper inflicts 11.5% more Daze. When the target's HP is no lower than 75%, this bonus is further enhanced by 11.5%.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "When the target's HP is no lower than 50%, the equipper inflicts 13% more Daze. When the target's HP is no lower than 75%, this bonus is further enhanced by 13%.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "When the target's HP is no lower than 50%, the equipper inflicts 14.5% more Daze. When the target's HP is no lower than 75%, this bonus is further enhanced by 14.5%.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "When the target's HP is no lower than 50%, the equipper inflicts 16% more Daze. When the target's HP is no lower than 75%, this bonus is further enhanced by 16%.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "precious-fossilized-core",
+  "gameId": 13006,
+  "nameKo": "귀중한 화석 코어",
+  "nameEn": "Precious Fossilized Core",
+  "rarity": "A",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.06
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_06.png"
+}

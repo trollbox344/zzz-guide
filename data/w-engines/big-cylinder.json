@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Reduces DMG taken by 7.5%. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal 600% of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.075,
+          "condition": "Reduces DMG taken by 7.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Reduces DMG taken by 8.5%. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal 690% of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.085,
+          "condition": "Reduces DMG taken by 8.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Reduces DMG taken by 9.5%. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal 780% of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.095,
+          "condition": "Reduces DMG taken by 9.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Reduces DMG taken by 10.5%. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal 870% of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.105,
+          "condition": "Reduces DMG taken by 10.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Reduces DMG taken by 12%. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal 960% of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.12,
+          "condition": "Reduces DMG taken by 12%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "big-cylinder",
+  "gameId": 13112,
+  "nameKo": "빅 실린더",
+  "nameEn": "Big Cylinder",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.16
+  },
+  "signatureFor": "ben",
+  "icon": "/ui/zzz/Weapon_A_1121.png"
+}

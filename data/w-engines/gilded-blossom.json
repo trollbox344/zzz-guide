@@ -1,0 +1,149 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "ATK increases by 6%, and DMG dealt by EX Special Attacks increases by 15%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.06,
+          "condition": "ATK increases by 6%, and DMG dealt by EX Special Attacks increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "ATK increases by 6%, and DMG dealt by EX Special Attacks increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "ATK increases by 6.9%, and DMG dealt by EX Special Attacks increases by 17.2%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.069,
+          "condition": "ATK increases by 6.9%, and DMG dealt by EX Special Attacks increases by 17.2%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.172,
+          "condition": "ATK increases by 6.9%, and DMG dealt by EX Special Attacks increases by 17.2%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "ATK increases by 7.8%, and DMG dealt by EX Special Attacks increases by 19.5%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.078,
+          "condition": "ATK increases by 7.8%, and DMG dealt by EX Special Attacks increases by 19.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.195,
+          "condition": "ATK increases by 7.8%, and DMG dealt by EX Special Attacks increases by 19.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "ATK increases by 8.7%, and DMG dealt by EX Special Attacks increases by 21.8%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.087,
+          "condition": "ATK increases by 8.7%, and DMG dealt by EX Special Attacks increases by 21.8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.218,
+          "condition": "ATK increases by 8.7%, and DMG dealt by EX Special Attacks increases by 21.8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "ATK increases by 9.6%, and DMG dealt by EX Special Attacks increases by 24%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.096,
+          "condition": "ATK increases by 9.6%, and DMG dealt by EX Special Attacks increases by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "ATK increases by 9.6%, and DMG dealt by EX Special Attacks increases by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "gilded-blossom",
+  "gameId": 13013,
+  "nameKo": "도금된 화신풍",
+  "nameEn": "Gilded Blossom",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_13.png"
+}

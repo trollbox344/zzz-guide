@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "wuthering-salon",
+  "gameId": 33900,
+  "nameKo": "울부짖는 살롱",
+  "nameEn": "Wuthering Salon",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "wind",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper uses an EX Special Attack, their Anomaly Proficiency increases by 25 for 40s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper triggers Windswept, their DMG increases by 18% for 40s. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "anomalyProficiency",
+        "value": 25,
+        "condition": "When the equipper uses an EX Special Attack, their Anomaly Proficiency increases by 25 for 40s, stacking up to 2 times.",
+        "stacks": {
+          "max": 2,
+          "default": 2
+        },
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.18,
+        "condition": "When the equipper triggers Windswept, their DMG increases by 18% for 40s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitWutheringSalon.png"
+}

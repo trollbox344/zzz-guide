@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 15% and increases the equipper's Energy Regen by 0.5/s for 2s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 15% and increases the equipper's Energy Regen by 0.5/s for 2s.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 17.5% and increases the equipper's Energy Regen by 0.58/s for 2s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.175,
+          "condition": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 17.5% and increases the equipper's Energy Regen by 0.58/s for 2s.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 20% and increases the equipper's Energy Regen by 0.65/s for 2s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 20% and increases the equipper's Energy Regen by 0.65/s for 2s.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 22% and increases the equipper's Energy Regen by 0.72/s for 2s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.22,
+          "condition": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 22% and increases the equipper's Energy Regen by 0.72/s for 2s.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 24% and increases the equipper's Energy Regen by 0.8/s for 2s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "Dealing Ether DMG using an EX Special Attack, Chain Attack, or Ultimate increases all units' DMG against the target by 24% and increases the equipper's Energy Regen by 0.8/s for 2s.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "the-vault",
+  "gameId": 13103,
+  "nameKo": "보물함",
+  "nameEn": "The Vault",
+  "rarity": "A",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.2
+  },
+  "signatureFor": "nicole",
+  "icon": "/ui/zzz/Weapon_A_1031.png"
+}

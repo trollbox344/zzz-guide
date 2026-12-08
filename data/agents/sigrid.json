@@ -1,0 +1,2103 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-frost-tipped-spear",
+      "type": "basic",
+      "name": "Basic Attack: Frost-Tipped Spear",
+      "description": "Press to activate:\nLaunches up to four forward slashes, dealing Ice DMG.\nThe 4th hit of Basic Attack: Frost-Tipped Spear is considered an attack.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-converging-spear",
+      "type": "basic",
+      "name": "Basic Attack: Converging Spear",
+      "description": "While in the state and Basic Attack: Converging Spear can be used, hold to activate:\nLaunches the corresponding Basic Attack: Converging Spear based on the current stage, dealing Ice DMG.\nBasic Attack: Converging Spear has three stages. Each use advances it to the next stage. After performing the third stage of Basic Attack: Converging Spear, it resets to the first stage.\nIf Sigrid is attacked while charging the 1st or 2nd stage of Basic Attack: Converging Spear, she blocks with her shield. On a successful block, the attack's DMG is negated, the next Basic Attack: Converging Spear deals 100% more Daze, the state is refreshed, and she gains one use of Basic Attack: Converging Spear. Press after a successful block to perform the corresponding stage of Basic Attack: Converging Spear.\nBasic Attack: Converging Spear performed after Basic Attack: Frost-Tipped Spear retains the current stage of Basic Attack: Frost-Tipped Spear.\nDMG taken is reduced by 60% during this skill.\nAnti-Interrupt level is increased while using this skill.\nCharacter is invulnerable during the third stage of Basic Attack: Converging Spear.",
+      "levels": []
+    },
+    {
+      "id": "dodge-cloudstep",
+      "type": "dodge",
+      "name": "Dodge: Cloudstep",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-windchase",
+      "type": "dodge",
+      "name": "Dash Attack: Windchase",
+      "description": "Press during a dodge to activate:\nPerforms a forward cleaving slash, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.9,
+              "dazePct": 49,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.8,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.7,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.6,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.5,
+              "dazePct": 57.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.4,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.3,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.2,
+              "dazePct": 64.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 217.1,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228,
+              "dazePct": 68.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 238.9,
+              "dazePct": 71,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249.8,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 260.7,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 271.6,
+              "dazePct": 77.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 282.5,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-counterthrust",
+      "type": "dodge",
+      "name": "Dodge Counter: Counterthrust",
+      "description": "Press during a Perfect Dodge to activate:\nCondenses frost around the spearhead before unleashing a powerful counterattack, dealing Ice DMG.\nWhen performed after Basic Attack: Frost-Tipped Spear, Dodge Counter: Counterthrust retains the current stage of Basic Attack: Frost-Tipped Spear.\nThis skill is considered an attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 243.1,
+              "dazePct": 172.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 265.2,
+              "dazePct": 180.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 287.3,
+              "dazePct": 188.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 309.4,
+              "dazePct": 196,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 331.5,
+              "dazePct": 203.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 353.6,
+              "dazePct": 211.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 375.7,
+              "dazePct": 219.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 397.8,
+              "dazePct": 227.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 419.9,
+              "dazePct": 235.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 442,
+              "dazePct": 243.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 464.1,
+              "dazePct": 251.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 486.2,
+              "dazePct": 259.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 508.3,
+              "dazePct": 267.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 530.4,
+              "dazePct": 275,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 552.5,
+              "dazePct": 282.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 574.6,
+              "dazePct": 290.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-iron-sentinel",
+      "type": "assist",
+      "name": "Quick Assist: Iron Sentinel",
+      "description": "When the active character is launched, press to activate:\nCondenses ice before lunging forward, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 39.7,
+              "dazePct": 31.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 43.4,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.1,
+              "dazePct": 34.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.8,
+              "dazePct": 35.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.5,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.2,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.9,
+              "dazePct": 40.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.6,
+              "dazePct": 41.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.3,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73,
+              "dazePct": 44.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.7,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.4,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.1,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.8,
+              "dazePct": 50.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.5,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.2,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-dauntless-cold",
+      "type": "assist",
+      "name": "Defensive Assist: Dauntless Cold",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-devouring-frost",
+      "type": "assist",
+      "name": "Assist Follow-Up: Devouring Frost",
+      "description": "Press after a Defensive Assist to activate:\nSwings the spear upward before following with a powerful downward attack, dealing massive Ice DMG.\nThis skill is considered an attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.9,
+              "dazePct": 353.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 561.8,
+              "dazePct": 369.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 608.7,
+              "dazePct": 386,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655.6,
+              "dazePct": 402.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 702.5,
+              "dazePct": 418.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 749.4,
+              "dazePct": 434.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 796.3,
+              "dazePct": 450.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 843.2,
+              "dazePct": 466.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 890.1,
+              "dazePct": 482.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 937,
+              "dazePct": 498.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 983.9,
+              "dazePct": 514.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1030.8,
+              "dazePct": 530.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1077.7,
+              "dazePct": 547,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1124.6,
+              "dazePct": 563.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1171.5,
+              "dazePct": 579.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1218.4,
+              "dazePct": 595.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-frostflower",
+      "type": "special",
+      "name": "Special Attack: Frostflower",
+      "description": "Press to activate:\nPerforms three forward thrusts, dealing Ice DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.7,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.6,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.5,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.4,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.3,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.2,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83.1,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.9,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97.8,
+              "dazePct": 60.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.7,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.6,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.5,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.4,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.3,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.2,
+              "dazePct": 72.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-scattered-jade",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Scattered Jade",
+      "description": "With enough Energy and while not in the state, press to activate:\nPerforms a series of powerful stabs ahead, dealing massive Ice DMG.\nThis skill is considered an attack.\nWhen EX Special Attack: Scattered Jade is chained after Basic Attack: Frost-Tipped Spear, Basic Attack: Frost-Tipped Spear's hit count will be retained.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 438.8,
+              "dazePct": 274.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 478.7,
+              "dazePct": 286.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 518.6,
+              "dazePct": 299.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 558.5,
+              "dazePct": 311.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 598.4,
+              "dazePct": 324.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 638.3,
+              "dazePct": 336.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 678.2,
+              "dazePct": 349.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 718.1,
+              "dazePct": 361.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 758,
+              "dazePct": 374.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 797.9,
+              "dazePct": 386.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 837.8,
+              "dazePct": 399.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 877.7,
+              "dazePct": 411.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 917.6,
+              "dazePct": 424.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 957.5,
+              "dazePct": 436.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 997.4,
+              "dazePct": 449.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1037.3,
+              "dazePct": 461.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-shattered-jade",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Shattered Jade",
+      "description": "With enough Energy and while in the state, press to activate:\nPerforms a series of powerful lunging stabs ahead, dealing massive Ice DMG.\nThis skill is considered an attack.\nWhen EX Special Attack: Shattered Jade is chained after Basic Attack: Frost-Tipped Spear, Basic Attack: Frost-Tipped Spear's hit count will be retained.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1047.8,
+              "dazePct": 362.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1143.1,
+              "dazePct": 379.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1238.4,
+              "dazePct": 395.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1333.7,
+              "dazePct": 412.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1429,
+              "dazePct": 428.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1524.3,
+              "dazePct": 445.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1619.6,
+              "dazePct": 461.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1714.9,
+              "dazePct": 478.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1810.2,
+              "dazePct": 494.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1905.5,
+              "dazePct": 511.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2000.8,
+              "dazePct": 527.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2096.1,
+              "dazePct": 544.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2191.4,
+              "dazePct": 560.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2286.7,
+              "dazePct": 577.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2382,
+              "dazePct": 593.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2477.3,
+              "dazePct": 610.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-encroaching-ice",
+      "type": "chain",
+      "name": "Chain Attack: Encroaching Ice",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nPerforms a powerful piercing attack against enemies ahead, dealing massive Ice DMG.\nUpon activating this skill, gains the Tempered effect, increasing the DMG dealt by subsequent Basic Attack: Converging Spear attacks by 20% for 50s.\nWhen the current skill hits a Stunned elite or boss enemy for the first time, the current stage of Basic Attack: Converging Spear is recorded and then reset before entering the state. While in , 's duration will not be reduced. Hold to continuously activate the 1st through 3rd stage of Basic Attack: Converging Spear. After activating the 3rd stage of Basic Attack: Converging Spear, ends and Basic Attack: Converging Spear's stage is restored to the recorded stage.\ncan trigger at most once against the same target before the target recovers from Stun.\nThis skill is considered an attack.\nWhile in the state, Basic Attack: Converging Spear does not trigger the Chain Attack window when hitting Stunned enemies.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 943.7,
+              "dazePct": 137.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1029.5,
+              "dazePct": 143.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1115.3,
+              "dazePct": 150.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1201.1,
+              "dazePct": 156.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1286.9,
+              "dazePct": 162.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1372.7,
+              "dazePct": 169.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1458.5,
+              "dazePct": 175.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1544.3,
+              "dazePct": 181.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1630.1,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1715.9,
+              "dazePct": 194.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1801.7,
+              "dazePct": 200.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1887.5,
+              "dazePct": 206.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1973.3,
+              "dazePct": 213.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2059.1,
+              "dazePct": 219.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2144.9,
+              "dazePct": 225.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2230.7,
+              "dazePct": 232.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-frozen-heavens",
+      "type": "ultimate",
+      "name": "Ultimate: Frozen Heavens",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nGathers the power of extreme cold before unleashing a devastating series of lunging attacks, dealing massive Ice DMG.\nThis skill is considered an attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2189.8,
+              "dazePct": 265.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2388.9,
+              "dazePct": 277.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2588,
+              "dazePct": 290,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2787.1,
+              "dazePct": 302.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2986.2,
+              "dazePct": 314.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3185.3,
+              "dazePct": 326.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3384.4,
+              "dazePct": 338.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3583.5,
+              "dazePct": 350.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3782.6,
+              "dazePct": 362.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3981.7,
+              "dazePct": 374.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4180.8,
+              "dazePct": 386.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4379.9,
+              "dazePct": 398.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4579,
+              "dazePct": 411,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4778.1,
+              "dazePct": 423.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4977.2,
+              "dazePct": 435.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5176.3,
+              "dazePct": 447.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "The 4th hit of Basic Attack: Frost-Tipped Spear, EX Special Attack: Scattered Jade, EX Special Attack: Shattered Jade, Assist Follow-Up: Devouring Frost, Chain Attack: Encroaching Ice, Ultimate: Frozen Heavens, and Dodge Counter: Counterthrust are considered Unbridled Spear attacks.\nWhenever Sigrid hits an enemy with any Unbridled Spear in combat while not in the Aerial Patrol Spear state, she enters the Aerial Patrol Spear state and gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhile in the Aerial Patrol Spear state, when Sigrid hits an enemy with an Unbridled Spear skill, the Aerial Patrol Spear state is refreshed and she gains 1 use of Basic Attack: Converging Spear that cannot be stacked.\nWhen triggering or refreshing Aerial Patrol Spear, its duration decreases as the stage of Basic Attack: Converging Spear increases. At stage 1/2/3, its duration is 8/7/6s.\nWhen Aerial Patrol Spear ends, the stage of Basic Attack: Converging Spear is reduced by one, to a minimum of stage 1.\nActivating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.\nWhen Sigrid hits a Stunned enemy while in Aerial Patrol Spear, the Stun DMG Multiplier of her DMG dealt to the target is increased by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.66,
+            "condition": "Activating or refreshing Aerial Patrol Spear increases Sigrid's CRIT Rate by 66% for 8s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Sky Knight",
+    "additionalAbility": {
+      "name": "Additional Ability: Legion of the Skies",
+      "description": "When another character in your squad is a Support or Stun character:\nSigrid's ATK increases by 120. This effect scales with character level, with each level providing an additional increase of 12, up to a maximum increase of 840.\nDMG increases by 15% when hitting enemies in the Contamination state."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Long, Long Ago",
+      "description": "Upon activating the 3rd stage of Basic Attack: Converging Spear, enters the Aerial Patrol Spear and gains 1 additional activation of Basic Attack: Converging Spear.\nWhen activations exceed the stored Basic Attack: Converging Spear's activation limit, the next Basic Attack: Converging Spear's final hit deals an additional 100% of ATK as Ice DMG.\nSigrid's ATK increases by 25%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.25,
+          "condition": "Sigrid's ATK increases by 25%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Legend's First Act",
+      "description": "PEN Ratio of Unbridled Spear attacks and Basic Attack: Converging Spear increases by 24%.\nThe duration of Aerial Patrol Spear is extended by 2s. Sigrid's Decibel Generation Rate increases by 10%.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Protector of Miracles",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Hero in Training",
+      "description": "Each time upon gaining Aerial Patrol Spear, DMG dealt increases by 18% for 8s. Repeated triggers extend the duration by 8s, up to a maximum of 40s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "Each time upon gaining Aerial Patrol Spear, DMG dealt increases by 18% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Skybound Oath",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Knight of the Skies",
+      "description": "When Basic Attack: Converging Spear's 1st/2nd/3rd stage's final hit lands, it deals an additional 80%/90%/100% ATK as Ice DMG.\nThere is no more limit on the number of times Sigrid can enter the Formation Breaker state upon hitting a Stunned enemy with Chain Attack: Encroaching Ice.\nFormation Breaker state's Basic Attack: Converging Spear will activate faster.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "sigrid",
+  "gameId": 1591,
+  "nameKo": "시그리드",
+  "nameEn": "Sigrid",
+  "rarity": "S",
+  "attribute": "ice",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 626,
+      "atk": 135,
+      "impact": 93,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 92
+    },
+    "growth": {
+      "hp": 84.9779,
+      "atk": 8.2578,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 48,
+        "def": 33
+      },
+      {
+        "hp": 859,
+        "atk": 96,
+        "def": 67
+      },
+      {
+        "hp": 1289,
+        "atk": 145,
+        "def": 100
+      },
+      {
+        "hp": 1719,
+        "atk": 193,
+        "def": 134
+      },
+      {
+        "hp": 2149,
+        "atk": 241,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle66.png"
+}

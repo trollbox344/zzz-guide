@@ -1,0 +1,3623 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-emberglow",
+      "type": "basic",
+      "name": "Basic Attack: Emberglow",
+      "description": "Press to activate:\nPerforms up to three attacks forward, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 45.6,
+              "dazePct": 30.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64.1,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 276.3,
+              "dazePct": 178.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 49.8,
+              "dazePct": 32.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70,
+              "dazePct": 43.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 301.5,
+              "dazePct": 186.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 54,
+              "dazePct": 33.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 75.9,
+              "dazePct": 45.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 326.7,
+              "dazePct": 195,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 58.2,
+              "dazePct": 35.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 81.8,
+              "dazePct": 47.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 351.9,
+              "dazePct": 203.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.4,
+              "dazePct": 36.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 87.7,
+              "dazePct": 49.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 377.1,
+              "dazePct": 211.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 66.6,
+              "dazePct": 38.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 93.6,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 402.3,
+              "dazePct": 219.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70.8,
+              "dazePct": 39.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 99.5,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 427.5,
+              "dazePct": 227.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75,
+              "dazePct": 41.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 105.4,
+              "dazePct": 55.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 452.7,
+              "dazePct": 236,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 111.3,
+              "dazePct": 57,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 477.9,
+              "dazePct": 244.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 83.4,
+              "dazePct": 44.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 117.2,
+              "dazePct": 58.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 503.1,
+              "dazePct": 252.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.6,
+              "dazePct": 45.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 123.1,
+              "dazePct": 60.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 528.3,
+              "dazePct": 260.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 91.8,
+              "dazePct": 47.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 129,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 553.5,
+              "dazePct": 268.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 96,
+              "dazePct": 48.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 134.9,
+              "dazePct": 64.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 578.7,
+              "dazePct": 277,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100.2,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 140.8,
+              "dazePct": 66.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 603.9,
+              "dazePct": 285.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 104.4,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 146.7,
+              "dazePct": 68.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 629.1,
+              "dazePct": 293.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 108.6,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 152.6,
+              "dazePct": 70.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 654.3,
+              "dazePct": 301.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-celestial-light",
+      "type": "basic",
+      "name": "Basic Attack: Celestial Light",
+      "description": "With 30 or more Solar Prominence, hold to activate:\nUnleashes up to four attacks forward, dealing massive Ether DMG.\nIf another character is switched in during the 3rd hit, Pyrois automatically performs the 4th hit off-field.\nEach hit consumes a certain amount of Solar Prominence.\nCharacter is invulnerable during the 3rd and 4th hits.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 107,
+              "dazePct": 52.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 143.8,
+              "dazePct": 86.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 549,
+              "dazePct": 187,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 641,
+              "dazePct": 138.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 116.8,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 156.9,
+              "dazePct": 90.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 599,
+              "dazePct": 195.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 699.3,
+              "dazePct": 144.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 126.6,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 170,
+              "dazePct": 94.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 649,
+              "dazePct": 204,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 757.6,
+              "dazePct": 150.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 136.4,
+              "dazePct": 59.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 183.1,
+              "dazePct": 98.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 699,
+              "dazePct": 212.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 815.9,
+              "dazePct": 157.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 146.2,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 196.2,
+              "dazePct": 102.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 749,
+              "dazePct": 221,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 874.2,
+              "dazePct": 163.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 156,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 209.3,
+              "dazePct": 106.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 799,
+              "dazePct": 229.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 932.5,
+              "dazePct": 169.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 165.8,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 222.4,
+              "dazePct": 110.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 849,
+              "dazePct": 238,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 990.8,
+              "dazePct": 176,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 175.6,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 235.5,
+              "dazePct": 114.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 899,
+              "dazePct": 246.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1049.1,
+              "dazePct": 182.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 185.4,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 248.6,
+              "dazePct": 118.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 949,
+              "dazePct": 255,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1107.4,
+              "dazePct": 188.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 195.2,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 261.7,
+              "dazePct": 122.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 999,
+              "dazePct": 263.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1165.7,
+              "dazePct": 194.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 205,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 274.8,
+              "dazePct": 126.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1049,
+              "dazePct": 272,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1224,
+              "dazePct": 201.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 214.8,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 287.9,
+              "dazePct": 130.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1099,
+              "dazePct": 280.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1282.3,
+              "dazePct": 207.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 224.6,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 301,
+              "dazePct": 134.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1149,
+              "dazePct": 289,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1340.6,
+              "dazePct": 213.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 234.4,
+              "dazePct": 83.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 314.1,
+              "dazePct": 138.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1199,
+              "dazePct": 297.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1398.9,
+              "dazePct": 220.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 244.2,
+              "dazePct": 85.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 327.2,
+              "dazePct": 142.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1249,
+              "dazePct": 306,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1457.2,
+              "dazePct": 226.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 254,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 340.3,
+              "dazePct": 146.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 1299,
+              "dazePct": 314.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 1515.5,
+              "dazePct": 232.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-twilight",
+      "type": "dodge",
+      "name": "Dodge: Twilight",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-sunrise",
+      "type": "dodge",
+      "name": "Dash Attack: Sunrise",
+      "description": "Press during a dodge to activate:\nDelivers a quick slash forward, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.3,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.7,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121.4,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.1,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 138.8,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.5,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156.2,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.9,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.6,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 182.3,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.7,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208.4,
+              "dazePct": 65.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 217.1,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 225.8,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-first-light",
+      "type": "dodge",
+      "name": "Dodge Counter: First Light",
+      "description": "Press during a Perfect Dodge to activate:\nPerforms a forward spinning slash, dealing Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228.7,
+              "dazePct": 174.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249.5,
+              "dazePct": 182.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 270.3,
+              "dazePct": 190.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 291.1,
+              "dazePct": 198.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 311.9,
+              "dazePct": 206.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 332.7,
+              "dazePct": 214.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 353.5,
+              "dazePct": 222.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374.3,
+              "dazePct": 230.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 395.1,
+              "dazePct": 238.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 415.9,
+              "dazePct": 246.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 436.7,
+              "dazePct": 254.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 457.5,
+              "dazePct": 262.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 478.3,
+              "dazePct": 270.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 499.1,
+              "dazePct": 278.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 519.9,
+              "dazePct": 286.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 540.7,
+              "dazePct": 294.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-duskguard",
+      "type": "assist",
+      "name": "Quick Assist: Duskguard",
+      "description": "When the active character is launched, press to activate:\nLaunches a series of attacks against the target, dealing Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 41.2,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45,
+              "dazePct": 36.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 48.8,
+              "dazePct": 38.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.6,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.4,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.2,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64,
+              "dazePct": 44.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.8,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.6,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75.4,
+              "dazePct": 49.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.2,
+              "dazePct": 50.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.8,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.6,
+              "dazePct": 55.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.4,
+              "dazePct": 57.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.2,
+              "dazePct": 58.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-ironhide-behemoth",
+      "type": "assist",
+      "name": "Defensive Assist: Ironhide Behemoth",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-return-to-daylight",
+      "type": "assist",
+      "name": "Assist Follow-Up: Return to Daylight",
+      "description": "Press after a Defensive Assist to activate:\nPerforms a forward thrust attack, dealing Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, press or hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 338.6,
+              "dazePct": 244.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 369.4,
+              "dazePct": 255.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 400.2,
+              "dazePct": 266.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 431,
+              "dazePct": 277.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.8,
+              "dazePct": 288.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.6,
+              "dazePct": 299.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523.4,
+              "dazePct": 310.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 554.2,
+              "dazePct": 321.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 585,
+              "dazePct": 333,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 615.8,
+              "dazePct": 344.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 646.6,
+              "dazePct": 355.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 677.4,
+              "dazePct": 366.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 708.2,
+              "dazePct": 377.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 739,
+              "dazePct": 388.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 769.8,
+              "dazePct": 399.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 800.6,
+              "dazePct": 410.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-fading-rays",
+      "type": "special",
+      "name": "Special Attack: Fading Rays",
+      "description": "Press to activate:\nPerforms a rush attack, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.1,
+              "dazePct": 44.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.9,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.7,
+              "dazePct": 48.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.5,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.3,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.1,
+              "dazePct": 54.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.9,
+              "dazePct": 56.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.7,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.5,
+              "dazePct": 60.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.3,
+              "dazePct": 63,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.1,
+              "dazePct": 65.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.9,
+              "dazePct": 67.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.7,
+              "dazePct": 69.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.5,
+              "dazePct": 71.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.3,
+              "dazePct": 73.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.1,
+              "dazePct": 75.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-suns-halo",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Sun's Halo",
+      "description": "With enough Energy, press to activate:\nQuickly charges forward and performs a series of consecutive attacks, dealing massive Ether DMG.\nIf hit by an enemy attack during the charge, triggers a Perfect Block effect, nullifying the damage and increasing the move's Interrupt Level to that of a Heavy Defensive Assist.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 737.4,
+              "dazePct": 433.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 804.5,
+              "dazePct": 453.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 871.6,
+              "dazePct": 473.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 938.7,
+              "dazePct": 493,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1005.8,
+              "dazePct": 512.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1072.9,
+              "dazePct": 532.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1140,
+              "dazePct": 552.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1207.1,
+              "dazePct": 572.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1274.2,
+              "dazePct": 592,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1341.3,
+              "dazePct": 611.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1408.4,
+              "dazePct": 631.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1475.5,
+              "dazePct": 651.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1542.6,
+              "dazePct": 671.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1609.7,
+              "dazePct": 691,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1676.8,
+              "dazePct": 710.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1743.9,
+              "dazePct": 730.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-assault-directive",
+      "type": "special",
+      "name": "Special Attack: Assault Directive",
+      "description": "When an Ultimate or EX Special Attack: Sun's Halo is used, Phaethon performs an assist attack, dealing Ether DMG. This effect can trigger once every 2.5s, and is guaranteed to trigger when using an Ultimate.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 128.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 158.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 174,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-ceremonial-march",
+      "type": "chain",
+      "name": "Chain Attack: Ceremonial March",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nPerforms a coordinated attack with Phaethon, dealing massive Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, press or hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1058.3,
+              "dazePct": 291.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1154.6,
+              "dazePct": 304.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1250.9,
+              "dazePct": 318.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1347.2,
+              "dazePct": 331.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1443.5,
+              "dazePct": 344.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1539.8,
+              "dazePct": 358.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1636.1,
+              "dazePct": 371.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1732.4,
+              "dazePct": 384.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1828.7,
+              "dazePct": 398,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1925,
+              "dazePct": 411.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2021.3,
+              "dazePct": 424.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2117.6,
+              "dazePct": 437.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2213.9,
+              "dazePct": 451.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2310.2,
+              "dazePct": 464.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2406.5,
+              "dazePct": 477.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2502.8,
+              "dazePct": 491.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-total-annihilation",
+      "type": "ultimate",
+      "name": "Ultimate: Total Annihilation",
+      "description": "When Decibel Rating is at or above Blasting, press and select the upper branch to activate:\nAfter charging, performs a downward slash, dealing massive Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, press or hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866.2,
+              "dazePct": 267.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 945,
+              "dazePct": 279.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1023.8,
+              "dazePct": 292.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1102.6,
+              "dazePct": 304.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1181.4,
+              "dazePct": 316.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1260.2,
+              "dazePct": 328.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1339,
+              "dazePct": 340.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1417.8,
+              "dazePct": 353.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1496.6,
+              "dazePct": 365.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1575.4,
+              "dazePct": 377.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1654.2,
+              "dazePct": 389.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1733,
+              "dazePct": 401.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1811.8,
+              "dazePct": 414.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1890.6,
+              "dazePct": 426.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1969.4,
+              "dazePct": 438.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2048.2,
+              "dazePct": 450.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-triumphant-return",
+      "type": "ultimate",
+      "name": "Ultimate: Triumphant Return",
+      "description": "When Decibel Rating is at or above Blasting, press and select the lower branch to activate:\nReleases an energy burst in the surrounding area, dealing massive Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.7,
+              "dazePct": 126.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.4,
+              "dazePct": 132.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 633.1,
+              "dazePct": 138.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 681.8,
+              "dazePct": 144,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 730.5,
+              "dazePct": 149.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 779.2,
+              "dazePct": 155.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 827.9,
+              "dazePct": 161.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 876.6,
+              "dazePct": 167.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 925.3,
+              "dazePct": 173,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 974,
+              "dazePct": 178.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1022.7,
+              "dazePct": 184.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1071.4,
+              "dazePct": 190.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1120.1,
+              "dazePct": 196.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1168.8,
+              "dazePct": 202,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1217.5,
+              "dazePct": 207.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1266.2,
+              "dazePct": 213.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-unbound-swordstorm",
+      "type": "ultimate",
+      "name": "Ultimate: Unbound Swordstorm",
+      "description": "When Decibel Rating is at or above Blasting, press and select the left branch to activate:\nUnleashes consecutive attacks forward, dealing massive Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 973.3,
+              "dazePct": 337.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1061.8,
+              "dazePct": 352.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1150.3,
+              "dazePct": 368.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1238.8,
+              "dazePct": 383.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1327.3,
+              "dazePct": 398.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1415.8,
+              "dazePct": 414.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1504.3,
+              "dazePct": 429.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1592.8,
+              "dazePct": 445.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1681.3,
+              "dazePct": 460.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1769.8,
+              "dazePct": 475.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1858.3,
+              "dazePct": 491.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1946.8,
+              "dazePct": 506.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2035.3,
+              "dazePct": 522.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2123.8,
+              "dazePct": 537.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2212.3,
+              "dazePct": 552.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2300.8,
+              "dazePct": 568.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-eternal-imprisonment",
+      "type": "ultimate",
+      "name": "Ultimate: Eternal Imprisonment",
+      "description": "When Decibel Rating is at or above Blasting, press and select the right branch to activate:\nGathers energy ahead before unleashing a Finishing Move, dealing massive Ether DMG.\nAfter using the skill and with 30 or more Solar Prominence, hold to immediately follow up with the 3rd hit of Basic Attack: Celestial Light.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 997,
+              "dazePct": 251.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1087.7,
+              "dazePct": 262.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1178.4,
+              "dazePct": 274.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1269.1,
+              "dazePct": 285.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1359.8,
+              "dazePct": 297.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1450.5,
+              "dazePct": 308.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1541.2,
+              "dazePct": 320.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1631.9,
+              "dazePct": 331.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1722.6,
+              "dazePct": 343.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1813.3,
+              "dazePct": 354.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1904,
+              "dazePct": 366.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1994.7,
+              "dazePct": 377.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2085.4,
+              "dazePct": 389.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2176.1,
+              "dazePct": 400.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2266.8,
+              "dazePct": 412.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2357.5,
+              "dazePct": 423.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 20%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 450% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 1,125% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 20%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 23.4%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 525% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 1,312% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.23399999999999999,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 23.4%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 26.8%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 600% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 1,499% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.268,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 26.8%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 30.2%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 675% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 1,686% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.302,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 30.2%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 33.6%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 750% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 1,873% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.336,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 33.6%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 37%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 825% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 2,060% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.37,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 37%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Upon entering battle, Pyrois gains 30 Solar Prominence. This effect can trigger once every 180s in Investigation Zone mode. Landing different attacks on enemies grants a certain amount of Solar Prominence, and Pyrois also gains 0.5 Solar Prominence every second while in combat, up to a max of 60.\nWhen Pyrois uses different Ultimates, they gain the following effects:\nUpper Branch - Ultimate: Total Annihilation: Gain 30 Solar Prominence and enter the Mirage state. While in the Mirage state, Pyrois' Ultimate deals 40% increased CRIT DMG against Stunned enemies, and with 30 or more Solar Prominence hold during the 4th hit of Basic Attack: Celestial Light to immediately follow up with the 3rd hit of Basic Attack: Celestial Light. This effect lasts 21s. Repeated triggers reset the duration.\nLower Branch - Ultimate: Triumphant Return: Enter the Sunflare state. While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 40%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence. This effect lasts 200s. Repeated triggers reset the duration.\nLeft Branch - Ultimate: Unbound Swordstorm: Heavy attacks that hit enemies in the Contamination state deal 900% of ATK as additional DMG.\nRight Branch - Ultimate: Eternal Imprisonment: Heavy attacks that hit Stunned enemies trigger the Totalize effect, dealing 2,250% of ATK as additional DMG. Upon activating this skill, the Stun duration of all currently Stunned enemies is extended by 3s. When the Finishing Move hits, the enemy's Stun state ends.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.4,
+            "condition": "While in the Sunflare state, Energy Generation Rate increases by 15%, and DMG dealt increases by 40%, and triggering a Perfect Block with an EX Special Attack grants 10 Solar Prominence.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Radiant Chariot",
+    "additionalAbility": {
+      "name": "Additional Ability: Glorious Legion",
+      "description": "When another character in your squad is a Stun or Support character:\nPyrois' CRIT DMG increases.\nUsing a Chain Attack grants a certain amount of Decibels."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Shadows of Twilight Past",
+      "description": "Upon entering the battlefield, Pyrois gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone mode. CRIT Rate increases by 8%.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.08,
+          "condition": "CRIT Rate increases by 8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Blazing Cavalry",
+      "description": "Using Ultimate: Triumphant Return grants 1,500 Decibels. This effect can trigger once every 180s.\nPyrois's Decibel limit increases by 1,000.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Chains of Fate",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Balefire Horizon",
+      "description": "When Pyrois triggers a Perfect Block with EX Special Attack: Sun's Halo, immediately gain shield equal to 8% of Max HP, lasting 10s. Repeated triggers reset the duration. Pyrois deals 10% extra Daze while shielded.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Youthful Guardian",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Morning Star at Dawn",
+      "description": "Mindscape Effect Hidden",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "pyrois",
+  "gameId": 1551,
+  "nameKo": "피로이스",
+  "nameEn": "Pyrois",
+  "rarity": "S",
+  "attribute": "ether",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 133,
+      "impact": 94,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 94
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 8.1195,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 47,
+        "def": 34
+      },
+      {
+        "hp": 847,
+        "atk": 95,
+        "def": 68
+      },
+      {
+        "hp": 1270,
+        "atk": 142,
+        "def": 101
+      },
+      {
+        "hp": 1694,
+        "atk": 190,
+        "def": 135
+      },
+      {
+        "hp": 2117,
+        "atk": 237,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle63.png"
+}

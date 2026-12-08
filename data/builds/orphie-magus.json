@@ -1,0 +1,81 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "soldier-0-anby",
+        "orphie-magus",
+        "trigger"
+      ],
+      "note": "시유 방어전 사용률 0.38% · 평균 점수 28105 / 위험 강습 사용률 0.97% · 평균 점수 21622"
+    },
+    {
+      "members": [
+        "seed",
+        "orphie-magus",
+        "trigger"
+      ],
+      "note": "시유 방어전 사용률 0.05% · 평균 점수 27625 / 위험 강습 사용률 0.06% · 평균 점수 23417"
+    },
+    {
+      "members": [
+        "soldier-0-anby",
+        "orphie-magus",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.02% · 평균 점수 26603 / 위험 강습 사용률 0.05% · 평균 점수 21691"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/orphie-and-magus"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "orphie-magus",
+  "discSets": [
+    {
+      "fourPc": "shadow-harmony",
+      "twoPc": [
+        "swing-jazz",
+        "moonlight-lullaby"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "astral-voice",
+      "twoPc": [
+        "swing-jazz",
+        "moonlight-lullaby"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critDmg",
+      "critRate"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "energyRegenPct",
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critDmg",
+    "critRate",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

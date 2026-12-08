@@ -1,0 +1,130 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 20% for 40s, stacking up to 2 times, once per use of a skill. Repeated triggers refresh the duration. At 2 stacks, the equipper's Abloom DMG dealt is increased by an additional 35%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 20% for 40s, stacking up to 2 times, once per use of a skill.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 23% for 40s, stacking up to 2 times, once per use of a skill. Repeated triggers refresh the duration. At 2 stacks, the equipper's Abloom DMG dealt is increased by an additional 38.5%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.23,
+          "condition": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 23% for 40s, stacking up to 2 times, once per use of a skill.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 26% for 40s, stacking up to 2 times, once per use of a skill. Repeated triggers refresh the duration. At 2 stacks, the equipper's Abloom DMG dealt is increased by an additional 42%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.26,
+          "condition": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 26% for 40s, stacking up to 2 times, once per use of a skill.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 29% for 40s, stacking up to 2 times, once per use of a skill. Repeated triggers refresh the duration. At 2 stacks, the equipper's Abloom DMG dealt is increased by an additional 45.5%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.29,
+          "condition": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 29% for 40s, stacking up to 2 times, once per use of a skill.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 32% for 40s, stacking up to 2 times, once per use of a skill. Repeated triggers refresh the duration. At 2 stacks, the equipper's Abloom DMG dealt is increased by an additional 50%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.32,
+          "condition": "When an Ice attribute equipper uses a Special Attack or EX Special Attack, their Ice DMG is increased by 32% for 40s, stacking up to 2 times, once per use of a skill.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "frostfall-sickle",
+  "gameId": 14154,
+  "nameKo": "삭월에 끊어지는 서리",
+  "nameEn": "Frostfall Sickle",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyMasteryPct",
+    "value": 0.12
+  },
+  "signatureFor": "promeia",
+  "icon": "/ui/zzz/Weapon_S_1541.png"
+}

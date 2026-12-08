@@ -1,0 +1,2737 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-gentle-notes",
+      "type": "basic",
+      "name": "Basic Attack: Gentle Notes",
+      "description": "Press to activate:\nPerforms up to three attacks forward, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 37.5,
+              "dazePct": 23.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 44,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 115.2,
+              "dazePct": 92.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 41,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 125.7,
+              "dazePct": 97.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44.5,
+              "dazePct": 26.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 52,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 136.2,
+              "dazePct": 101.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 48,
+              "dazePct": 27.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 56,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 146.7,
+              "dazePct": 105.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.5,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 60,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 157.2,
+              "dazePct": 110,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 167.7,
+              "dazePct": 114.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 58.5,
+              "dazePct": 30.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 68,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 178.2,
+              "dazePct": 118.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 188.7,
+              "dazePct": 122.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.5,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 76,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 199.2,
+              "dazePct": 127.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69,
+              "dazePct": 33.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 80,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 209.7,
+              "dazePct": 131.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.5,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 220.2,
+              "dazePct": 135.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 88,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 230.7,
+              "dazePct": 140.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.5,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 92,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 241.2,
+              "dazePct": 144.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 83,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96,
+              "dazePct": 54.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 251.7,
+              "dazePct": 148.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.5,
+              "dazePct": 39.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 100,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 262.2,
+              "dazePct": 153,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 104,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 272.7,
+              "dazePct": 157.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-sway-to-the-music",
+      "type": "dodge",
+      "name": "Dodge: Sway to the Music",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-musical-featherstep",
+      "type": "dodge",
+      "name": "Dash Attack: Musical Featherstep",
+      "description": "Press during a dodge to activate:\nAttacks ahead, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 126.1,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 137.6,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.1,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160.6,
+              "dazePct": 56.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.1,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 183.6,
+              "dazePct": 61.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.1,
+              "dazePct": 63.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.6,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.1,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.6,
+              "dazePct": 70.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.1,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252.6,
+              "dazePct": 74.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 264.1,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 275.6,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 287.1,
+              "dazePct": 81.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 298.6,
+              "dazePct": 84.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-twinkling-rhythm",
+      "type": "dodge",
+      "name": "Dodge Counter: Twinkling Rhythm",
+      "description": "Press during a Perfect Dodge to activate:\nAttacks enemies ahead, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 331.2,
+              "dazePct": 225.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 361.4,
+              "dazePct": 235.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 391.6,
+              "dazePct": 246.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 421.8,
+              "dazePct": 256.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 452,
+              "dazePct": 266.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 482.2,
+              "dazePct": 277.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 512.4,
+              "dazePct": 287.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 542.6,
+              "dazePct": 297.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 572.8,
+              "dazePct": 308,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 603,
+              "dazePct": 318.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 633.2,
+              "dazePct": 328.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663.4,
+              "dazePct": 338.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 693.6,
+              "dazePct": 349.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 723.8,
+              "dazePct": 359.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 754,
+              "dazePct": 369.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 784.2,
+              "dazePct": 380.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entry-skill-moment-of-starglow",
+      "type": "assist",
+      "name": "Entry Skill: Moment of Starglow",
+      "description": "When Robin has at least 120 Starglow, hold or switch her onto the field during combat to consume 120 and activate:\nUnleashes a powerful energy blast against enemies ahead, dealing massive Ether DMG.\nActivating this skill counts as using a Quick Assist.\nUpon activation, Robin exits the Backstage Concerto state and grants all squad members equal to 4% of her Max initial HP for 15s.\nAfter using this skill, the next character's Quick Assist is triggered.\nAfter using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses Special Attack: All Voices Sing With Me.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1484,
+              "dazePct": 176,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1619,
+              "dazePct": 184,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1754,
+              "dazePct": 192,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1889,
+              "dazePct": 200,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2024,
+              "dazePct": 208,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2159,
+              "dazePct": 216,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2294,
+              "dazePct": 224,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2429,
+              "dazePct": 232,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2564,
+              "dazePct": 240,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2699,
+              "dazePct": 248,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2834,
+              "dazePct": 256,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2969,
+              "dazePct": 264,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3104,
+              "dazePct": 272,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3239,
+              "dazePct": 280,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3374,
+              "dazePct": 288,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3509,
+              "dazePct": 296,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-last-minute-entrance",
+      "type": "assist",
+      "name": "Quick Assist: Last-Minute Entrance",
+      "description": "When the active character is launched, press to activate:\nAttack enemies in front, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 37.4,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 40.8,
+              "dazePct": 30.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 44.2,
+              "dazePct": 32.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.6,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 51,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.4,
+              "dazePct": 36.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57.8,
+              "dazePct": 37.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.2,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.6,
+              "dazePct": 40.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.4,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.8,
+              "dazePct": 44.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.2,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.6,
+              "dazePct": 47.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85,
+              "dazePct": 49,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.4,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-soundwave-reverb",
+      "type": "assist",
+      "name": "Defensive Assist: Soundwave Reverb",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nThis skill excels at parrying enemy attacks and reduces the consumption of Assist Points when the character is under intense attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-shining-aid",
+      "type": "assist",
+      "name": "Assist Follow-Up: Shining Aid",
+      "description": "Press after a Defensive Assist to activate:\nAttacks enemies ahead, dealing Ether DMG.\nTriggers the next character's Quick Assist upon activation.\nAfter using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses Special Attack: All Voices Sing With Me and is invulnerable for the duration.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 459.3,
+              "dazePct": 313.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 501.1,
+              "dazePct": 327.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 542.9,
+              "dazePct": 341.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.7,
+              "dazePct": 356.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 626.5,
+              "dazePct": 370.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 668.3,
+              "dazePct": 384.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 710.1,
+              "dazePct": 399.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 751.9,
+              "dazePct": 413.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 793.7,
+              "dazePct": 427.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 835.5,
+              "dazePct": 442,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 877.3,
+              "dazePct": 456.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 919.1,
+              "dazePct": 470.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 960.9,
+              "dazePct": 484.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1002.7,
+              "dazePct": 499.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1044.5,
+              "dazePct": 513.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1086.3,
+              "dazePct": 527.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "counter-assist-neverending-harmony",
+      "type": "assist",
+      "name": "Counter Assist: Neverending Harmony",
+      "description": "When Robin or the on-field character is about to be hit by certain enemies' Control Skills, press to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal Ether DMG.\nWhen pressing to switch to the next character, Robin has a lower priority for triggering a Counter Assist.\nGrants 1 upon activation.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1211.7,
+              "dazePct": 724.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1321.9,
+              "dazePct": 757.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1432.1,
+              "dazePct": 790.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1542.3,
+              "dazePct": 823.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1652.5,
+              "dazePct": 856.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1762.7,
+              "dazePct": 889.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1872.9,
+              "dazePct": 922.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1983.1,
+              "dazePct": 955.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2093.3,
+              "dazePct": 988.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2203.5,
+              "dazePct": 1021.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2313.7,
+              "dazePct": 1054.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2423.9,
+              "dazePct": 1087.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2534.1,
+              "dazePct": 1120.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2644.3,
+              "dazePct": 1153.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2754.5,
+              "dazePct": 1186.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2864.7,
+              "dazePct": 1219.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-perfect-rhythm",
+      "type": "assist",
+      "name": "Assist Follow-Up: Perfect Rhythm",
+      "description": "Activates when another squad member uses a Counter Assist and successfully counters an enemy's Control Skill:\nFires a powerful sound wave forward, dealing Ether DMG.\nCharacter is invulnerable while using this skill.\nAssist Follow-Up: Perfect Rhythm is an Aftershock.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 159,
+              "dazePct": 41.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.5,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 188,
+              "dazePct": 45.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 202.5,
+              "dazePct": 47.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 217,
+              "dazePct": 49.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 231.5,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 246,
+              "dazePct": 53.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 260.5,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 275,
+              "dazePct": 56.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 289.5,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 304,
+              "dazePct": 60.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.5,
+              "dazePct": 62.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 333,
+              "dazePct": 64.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 347.5,
+              "dazePct": 66.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 362,
+              "dazePct": 68.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 376.5,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-all-voices-sing-with-me",
+      "type": "special",
+      "name": "Special Attack: All Voices Sing With Me",
+      "description": "Press to activate, or automatically activates while remaining on the field when Robin is switched out and is no longer the active Agent after using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid:\nLeaps high into the air before unleashing an energy blast around herself, dealing Ether DMG.\nManually activating this skill triggers the next character's Quick Assist.\nIf Robin is switched out and is no longer the active Agent after using this skill, or if the skill activates automatically, Robin enters the state for 80s. Repeated triggers reset the duration. All squad members also gain equal to 2% of Robin's Max initial HP for 15s.\nWhile Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or a Chain Parry. She exits the Backstage Concerto state upon switching in.\nWhile Backstage Concerto is active, all squad members gain the effect, increasing their DEF. When Robin's initial Max HP exceeds 16,000, every additional 1,000 HP increases DEF by X, up to a maximum of X. This effect persists for 15s after Robin exits the Backstage Concerto state. The DEF bonus reaches its maximum when Robin's Max initial HP reaches 26,000.\nAnti-Interrupt Level is increased, and DMG taken is reduced by 40% when this skill is activated manually.\nCharacter is invulnerable when this skill activates automatically.",
+      "levels": []
+    },
+    {
+      "id": "special-attack-songs-in-harmony",
+      "type": "special",
+      "name": "Special Attack: Songs in Harmony",
+      "description": "While Robin is in the state, this skill activates when an attack from another active character in the squad hits an enemy:\nLaunches an attack forward, dealing Ether DMG.\nUpon activation, gains 20 and grants all squad members equal to 4% of Robin's Max initial HP for 15s.\nSpecial Attack: Songs in Harmony is an Aftershock and can be triggered once every 10s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.8,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.6,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.4,
+              "dazePct": 62.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.2,
+              "dazePct": 65,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 216.8,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.6,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 242.4,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 255.2,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268,
+              "dazePct": 80,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 280.8,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 293.6,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 306.4,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 319.2,
+              "dazePct": 90,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 332,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-seismic-chorus",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Seismic Chorus",
+      "description": "When using Special Attack: Songs in Harmony with at least 40 Energy, the skill is upgraded to EX Special Attack: Seismic Chorus:\nContinuously consumes a total of 40 Energy to unleash a powerful sound wave forward, dealing massive Ether DMG.\nRobin's heavy attack DMG is additionally increased based on X% of her Max HP.\nUpon activation, gains 20 and grants all squad members equal to 8% of Robin's Max initial HP for 15s.\nEX Special Attack: Seismic Chorus is an Aftershock.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "chain-attack-booming-beat",
+      "type": "chain",
+      "name": "Chain Attack: Booming Beat",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nFires a powerful sound wave forward, dealing massive Ether DMG.\nAfter using this skill, the next character's Quick Assist is triggered.\nAfter using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses Special Attack: All Voices Sing With Me and is invulnerable for the duration.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 689.3,
+              "dazePct": 102.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 752,
+              "dazePct": 107.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 814.7,
+              "dazePct": 112.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 877.4,
+              "dazePct": 116.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 940.1,
+              "dazePct": 121.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1002.8,
+              "dazePct": 126.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1065.5,
+              "dazePct": 130.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1128.2,
+              "dazePct": 135.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1190.9,
+              "dazePct": 140.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1253.6,
+              "dazePct": 145,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1316.3,
+              "dazePct": 149.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1379,
+              "dazePct": 154.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1441.7,
+              "dazePct": 159.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1504.4,
+              "dazePct": 163.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1567.1,
+              "dazePct": 168.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1629.8,
+              "dazePct": 173.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-stellar-concerto",
+      "type": "ultimate",
+      "name": "Ultimate: Stellar Concerto",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful energy blast, dealing massive Ether DMG.\nUpon activation, gains 1 , and all Armorer characters in the squad recover a fixed 20 Sharpness.\nAfter using this skill, the next character's Quick Assist is triggered.\nAfter using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses Special Attack: All Voices Sing With Me and is invulnerable for the duration.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2282.1,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2489.6,
+              "dazePct": 115.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2697.1,
+              "dazePct": 120.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2904.6,
+              "dazePct": 125.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3112.1,
+              "dazePct": 130.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3319.6,
+              "dazePct": 135.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3527.1,
+              "dazePct": 140.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3734.6,
+              "dazePct": 145.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3942.1,
+              "dazePct": 150.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4149.6,
+              "dazePct": 156,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4357.1,
+              "dazePct": 161.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4564.6,
+              "dazePct": 166.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4772.1,
+              "dazePct": 171.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4979.6,
+              "dazePct": 176.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5187.1,
+              "dazePct": 181.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5394.6,
+              "dazePct": 186.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 10% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.1,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 10% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 11.7% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.11699999999999999,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 11.7% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 13.3% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.133,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 13.3% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 15% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.15,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 15% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 16.7% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.16699999999999998,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 16.7% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 18.3% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.183,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 18.3% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 20% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 . A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Whenever a squad member gains Harmonic Shield, they enter the state, increasing their DMG by 20% for 20s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Polyphonic Resonance",
+    "additionalAbility": {
+      "name": "Additional Ability: Rhythmic Resonance",
+      "description": "When another character in your squad is an Armorer or Stun character:\nUpon entering the battlefield, gain 3,000 Decibels. In Investigation Zone Mode, this effect can trigger once every 600s.\nAll Stun characters in the squad gain 80 ATK. This bonus increases by 12 for each of Robin's levels, up to a maximum increase of 800 ATK."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Life Is Like a Song",
+      "description": "When Robin uses Entry Skill: Moment of Starglow, she gains 2 stacks of Harmonic Protection, stacking up to 2 times.\nWhen granting Harmonic Shield, if Robin has Harmonic Protection, she consumes 1 stack of Harmonic Protection to grant all squad members a special Harmonic Shield.\nThe special Harmonic Shield blocks one instance of DMG exceeding the current Shield amount before being removed.\nUpon entering the battlefield, Robin gains 2 stacks of Harmonic Protection. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhenever Accent Beat is consumed, DMG dealt by all squad members ignores 20% of the target's DEF for 80s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.2,
+          "condition": "Whenever Accent Beat is consumed, DMG dealt by all squad members ignores 20% of the target's DEF for 80s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Talent and Dedication",
+      "description": "When Robin uses an Aftershock, DMG dealt by all squad members ignores 15% of the enemy's All-Attribute DMG RES for 20s. Repeated triggers reset the duration.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Why Do We Sing?",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Onstage and Backstage",
+      "description": "Robin's DMG increases by 10%.\nWhen using Special Attack: Songs in Harmony, if the skill upgrade is not triggered, it is instead upgraded to EX Special Attack: Seismic Chorus at no Energy cost. This effect can trigger once every 60s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "Robin's DMG increases by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "The Song Ends, but We Remain",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "The Sky Is Where Birds Belong",
+      "description": "EX Special Attack: Seismic Chorus is guaranteed to CRIT.\nThe additional heavy attack DMG bonus based on Max HP for EX Special Attack: Seismic Chorus increases to 200% of its original value.\nSharp DMG dealt by all squad members with Guardian Aria increases by 15%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "Sharp DMG dealt by all squad members with Guardian Aria increases by 15%.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "robin",
+  "gameId": 1661,
+  "nameKo": "로빈",
+  "nameEn": "Robin",
+  "icon": "/ui/zzz/IconRoleCircle1661.png",
+  "rarity": "S",
+  "attribute": "ether",
+  "specialty": "defense",
+  "stats": {
+    "base": {
+      "hp": 704,
+      "atk": 108,
+      "impact": 90,
+      "def": 57,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 95,
+      "anomalyMastery": 96
+    },
+    "growth": {
+      "hp": 95.5238,
+      "atk": 6.3517,
+      "def": 7.6993
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 483,
+        "atk": 39,
+        "def": 39
+      },
+      {
+        "hp": 966,
+        "atk": 77,
+        "def": 78
+      },
+      {
+        "hp": 1449,
+        "atk": 116,
+        "def": 117
+      },
+      {
+        "hp": 1932,
+        "atk": 154,
+        "def": 156
+      },
+      {
+        "hp": 2415,
+        "atk": 193,
+        "def": 195
+      }
+    ],
+    "core": [
+      {
+        "hpPct": 0,
+        "atk": 0
+      },
+      {
+        "hpPct": 0.06,
+        "atk": 0
+      },
+      {
+        "hpPct": 0.06,
+        "atk": 25
+      },
+      {
+        "hpPct": 0.12,
+        "atk": 25
+      },
+      {
+        "hpPct": 0.12,
+        "atk": 50
+      },
+      {
+        "hpPct": 0.18,
+        "atk": 50
+      },
+      {
+        "hpPct": 0.18,
+        "atk": 75
+      }
+    ]
+  }
+}

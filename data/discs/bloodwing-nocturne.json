@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "bloodwing-nocturne",
+  "gameId": 34400,
+  "nameKo": "붉은 날개의 야상곡",
+  "nameEn": "Bloodwing Nocturne",
+  "icon": "/ui/zzz/SuitBloodwingNocturne.png",
+  "twoPiece": [
+    {
+      "stat": "energyRegenPct",
+      "value": 0.2,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "The equipper's CRIT DMG increases by 30%, and Daze dealt by attacks increases by 5%. If the equipper is a Stun character, using an EX Special Attack or Chain Attack while their CRIT Rate is greater than or equal to 50% increases all squad members' Sharp DMG dealt by 8% for 25s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+    "effects": [
+      {
+        "stat": "critDmg",
+        "value": 0.3,
+        "condition": "The equipper's CRIT DMG increases by 30%, and Daze dealt by attacks increases by 5%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.08,
+        "condition": "If the equipper is a Stun character, using an EX Special Attack or Chain Attack while their CRIT Rate is greater than or equal to 50% increases all squad members' Sharp DMG dealt by 8% for 25s.",
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  }
+}

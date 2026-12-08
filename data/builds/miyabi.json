@@ -1,0 +1,107 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "miyabi",
+        "nangong-yu",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 5.29% · 평균 점수 27307 / 위험 강습 사용률 9.58% · 평균 점수 24664"
+    },
+    {
+      "members": [
+        "remielle",
+        "miyabi",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 0.49% · 평균 점수 28785 / 위험 강습 사용률 0.89% · 평균 점수 26006"
+    },
+    {
+      "members": [
+        "miyabi",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.29% · 평균 점수 27965"
+    },
+    {
+      "members": [
+        "miyabi",
+        "vivian",
+        "yuzuha"
+      ],
+      "note": "위험 강습 사용률 0.22% · 평균 점수 20616"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/miyabi"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "miyabi",
+  "discSets": [
+    {
+      "fourPc": "branch-blade-song",
+      "twoPc": [
+        "polar-metal",
+        "astral-voice",
+        "hormone-punk",
+        "puffer-electro",
+        "woodpecker-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "polar-metal",
+        "astral-voice",
+        "hormone-punk",
+        "puffer-electro",
+        "branch-blade-song"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "polar-metal",
+      "twoPc": [
+        "woodpecker-electro",
+        "astral-voice",
+        "hormone-punk",
+        "branch-blade-song",
+        "puffer-electro"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "atkPct"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "anomalyProficiency",
+    "atkFlat",
+    "penFlat"
+  ]
+}

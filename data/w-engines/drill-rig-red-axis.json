@@ -1,0 +1,125 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 50% for 10s. This effect can trigger once every 15s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.5,
+          "condition": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 50% for 10s.",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 57.5% for 10s. This effect can trigger once every 15s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.575,
+          "condition": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 57.5% for 10s.",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 65% for 10s. This effect can trigger once every 15s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.65,
+          "condition": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 65% for 10s.",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 72.5% for 10s. This effect can trigger once every 15s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.725,
+          "condition": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 72.5% for 10s.",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 80% for 10s. This effect can trigger once every 15s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.8,
+          "condition": "When launching an EX Special Attack or Chain Attack, Electric DMG from Basic Attacks and Dash Attacks increases by 80% for 10s.",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "drill-rig-red-axis",
+  "gameId": 13111,
+  "nameKo": "굴착기-붉은 축",
+  "nameEn": "Drill Rig - Red Axis",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.2
+  },
+  "signatureFor": "anton",
+  "icon": "/ui/zzz/Weapon_A_1111.png"
+}

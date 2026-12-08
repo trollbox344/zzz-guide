@@ -1,0 +1,2980 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-knights-technique",
+      "type": "basic",
+      "name": "Basic Attack: Knight's Technique",
+      "description": "Press to activate:\nPerforms up to four attacks forward, dealing Physical DMG.\nDuring the 4th hit, press to use Special Attack: Drive Suppression, reducing HP consumption by 50%.\nRestores a small amount of HP on hit.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-full-throttle-starlight",
+      "type": "basic",
+      "name": "Basic Attack: Full-Throttle Starlight",
+      "description": "With enough Determination, hold to activate:\nCharges forward on the motorcycle, then fires a laser beam, dealing massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1043.2,
+              "dazePct": 341.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1138.1,
+              "dazePct": 356.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1233,
+              "dazePct": 372.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1327.9,
+              "dazePct": 387.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1422.8,
+              "dazePct": 403.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1517.7,
+              "dazePct": 419.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1612.6,
+              "dazePct": 434.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1707.5,
+              "dazePct": 450.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1802.4,
+              "dazePct": 465.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1897.3,
+              "dazePct": 481.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1992.2,
+              "dazePct": 497.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2087.1,
+              "dazePct": 512.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2182,
+              "dazePct": 528.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2276.9,
+              "dazePct": 543.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2371.8,
+              "dazePct": 559.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2466.7,
+              "dazePct": 575.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-close-call",
+      "type": "dodge",
+      "name": "Dodge: Close Call!",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dodge-through-the-galaxy",
+      "type": "dodge",
+      "name": "Dodge: Through the Galaxy",
+      "description": "During Special Attack: Drive Suppression, drag the stick/joystick or hold to activate:\nDrifts with the motorcycle, enabling Perfect Dodges for a brief duration.\nIf a Perfect Dodge is successfully triggered, it immediately chains into Dodge Counter: Afterfire Spin.\nDuring this skill, continue dragging the stick/joystick or holding to continue drifting.\nDuring this skill, the duration of Special Attack: Drive Suppression will continue, and upon reaching the maximum duration, it automatically chains into EX Special Attack: Cool Wheelie.\nIf the skill ends early, it automatically chains into Special Attack: Run Wild.\nCharacter is briefly invulnerable and Anti-Interrupt Level increases during this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-starlight-retribution",
+      "type": "dodge",
+      "name": "Dash Attack: Starlight Retribution",
+      "description": "Press during a dodge to activate:\nPerforms a quick forward slash, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45.1,
+              "dazePct": 23.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49.2,
+              "dazePct": 25,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.3,
+              "dazePct": 26.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57.4,
+              "dazePct": 27.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.5,
+              "dazePct": 28.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.6,
+              "dazePct": 29.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.7,
+              "dazePct": 30.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.8,
+              "dazePct": 31.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.9,
+              "dazePct": 32.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82,
+              "dazePct": 33.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.1,
+              "dazePct": 34.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.2,
+              "dazePct": 36,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.3,
+              "dazePct": 37.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.4,
+              "dazePct": 38.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.5,
+              "dazePct": 39.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.6,
+              "dazePct": 40.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-duel-king",
+      "type": "dodge",
+      "name": "Dodge Counter: Duel King",
+      "description": "Press during a Perfect Dodge to activate:\nFires a blast from his arm cannon, dealing Physical DMG.\nIf this skill is triggered via a Perfect Dodge, hitting an enemy restores 10% of Max HP, and it can be chained into the 4th hit of Basic Attack: Knight's Technique.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.5,
+              "dazePct": 97.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.4,
+              "dazePct": 101.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.3,
+              "dazePct": 106.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.2,
+              "dazePct": 110.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.1,
+              "dazePct": 115.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 174,
+              "dazePct": 119.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.9,
+              "dazePct": 124.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.8,
+              "dazePct": 128.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.7,
+              "dazePct": 133.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 217.6,
+              "dazePct": 137.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228.5,
+              "dazePct": 142.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 239.4,
+              "dazePct": 146.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 250.3,
+              "dazePct": 151.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 261.2,
+              "dazePct": 155.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 272.1,
+              "dazePct": 160.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 283,
+              "dazePct": 164.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-afterfire-spin",
+      "type": "dodge",
+      "name": "Dodge Counter: Afterfire Spin",
+      "description": "During Dodge: Through the Galaxy, trigger a Perfect Dodge to activate:\nSpins with the bike to deal Physical DMG to surrounding enemies.\nAfter using this skill, it automatically chains into EX Special Attack: Cool Wheelie.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 198.7,
+              "dazePct": 187,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 216.8,
+              "dazePct": 195.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.9,
+              "dazePct": 204,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 253,
+              "dazePct": 212.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 271.1,
+              "dazePct": 221,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 289.2,
+              "dazePct": 229.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.3,
+              "dazePct": 238,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 325.4,
+              "dazePct": 246.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 343.5,
+              "dazePct": 255,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 361.6,
+              "dazePct": 263.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 379.7,
+              "dazePct": 272,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 397.8,
+              "dazePct": 280.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 415.9,
+              "dazePct": 289,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 434,
+              "dazePct": 297.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 452.1,
+              "dazePct": 306,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 470.2,
+              "dazePct": 314.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-starlight-power-of-bonds",
+      "type": "assist",
+      "name": "Quick Assist: Starlight - Power of Bonds",
+      "description": "When the active character is launched, press to activate:\nFires a blast from his arm cannon ahead, dealing Physical DMG. When HP is above 25%, this skill is replaced with Special Attack: Drive Suppression. This effect can trigger once every 5s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92,
+              "dazePct": 48.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.4,
+              "dazePct": 51,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.8,
+              "dazePct": 53.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.2,
+              "dazePct": 55.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.6,
+              "dazePct": 57.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134,
+              "dazePct": 60.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.4,
+              "dazePct": 62.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.8,
+              "dazePct": 64.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 159.2,
+              "dazePct": 67.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 167.6,
+              "dazePct": 69.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176,
+              "dazePct": 71.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.4,
+              "dazePct": 74,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 192.8,
+              "dazePct": 76.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201.2,
+              "dazePct": 78.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209.6,
+              "dazePct": 80.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218,
+              "dazePct": 83.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-heros-entrance",
+      "type": "assist",
+      "name": "Defensive Assist: Hero's Entrance",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-villains-exit",
+      "type": "assist",
+      "name": "Assist Follow-Up: Villain's Exit",
+      "description": "Press after a Defensive Assist to activate:\nKicks the motorcycle at the target, dealing massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.6,
+              "dazePct": 203.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 250.5,
+              "dazePct": 213,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 271.4,
+              "dazePct": 222.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 292.3,
+              "dazePct": 231.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 313.2,
+              "dazePct": 240.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 334.1,
+              "dazePct": 250.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 355,
+              "dazePct": 259.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 375.9,
+              "dazePct": 268.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 396.8,
+              "dazePct": 278.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.7,
+              "dazePct": 287.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 438.6,
+              "dazePct": 296.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 459.5,
+              "dazePct": 306,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 480.4,
+              "dazePct": 315.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 501.3,
+              "dazePct": 324.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 522.2,
+              "dazePct": 333.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 543.1,
+              "dazePct": 343.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-drive-suppression",
+      "type": "special",
+      "name": "Special Attack: Drive Suppression",
+      "description": "When HP is above 25%, press to activate:\nConsumes HP equal to 16% of Max HP to summon a motorcycle and swiftly crash into enemies, continuously dealing Physical DMG.\nIf attacked by an enemy as the active character shortly upon activating this skill, triggers a block, negating the attack and restoring 5 Determination.\nAfter triggering a block, immediately chains into EX Special Attack: Cool Wheelie.\nAfter the skill continues for a while, it automatically chains into EX Special Attack: Cool Wheelie.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52,
+              "dazePct": 110,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.8,
+              "dazePct": 115,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.6,
+              "dazePct": 120,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.4,
+              "dazePct": 125,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.2,
+              "dazePct": 130,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76,
+              "dazePct": 135,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.8,
+              "dazePct": 140,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.6,
+              "dazePct": 145,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.4,
+              "dazePct": 150,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.2,
+              "dazePct": 155,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100,
+              "dazePct": 160,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.8,
+              "dazePct": 165,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.6,
+              "dazePct": 170,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.4,
+              "dazePct": 175,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.2,
+              "dazePct": 180,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124,
+              "dazePct": 185,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-run-wild",
+      "type": "special",
+      "name": "Special Attack: Run Wild",
+      "description": "Triggers automatically when Dodge: Through the Galaxy is interrupted:\nKicks his motorcycle at enemies, dealing Physical DMG.\nAfter using this skill, it can be chained into Dodge Counter: Duel King.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.1,
+              "dazePct": 58.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.7,
+              "dazePct": 61.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.3,
+              "dazePct": 64.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.9,
+              "dazePct": 66.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.5,
+              "dazePct": 69.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.1,
+              "dazePct": 72.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.7,
+              "dazePct": 74.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.3,
+              "dazePct": 77.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.9,
+              "dazePct": 80.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 131.5,
+              "dazePct": 83,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 138.1,
+              "dazePct": 85.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.7,
+              "dazePct": 88.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.3,
+              "dazePct": 91.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.9,
+              "dazePct": 93.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.5,
+              "dazePct": 96.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171.1,
+              "dazePct": 99.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-cool-wheelie",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Cool Wheelie",
+      "description": "Triggers automatically when Special Attack: Drive Suppression reaches its maximum duration or a block is triggered:\nLifts the motorcycle to attack enemies, dealing Physical DMG.\nOn hit, restores an additional 8 Determination.\nAfter using this skill, with enough Adrenaline, press or hold to chain into EX Special Attack: Rocking Footwork.\nAfter the skill animation ends, automatically chains into Special Attack: Run Wild.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 389.7,
+              "dazePct": 139.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 425.2,
+              "dazePct": 145.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 460.7,
+              "dazePct": 152.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 496.2,
+              "dazePct": 158.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 531.7,
+              "dazePct": 164.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 567.2,
+              "dazePct": 171.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 602.7,
+              "dazePct": 177.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 638.2,
+              "dazePct": 184.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 673.7,
+              "dazePct": 190.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 709.2,
+              "dazePct": 196.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 744.7,
+              "dazePct": 203.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 780.2,
+              "dazePct": 209.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 815.7,
+              "dazePct": 216.1,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 851.2,
+              "dazePct": 222.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 886.7,
+              "dazePct": 228.9,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 922.2,
+              "dazePct": 235.3,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-high-traction-wheels",
+      "type": "exSpecial",
+      "name": "EX Special Attack: High-Traction Wheels",
+      "description": "With enough Adrenaline, hold to activate:\nSlams down with the motorcycle, dealing Physical DMG.\nRestores 30% of Max HP upon activating this skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 929.9,
+              "dazePct": 795.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1014.5,
+              "dazePct": 831.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1099.1,
+              "dazePct": 867.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1183.7,
+              "dazePct": 904,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1268.3,
+              "dazePct": 940.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1352.9,
+              "dazePct": 976.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1437.5,
+              "dazePct": 1012.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1522.1,
+              "dazePct": 1048.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1606.7,
+              "dazePct": 1085,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1691.3,
+              "dazePct": 1121.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1775.9,
+              "dazePct": 1157.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1860.5,
+              "dazePct": 1193.6,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1945.1,
+              "dazePct": 1229.8,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2029.7,
+              "dazePct": 1266,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2114.3,
+              "dazePct": 1302.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2198.9,
+              "dazePct": 1338.4,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-rocking-footwork",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Rocking Footwork",
+      "description": "After activating EX Special Attack: Cool Wheelie and with enough Adrenaline, press or hold to activate:\nUses the motorcycle and hand cannon for a combined attack, dealing Physical DMG.\nUpon activating this skill, restore 15% of Max HP.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 959,
+              "dazePct": 824,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1046.2,
+              "dazePct": 861.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1133.4,
+              "dazePct": 899,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1220.6,
+              "dazePct": 936.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1307.8,
+              "dazePct": 974,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1395,
+              "dazePct": 1011.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1482.2,
+              "dazePct": 1049,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1569.4,
+              "dazePct": 1086.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1656.6,
+              "dazePct": 1124,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1743.8,
+              "dazePct": 1161.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1831,
+              "dazePct": 1199,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1918.2,
+              "dazePct": 1236.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2005.4,
+              "dazePct": 1274,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2092.6,
+              "dazePct": 1311.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2179.8,
+              "dazePct": 1349,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2267,
+              "dazePct": 1386.5,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-knights-swagger",
+      "type": "chain",
+      "name": "Chain Attack: Knight's Swagger",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunches a series of attacks forward, dealing massive Physical DMG.\nUpon activating this skill, gains 15 Determination.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 662.9,
+              "dazePct": 262.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 723.2,
+              "dazePct": 274.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 783.5,
+              "dazePct": 286.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 843.8,
+              "dazePct": 298.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 904.1,
+              "dazePct": 310.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 964.4,
+              "dazePct": 322.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1024.7,
+              "dazePct": 334.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1085,
+              "dazePct": 346.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1145.3,
+              "dazePct": 358.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1205.6,
+              "dazePct": 370.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1265.9,
+              "dazePct": 382.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1326.2,
+              "dazePct": 394.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1386.5,
+              "dazePct": 406.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1446.8,
+              "dazePct": 418.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1507.1,
+              "dazePct": 430.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1567.4,
+              "dazePct": 442.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-starlight-knight-flying-kick",
+      "type": "ultimate",
+      "name": "Ultimate: Starlight Knight Flying Kick",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLeaps into the air and delivers a flying kick at the target, dealing massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1592.1,
+              "dazePct": 449.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1736.9,
+              "dazePct": 469.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1881.7,
+              "dazePct": 490.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2026.5,
+              "dazePct": 510.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2171.3,
+              "dazePct": 531.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2316.1,
+              "dazePct": 551.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2460.9,
+              "dazePct": 572.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2605.7,
+              "dazePct": 592.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2750.5,
+              "dazePct": 613.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2895.3,
+              "dazePct": 633.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3040.1,
+              "dazePct": 654.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3184.9,
+              "dazePct": 674.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3329.7,
+              "dazePct": 695.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3474.5,
+              "dazePct": 715.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3619.3,
+              "dazePct": 736.2,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3764.1,
+              "dazePct": 756.7,
+              "scaling": "sheer",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1. All Physical DMG Starlight - Billy deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nStarlight - Billy restores 60 Adrenaline upon entering the battlefield. In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen his HP is greater than 25%, press to consume HP and activate Special Attack: Drive Suppression. While in combat, each use of this skill increases his CRIT DMG by 45% for 45s. Repeated triggers refresh the duration. When HP is at or below 25%, the DMG he takes is reduced by 50%.\nStarlight - Billy gains Determination when his attacks hit enemies, with the amount depending on the skill used. Determination regenerates slowly while in combat, and is capped at 120. Hitting an enemy with EX Special Attack: Cool Wheelie, activating Chain Attack: Knight's Swagger, or triggering a block restores additional Determination. Triggering a Perfect Dodge by any means restores 3 Determination. This effect can trigger once every 0.5s.\nWhen Determination is greater than or equal to 100, hold to consume 100 Determination and activate Basic Attack: Full-Throttle Starlight.\nHitting an enemy with Basic Attack: Knight's Technique restores a small amount of HP. Hitting an enemy with Dodge Counter: Duel King activated through a Perfect Dodge restores HP. Using EX Special Attack: High-Traction Wheels or EX Special Attack: Rocking Footwork restores HP.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Starlight - Billy gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.45,
+            "condition": "While in combat, each use of this skill increases his CRIT DMG by 45% for 45s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Knight's Resolve",
+    "additionalAbility": {
+      "name": "Additional Ability: Blazing Starlight",
+      "description": "When another character in your squad is a Stun, Defense, or Support character:\nHitting an enemy with EX Special Attack: Cool Wheelie, the 4th hit of Basic Attack: Knight's Technique, Chain Attack, or Ultimate grants 1 stack of Starlight for 45s, up to a maximum of 2 stacks, Only one stack can be obtained per use of a skill. Each stack increases the DMG of Chain Attacks, Ultimates, EX Special Attacks, and Basic Attack: Full-Throttle Starlight by 20%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Heroic Entrance",
+      "description": "Core Passive: Knight's Resolve restores an additional 60 Adrenaline upon entering the battlefield.\nHitting an enemy with an EX Special Attack causes Starlight - Billy's DMG to ignore 18% Physical RES for 45s. Repeated triggers refresh the duration.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Wasteland Automaton",
+      "description": "Increases the DMG dealt by Basic Attack: Full-Throttle Starlight, EX Special Attack: Cool Wheelie, and Ultimate: Starlight Knight Flying Kick by 50%.\nActivating EX Special Attack: Rocking Footwork, EX Special Attack: High-Traction Wheels, or hitting a Stunned enemy with Special Attack: Drive Suppression grants the Turbocharged effect:\nSpecial Attack: Drive Suppression consumes this effect to immediately follow up with EX Special Attack: Cool Wheelie, and increases that instance's CRIT DMG by 50%. Only 1 stack of Turbocharged can be held.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.5,
+          "condition": "Activating EX Special Attack: Rocking Footwork, EX Special Attack: High-Traction Wheels, or hitting a Stunned enemy with Special Attack: Drive Suppression grants the Turbocharged effect: Special Attack: Drive Suppression consumes this effect to immediately follow up with EX Special Attack: Cool Wheelie, and increases that instance's CRIT DMG by 50%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Knight's Chivalry",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Flames of Justice",
+      "description": "While in combat, each use of Special Attack: Drive Suppression increases Starlight - Billy's CRIT DMG by 8%, stacking up to 2 times, and lasting 45s. Repeated triggers reset the duration.\nIf HP is below 35% and Starlight - Billy is not the active character, he continuously recovers HP, up to 35%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.08,
+          "condition": "While in combat, each use of Special Attack: Drive Suppression increases Starlight - Billy's CRIT DMG by 8%, stacking up to 2 times, and lasting 45s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Radiant Armaments",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Starlight Knight",
+      "description": "Ultimate: Starlight Knight Flying Kick and Basic Attack: Full-Throttle Starlight's Sheer DMG increases by 18%.\nLanding the 4th hit of Basic Attack: Knight's Technique, EX Special Attack: Cool Wheelie, or Chain Attack: Knight's Swagger grants 1 stack of Brilliant Starlight, stacking up to 6 times, and gaining at most 1 stack per skill use.\nWhen using Ultimate: Starlight Knight Flying Kick or Basic Attack: Full-Throttle Starlight, consumes up to 2 stacks of Brilliant Starlight, with each stack consumed causing that skill's final hit to deal 100% Sheer Force as additional Physical DMG.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.18,
+          "condition": "Ultimate: Starlight Knight Flying Kick and Basic Attack: Full-Throttle Starlight's Sheer DMG increases by 18%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "starlight-billy",
+  "gameId": 1531,
+  "nameKo": "스타라이트·빌리",
+  "nameEn": "Starlight - Billy",
+  "rarity": "S",
+  "attribute": "physical",
+  "specialty": "rupture",
+  "stats": {
+    "base": {
+      "hp": 683,
+      "atk": 124,
+      "impact": 95,
+      "def": 36,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 0,
+      "anomalyProficiency": 89,
+      "anomalyMastery": 90
+    },
+    "growth": {
+      "hp": 92.7143,
+      "atk": 7.4561,
+      "def": 4.8644
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 469,
+        "atk": 44,
+        "def": 25
+      },
+      {
+        "hp": 938,
+        "atk": 88,
+        "def": 49
+      },
+      {
+        "hp": 1407,
+        "atk": 132,
+        "def": 74
+      },
+      {
+        "hp": 1875,
+        "atk": 177,
+        "def": 98
+      },
+      {
+        "hp": 2344,
+        "atk": 221,
+        "def": 123
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle62.png"
+}

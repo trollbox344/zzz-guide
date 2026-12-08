@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Anomaly Proficiency increases by 90. When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 15% for 40s, stacking up to 2 times. This effect can trigger once per use of a skill and repeated triggers reset the duration. With 2 stacks, the equipper's Anomaly Proficiency increases by an additional 60. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 90,
+          "condition": "The equipper's Anomaly Proficiency increases by 90.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 15% for 40s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Anomaly Proficiency increases by 103. When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 17% for 40s, stacking up to 2 times. This effect can trigger once per use of a skill and repeated triggers reset the duration. With 2 stacks, the equipper's Anomaly Proficiency increases by an additional 69. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 103,
+          "condition": "The equipper's Anomaly Proficiency increases by 103.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.17,
+          "condition": "When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 17% for 40s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Anomaly Proficiency increases by 117. When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 19.5% for 40s, stacking up to 2 times. This effect can trigger once per use of a skill and repeated triggers reset the duration. With 2 stacks, the equipper's Anomaly Proficiency increases by an additional 78. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 117,
+          "condition": "The equipper's Anomaly Proficiency increases by 117.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.195,
+          "condition": "When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 19.5% for 40s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Anomaly Proficiency increases by 130. When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 21% for 40s, stacking up to 2 times. This effect can trigger once per use of a skill and repeated triggers reset the duration. With 2 stacks, the equipper's Anomaly Proficiency increases by an additional 87. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 130,
+          "condition": "The equipper's Anomaly Proficiency increases by 130.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.21,
+          "condition": "When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 21% for 40s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Anomaly Proficiency increases by 145. When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 24% for 40s, stacking up to 2 times. This effect can trigger once per use of a skill and repeated triggers reset the duration. With 2 stacks, the equipper's Anomaly Proficiency increases by an additional 96. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 145,
+          "condition": "The equipper's Anomaly Proficiency increases by 145.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "When the equipper's EX Special Attack or Basic Attack deals Ether DMG, all squad members' DMG dealt increases by 24% for 40s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "neon-fantasies",
+  "gameId": 14151,
+  "nameKo": "네온사인 망상",
+  "nameEn": "Neon Fantasies",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyMasteryPct",
+    "value": 0.12
+  },
+  "signatureFor": "nangong-yu",
+  "icon": "/ui/zzz/Weapon_S_1511.png"
+}

@@ -1,0 +1,3568 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-razor-wire",
+      "type": "basic",
+      "name": "Basic Attack: Razor Wire",
+      "description": "Press to activate:\nLaunch up to five attacks ahead, dealing Physical DMG and Fire DMG.\nWhen the 5th hit lands against an enemy, Evelyn will use her Lunalux Garrote to bind the primary target and enter Binding Seal.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.2,
+              "dazePct": 25.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 62.1,
+              "dazePct": 53.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 78.2,
+              "dazePct": 62.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 186.7,
+              "dazePct": 153,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 223.4,
+              "dazePct": 168.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.9,
+              "dazePct": 26.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 67.8,
+              "dazePct": 56.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 85.4,
+              "dazePct": 65,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 203.7,
+              "dazePct": 160,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 243.8,
+              "dazePct": 176,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60.6,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 73.5,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 92.6,
+              "dazePct": 67.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 220.7,
+              "dazePct": 167,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 264.2,
+              "dazePct": 183.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.3,
+              "dazePct": 29.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 99.8,
+              "dazePct": 70.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 237.7,
+              "dazePct": 174,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 284.6,
+              "dazePct": 191.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70,
+              "dazePct": 30.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84.9,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 107,
+              "dazePct": 73.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 254.7,
+              "dazePct": 181,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 305,
+              "dazePct": 199.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 74.7,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90.6,
+              "dazePct": 66.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 114.2,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 271.7,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 325.4,
+              "dazePct": 206.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.4,
+              "dazePct": 32.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96.3,
+              "dazePct": 68.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 121.4,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 288.7,
+              "dazePct": 195,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 345.8,
+              "dazePct": 214.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 84.1,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 102,
+              "dazePct": 71.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 128.6,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 305.7,
+              "dazePct": 202,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 366.2,
+              "dazePct": 222.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 88.8,
+              "dazePct": 35.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 107.7,
+              "dazePct": 73.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 135.8,
+              "dazePct": 85.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 322.7,
+              "dazePct": 209,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 386.6,
+              "dazePct": 229.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93.5,
+              "dazePct": 36.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 113.4,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 143,
+              "dazePct": 88.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 339.7,
+              "dazePct": 216,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 407,
+              "dazePct": 237.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.2,
+              "dazePct": 37.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 119.1,
+              "dazePct": 78.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 150.2,
+              "dazePct": 91.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 356.7,
+              "dazePct": 223,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 427.4,
+              "dazePct": 245.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 102.9,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 124.8,
+              "dazePct": 81.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 157.4,
+              "dazePct": 94,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 373.7,
+              "dazePct": 230,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 447.8,
+              "dazePct": 253,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 107.6,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 130.5,
+              "dazePct": 83.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 164.6,
+              "dazePct": 96.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 390.7,
+              "dazePct": 237,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 468.2,
+              "dazePct": 260.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 112.3,
+              "dazePct": 41.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 136.2,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 171.8,
+              "dazePct": 99.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 407.7,
+              "dazePct": 244,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 488.6,
+              "dazePct": 268.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 117,
+              "dazePct": 42.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 141.9,
+              "dazePct": 88.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 179,
+              "dazePct": 102.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 424.7,
+              "dazePct": 251,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 509,
+              "dazePct": 276.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 121.7,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 147.6,
+              "dazePct": 91.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 186.2,
+              "dazePct": 105.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 441.7,
+              "dazePct": 258,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 529.4,
+              "dazePct": 283.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passive-bind",
+      "type": "basic",
+      "name": "Passive: Bind",
+      "description": "When Evelyn uses her skills to deal DMG to enemies, she will accumulate Burning Embers.\nWhen Evelyn consumes Burning Embers to activate Garrote or consumes Decibels to perform an Ultimate, she gains 1 Burning Tether Point.\nOnce Evelyn has 3 Burning Tether Points, her next use of Garrote will consume all Burning Tether Points to instead use a lower Interrupt Level version of Chain Attack: Lunalux - Snare.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-garrote-first-form",
+      "type": "basic",
+      "name": "Basic Attack: Garrote - First Form",
+      "description": "When Burning Embers is at 50% or higher, hold or to activate:\nConsume 50% Burning Embers to use Lunalux Garrote to perform a slashing attack, dealing Fire DMG.\nDuring skill activation, Anti-Interrupt level increases, and DMG taken is reduced by 40%.\nAfter using this skill, gain 1 Burning Tether Point.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 226.4,
+              "dazePct": 121.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 247,
+              "dazePct": 126.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 267.6,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 288.2,
+              "dazePct": 137.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 308.8,
+              "dazePct": 143.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 329.4,
+              "dazePct": 149.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 350,
+              "dazePct": 154.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.6,
+              "dazePct": 160.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 391.2,
+              "dazePct": 165.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 411.8,
+              "dazePct": 171.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 432.4,
+              "dazePct": 177.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453,
+              "dazePct": 182.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 473.6,
+              "dazePct": 188.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 494.2,
+              "dazePct": 193.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.8,
+              "dazePct": 199.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.4,
+              "dazePct": 205.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-garrote-second-form",
+      "type": "basic",
+      "name": "Basic Attack: Garrote - Second Form",
+      "description": "When Burning Embers is 50% or higher, after using Basic Attack: Garrote - First Form, continue to hold or to activate:\nConsume 50% Burning Embers to use Lunalux Garrote to perform a follow-up attack, dealing Fire DMG.\nDuring skill activation, Anti-Interrupt level increases, and DMG taken is reduced by 40%.\nAfter using this skill, gain 1 Burning Tether Point.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 245.2,
+              "dazePct": 124.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 267.5,
+              "dazePct": 130.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 289.8,
+              "dazePct": 136.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 312.1,
+              "dazePct": 141.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 334.4,
+              "dazePct": 147.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 356.7,
+              "dazePct": 153.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 379,
+              "dazePct": 159,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 401.3,
+              "dazePct": 164.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 423.6,
+              "dazePct": 170.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 445.9,
+              "dazePct": 176.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 468.2,
+              "dazePct": 181.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 490.5,
+              "dazePct": 187.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 512.8,
+              "dazePct": 193.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.1,
+              "dazePct": 198.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 557.4,
+              "dazePct": 204.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 579.7,
+              "dazePct": 210.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-arc-step",
+      "type": "dodge",
+      "name": "Dodge: Arc Step",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-piercing-ambush",
+      "type": "dodge",
+      "name": "Dash Attack: Piercing Ambush",
+      "description": "Press during a dodge to activate:\nDeliver a kick to the enemy in front, causing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.5,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.5,
+              "dazePct": 33.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77,
+              "dazePct": 34.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.5,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88,
+              "dazePct": 37.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.5,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99,
+              "dazePct": 40.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.5,
+              "dazePct": 41.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115.5,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121,
+              "dazePct": 45.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 126.5,
+              "dazePct": 47.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132,
+              "dazePct": 48.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 137.5,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-strangling-reversal",
+      "type": "dodge",
+      "name": "Dodge Counter: Strangling Reversal",
+      "description": "Press during a Perfect Dodge to activate:\nUse Lunalux Garrote to slash surrounding enemies, dealing Fire DMG;\nWhen the attack hits an enemy, Evelyn will use Lunalux Garrote to bind the primary target and enter Binding Seal.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210.2,
+              "dazePct": 187.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.4,
+              "dazePct": 195.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.6,
+              "dazePct": 204.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 267.8,
+              "dazePct": 212.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 287,
+              "dazePct": 221.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 306.2,
+              "dazePct": 230.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 325.4,
+              "dazePct": 238.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 344.6,
+              "dazePct": 247.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 363.8,
+              "dazePct": 255.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 383,
+              "dazePct": 264.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 402.2,
+              "dazePct": 273.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 421.4,
+              "dazePct": 281.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 440.6,
+              "dazePct": 290.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 459.8,
+              "dazePct": 298.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 479,
+              "dazePct": 307.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 498.2,
+              "dazePct": 316.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-fierce-blade",
+      "type": "assist",
+      "name": "Quick Assist: Fierce Blade",
+      "description": "When the active character is launched, press to activate:\nUse Lunalux Garrote to slash surrounding enemies, dealing Fire DMG.\nWhen the attack hits an enemy, Evelyn will use Lunalux Garrote to bind the primary target and enter Binding Seal.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.1,
+              "dazePct": 77.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.2,
+              "dazePct": 80.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.3,
+              "dazePct": 84.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.4,
+              "dazePct": 87.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.5,
+              "dazePct": 91.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.6,
+              "dazePct": 95.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.7,
+              "dazePct": 98.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 126.8,
+              "dazePct": 102.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.9,
+              "dazePct": 105.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141,
+              "dazePct": 109.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 148.1,
+              "dazePct": 113.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 155.2,
+              "dazePct": 116.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.3,
+              "dazePct": 120.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 169.4,
+              "dazePct": 123.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176.5,
+              "dazePct": 127.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 183.6,
+              "dazePct": 131.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-silent-protection",
+      "type": "assist",
+      "name": "Defensive Assist: Silent Protection",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-course-disruption",
+      "type": "assist",
+      "name": "Assist Follow-Up: Course Disruption",
+      "description": "Press after a Defensive Assist to activate:\nEvelyn slashes with Lunalux Garrote, then triggers an explosion ahead, dealing Fire DMG.\nWhen the attack hits an enemy, Evelyn will use Lunalux Garrote to bind the primary target and enter Binding Seal.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 291.6,
+              "dazePct": 249,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.2,
+              "dazePct": 260.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 344.8,
+              "dazePct": 271.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.4,
+              "dazePct": 283.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398,
+              "dazePct": 294.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 424.6,
+              "dazePct": 306,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 451.2,
+              "dazePct": 317.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 477.8,
+              "dazePct": 328.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 504.4,
+              "dazePct": 340.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 531,
+              "dazePct": 351.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 557.6,
+              "dazePct": 363,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.2,
+              "dazePct": 374.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 610.8,
+              "dazePct": 385.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 637.4,
+              "dazePct": 397.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 664,
+              "dazePct": 408.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 690.6,
+              "dazePct": 420,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-locked-position",
+      "type": "special",
+      "name": "Special Attack: Locked Position",
+      "description": "Before entering Binding Seal, press or to activate:\nUse Lunalux Garrote to pull the enemy and charge forward with a kick, dealing Fire DMG.\nWhen the attack hits the enemy, Evelyn will use Lunalux Garrote to bind the primary target and enter Binding Seal.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.3,
+              "dazePct": 52.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 57.1,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.9,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 66.7,
+              "dazePct": 59.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 71.5,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76.3,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 81.1,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.9,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90.7,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.5,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100.3,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 105.1,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 109.9,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 114.7,
+              "dazePct": 83.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 119.5,
+              "dazePct": 85.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 124.3,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-binding-sunder-first-form",
+      "type": "special",
+      "name": "Special Attack: Binding Sunder - First Form",
+      "description": "After entering Binding Seal, press or hold to activate:\nCentered on the target affected by Binding Seal, tether surrounding enemies and detonate an explosion, dealing Fire DMG. Binding Seal will end after detonation.\nDodge enemy attacks upon activating the skill, and if a Perfect Dodge is triggered, gain an additional 25% Burning Embers.\nAfter tethering surrounding enemies, press to cancel detonation and immediately follow up with the Basic Attack's 3rd hit.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 40.4,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 34,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 44.1,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 37.1,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 47.8,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 40.2,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 51.5,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 43.3,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 55.2,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 46.4,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 58.9,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 49.5,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 62.6,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 52.6,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 66.3,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 55.7,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 70,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 58.8,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 73.7,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 61.9,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 77.4,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 65,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 81.1,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 68.1,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 84.8,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 71.2,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 88.5,
+              "dazePct": 65.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 74.3,
+              "dazePct": 54.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 92.2,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 77.4,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 95.9,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 80.5,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-binding-sunder-final-form",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Binding Sunder - Final Form",
+      "description": "After entering Binding Seal and with enough Energy, press or hold to activate:\nCentered on the target affected by Binding Seal, tether surrounding enemies and detonate an explosion, dealing massive Fire DMG. Binding Seal will end after detonation.\nDodge enemy attacks upon activating the skill, and if a Perfect Dodge is triggered, gain an additional 25% Burning Embers.\nAfter pulling in surrounding enemies, press to cancel detonation and immediately follow up with the Basic Attack's 3rd hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 541.2,
+              "dazePct": 437.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 59.6,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 590.4,
+              "dazePct": 457,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 65.1,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 639.6,
+              "dazePct": 476.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 70.6,
+              "dazePct": 65.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 688.8,
+              "dazePct": 496.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 76.1,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 738,
+              "dazePct": 516.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 81.6,
+              "dazePct": 70.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 787.2,
+              "dazePct": 536.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 87.1,
+              "dazePct": 73.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 836.4,
+              "dazePct": 556.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 92.6,
+              "dazePct": 76.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 885.6,
+              "dazePct": 576.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 98.1,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 934.8,
+              "dazePct": 596.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 103.6,
+              "dazePct": 82,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 984,
+              "dazePct": 616.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 109.1,
+              "dazePct": 84.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1033.2,
+              "dazePct": 636.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 114.6,
+              "dazePct": 87.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1082.4,
+              "dazePct": 656,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 120.1,
+              "dazePct": 90.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1131.6,
+              "dazePct": 675.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 125.6,
+              "dazePct": 93.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1180.8,
+              "dazePct": 695.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 131.1,
+              "dazePct": 96,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1230,
+              "dazePct": 715.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 136.6,
+              "dazePct": 98.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Bind",
+              "dmgPct": 1279.2,
+              "dazePct": 735.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 142.1,
+              "dazePct": 101.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-lunalux-snare",
+      "type": "chain",
+      "name": "Chain Attack: Lunalux - Snare",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nEvelyn slashes in front with multiple Lunalux Garrotes and detonates an explosion, dealing massive Fire DMG to enemies in the area.\nWhen the attack hits an enemy, Evelyn uses Lunalux Garrote to bind the primary target and enters Binding Seal.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 829.3,
+              "dazePct": 236.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 904.7,
+              "dazePct": 247.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 980.1,
+              "dazePct": 258.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1055.5,
+              "dazePct": 269,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1130.9,
+              "dazePct": 279.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1206.3,
+              "dazePct": 290.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1281.7,
+              "dazePct": 301.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1357.1,
+              "dazePct": 312.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1432.5,
+              "dazePct": 323,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1507.9,
+              "dazePct": 333.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1583.3,
+              "dazePct": 344.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1658.7,
+              "dazePct": 355.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1734.1,
+              "dazePct": 366.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1809.5,
+              "dazePct": 377,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1884.9,
+              "dazePct": 387.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1960.3,
+              "dazePct": 398.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-lunalux-garrote-timbre",
+      "type": "ultimate",
+      "name": "Ultimate: Lunalux Garrote - Timbre",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nEvelyn slashes in front with multiple Lunalux Garrotes and detonates an explosion, dealing massive Fire DMG to enemies in the area.\nUpon activating this skill, Evelyn removes her jacket and enters the Dance of Awakened Fire state, which lasts for the entire battle. While in the Dance of Awakened Fire state, when Evelyn consumes Burning Tether Points to activate Chain Attack: Lunalux - Snare, she will retain 1 point of Burning Tether Point. When the attack hits an enemy, Evelyn uses Lunalux Garrote to bind the primary target, entering Binding Seal.\nCharacter is invulnerable while using this skill.\nAfter using this skill, gain 1 Burning Tether Point.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1988.5,
+              "dazePct": 260.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2169.3,
+              "dazePct": 272.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2350.1,
+              "dazePct": 284.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2530.9,
+              "dazePct": 296.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2711.7,
+              "dazePct": 308,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2892.5,
+              "dazePct": 319.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3073.3,
+              "dazePct": 331.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3254.1,
+              "dazePct": 343.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3434.9,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3615.7,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3796.5,
+              "dazePct": 379.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3977.3,
+              "dazePct": 391.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4158.1,
+              "dazePct": 403.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4338.9,
+              "dazePct": 415.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4519.7,
+              "dazePct": 427,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4700.5,
+              "dazePct": 438.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-lunalux-garrote-shadow",
+      "type": "ultimate",
+      "name": "Ultimate: Lunalux Garrote - Shadow",
+      "description": "While under the Dance of Awakened Fire state, and when Decibel Rating is at Maximum, press to activate:\nEvelyn slashes in front with multiple Lunalux Garrotes and detonates an explosion, dealing massive Fire DMG to enemies in the area.\nWhen the attack hits an enemy, Evelyn uses Lunalux Garrote to bind the primary target and enters Binding Seal.\nCharacter is invulnerable while using this skill.\nAfter using this skill, gain 1 Burning Tether Point.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1988.5,
+              "dazePct": 260.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2169.3,
+              "dazePct": 272.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2350.1,
+              "dazePct": 284.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2530.9,
+              "dazePct": 296.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2711.7,
+              "dazePct": 308,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2892.5,
+              "dazePct": 319.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3073.3,
+              "dazePct": 331.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3254.1,
+              "dazePct": 343.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3434.9,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3615.7,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3796.5,
+              "dazePct": 379.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3977.3,
+              "dazePct": 391.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4158.1,
+              "dazePct": 403.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4338.9,
+              "dazePct": 415.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4519.7,
+              "dazePct": 427,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4700.5,
+              "dazePct": 438.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 12.5%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.125,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 12.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 14.6%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.146,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 14.6%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 16.7%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.16699999999999998,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 16.7%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 18.8%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.188,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 18.8%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 20.8%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.20800000000000002,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 20.8%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 23%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.23,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 23%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 25%. After leaving Binding Seal, she retains the buff for 10s. If Evelyn switches to another character while in Binding Seal, she will automatically follow up with Special Attack: Binding Sunder - First Form.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.25,
+            "condition": "Upon entering Binding Seal, Evelyn's CRIT Rate increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Entangle",
+    "additionalAbility": {
+      "name": "Additional Ability: Ambush Point",
+      "description": "When another character in your squad is a Stun or Support character:\nEvelyn's Chain Attack and Ultimate DMG increases by 30%. When Evelyn's CRIT Rate is at or over 80%, the DMG multiplier for her Chain Attack: Lunalux - Snare, Ultimate: Lunalux Garrote - Timbre and Ultimate: Lunalux Garrote - Shadow increases to 125% of the original value."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Dreamweave",
+      "description": "Upon entering the battlefield, Evelyn immediately gains 1,500 Decibels.\nEnemies affected by Binding Seal will be Bound. When Evelyn attacks Bound enemies, she ignores 12% of their DEF.\nWhen Evelyn uses Special Attack: Binding Sunder - First Form or EX Special Attack: Binding Sunder - Final Form, the Bound effect spreads to all enemies hit by the skill. This spread Bound effect lasts for 10s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Dance of Fire",
+      "description": "Evelyn's ATK increases by 15%.\nWhen Evelyn uses Basic Attack: Garrote - First Form or Basic Attack: Garrote - Second Form, the Burning Embers consumed will be returned. This effect can trigger once every 25s.\nWhen Evelyn consumes Burning Tether Point to trigger Chain Attack: Lunalux - Snare, the skill's Interrupt Level increases.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.15,
+          "condition": "Evelyn's ATK increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Metamorphosis",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Fate's Melody",
+      "description": "Upon activating a Chain Attack or Ultimate, Evelyn immediately gains a shield equal to 10% of her Max HP. While this shield exists, Evelyn's CRIT DMG increases by 40%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.4,
+          "condition": "While this shield exists, Evelyn's CRIT DMG increases by 40%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Crimson Threads Like the Dawn",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Bond of Light and Shadow",
+      "description": "When activating her Chain Attack or Ultimate, Evelyn gains Shadowstring Edge for 20s.\nDuring Shadowstring Edge, when Evelyn hits enemies with a Basic Attack, Dash Attack, Special Attack, or EX Special Attack, an additional Lunalux Garrote will be released for a follow-up attack, dealing Fire DMG equal to 375% of Evelyn's ATK. This DMG is considered Chain Attack DMG and can trigger up to 16 times. The number of triggers will be refreshed each time Shadowstring Edge is gained.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "evelyn",
+  "gameId": 1321,
+  "nameKo": "이블린",
+  "nameEn": "Evelyn",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 626,
+      "atk": 134,
+      "impact": 93,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 92
+    },
+    "growth": {
+      "hp": 84.9779,
+      "atk": 8.1654,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 48,
+        "def": 34
+      },
+      {
+        "hp": 859,
+        "atk": 95,
+        "def": 68
+      },
+      {
+        "hp": 1289,
+        "atk": 143,
+        "def": 101
+      },
+      {
+        "hp": 1719,
+        "atk": 191,
+        "def": 135
+      },
+      {
+        "hp": 2149,
+        "atk": 239,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle37.png"
+}

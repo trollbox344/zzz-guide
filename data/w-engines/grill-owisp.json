@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Fire DMG increases by 15%. When the equipper's HP decreases, their CRIT Rate increases by 15% for 5s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "The equipper's Fire DMG increases by 15%.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.15,
+          "condition": "When the equipper's HP decreases, their CRIT Rate increases by 15% for 5s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Fire DMG increases by 17.25%. When the equipper's HP decreases, their CRIT Rate increases by 17.25% for 5s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.1725,
+          "condition": "The equipper's Fire DMG increases by 17.25%.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.1725,
+          "condition": "When the equipper's HP decreases, their CRIT Rate increases by 17.25% for 5s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Fire DMG increases by 19.5%. When the equipper's HP decreases, their CRIT Rate increases by 19.5% for 5s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.195,
+          "condition": "The equipper's Fire DMG increases by 19.5%.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.195,
+          "condition": "When the equipper's HP decreases, their CRIT Rate increases by 19.5% for 5s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Fire DMG increases by 21.75%. When the equipper's HP decreases, their CRIT Rate increases by 21.75% for 5s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2175,
+          "condition": "The equipper's Fire DMG increases by 21.75%.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.2175,
+          "condition": "When the equipper's HP decreases, their CRIT Rate increases by 21.75% for 5s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Fire DMG increases by 24%. When the equipper's HP decreases, their CRIT Rate increases by 24% for 5s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.24,
+          "condition": "The equipper's Fire DMG increases by 24%.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.24,
+          "condition": "When the equipper's HP decreases, their CRIT Rate increases by 24% for 5s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "grill-owisp",
+  "gameId": 13144,
+  "nameKo": "어스름한 밤의 화염",
+  "nameEn": "Grill O'Wisp",
+  "rarity": "A",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.1
+  },
+  "signatureFor": "manato",
+  "icon": "/ui/zzz/Weapon_A_1441.png"
+}

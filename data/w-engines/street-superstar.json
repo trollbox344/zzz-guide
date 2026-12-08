@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Whenever a squad member launches a Chain Attack, the equipper gains 1 Charge stack, stacking up to 3 times. Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 15%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Whenever a squad member launches a Chain Attack, the equipper gains 1 Charge stack, stacking up to 3 times. Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 17.2%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.172,
+          "condition": "Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 17.2%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Whenever a squad member launches a Chain Attack, the equipper gains 1 Charge stack, stacking up to 3 times. Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 19.5%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.195,
+          "condition": "Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 19.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Whenever a squad member launches a Chain Attack, the equipper gains 1 Charge stack, stacking up to 3 times. Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 21.7%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.217,
+          "condition": "Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 21.7%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Whenever a squad member launches a Chain Attack, the equipper gains 1 Charge stack, stacking up to 3 times. Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 24%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "Upon activating their own Ultimate, the equipper consumes all Charge stacks, and each stack increases the skill's DMG by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "street-superstar",
+  "gameId": 13001,
+  "nameKo": "거리의 슈퍼스타",
+  "nameEn": "Street Superstar",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_01.png"
+}

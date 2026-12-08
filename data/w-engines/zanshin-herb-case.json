@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "CRIT Rate increases by 10%. Dash Attack Electric DMG increases by 40%. When any squad member applies an Attribute Anomaly or Stuns an enemy, the equipper's CRIT Rate increases by an additional 10% for 12s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.1,
+          "condition": "CRIT Rate increases by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.4,
+          "condition": "Dash Attack Electric DMG increases by 40%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "CRIT Rate increases by 11.5%. Dash Attack Electric DMG increases by 46%. When any squad member applies an Attribute Anomaly or Stuns an enemy, the equipper's CRIT Rate increases by an additional 11.5% for 12s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.115,
+          "condition": "CRIT Rate increases by 11.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.46,
+          "condition": "Dash Attack Electric DMG increases by 46%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "CRIT Rate increases by 13%. Dash Attack Electric DMG increases by 52%. When any squad member applies an Attribute Anomaly or Stuns an enemy, the equipper's CRIT Rate increases by an additional 13% for 12s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.13,
+          "condition": "CRIT Rate increases by 13%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.52,
+          "condition": "Dash Attack Electric DMG increases by 52%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "CRIT Rate increases by 14.5%. Dash Attack Electric DMG increases by 58%. When any squad member applies an Attribute Anomaly or Stuns an enemy, the equipper's CRIT Rate increases by an additional 14.5% for 12s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.145,
+          "condition": "CRIT Rate increases by 14.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.58,
+          "condition": "Dash Attack Electric DMG increases by 58%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "CRIT Rate increases by 16%. Dash Attack Electric DMG increases by 64%. When any squad member applies an Attribute Anomaly or Stuns an enemy, the equipper's CRIT Rate increases by an additional 16% for 12s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.16,
+          "condition": "CRIT Rate increases by 16%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.64,
+          "condition": "Dash Attack Electric DMG increases by 64%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "zanshin-herb-case",
+  "gameId": 14120,
+  "nameKo": "잔심의 청낭",
+  "nameEn": "Zanshin Herb Case",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critDmg",
+    "value": 0.192
+  },
+  "signatureFor": "harumasa",
+  "icon": "/ui/zzz/Weapon_S_1201.png"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "monument-of-the-star",
+  "gameId": 34300,
+  "nameKo": "별의 비석",
+  "nameEn": "Monument of the Star",
+  "icon": "/ui/zzz/SuitMonumentoftheStar.png",
+  "twoPiece": [
+    {
+      "stat": "defPct",
+      "value": 0.16,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "The equipper's CRIT Rate increases by 12%. When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF.",
+    "effects": [
+      {
+        "stat": "critRate",
+        "value": 0.12,
+        "condition": "The equipper's CRIT Rate increases by 12%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "defReduction",
+        "value": 0.2,
+        "condition": "When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  }
+}

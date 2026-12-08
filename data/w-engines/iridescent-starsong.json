@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Shield granted by the equipper is increased by 15%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 15% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 8.5% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "When the equipper grants Shield, the whole squad's Laceration DMG increases by 15% for 20s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.085,
+          "condition": "When the equipper launches an Aftershock, all squad members' DMG increases by 8.5% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Shield granted by the equipper is increased by 17.3%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 17.3% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 9.8% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.17300000000000001,
+          "condition": "When the equipper grants Shield, the whole squad's Laceration DMG increases by 17.3% for 20s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.098,
+          "condition": "When the equipper launches an Aftershock, all squad members' DMG increases by 9.8% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Shield granted by the equipper is increased by 19.5%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 19.5% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 11% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.195,
+          "condition": "When the equipper grants Shield, the whole squad's Laceration DMG increases by 19.5% for 20s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.11,
+          "condition": "When the equipper launches an Aftershock, all squad members' DMG increases by 11% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Shield granted by the equipper is increased by 21.8%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 21.8% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 12.3% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.218,
+          "condition": "When the equipper grants Shield, the whole squad's Laceration DMG increases by 21.8% for 20s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.12300000000000001,
+          "condition": "When the equipper launches an Aftershock, all squad members' DMG increases by 12.3% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Shield granted by the equipper is increased by 24%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 24% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 13.6% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "When the equipper grants Shield, the whole squad's Laceration DMG increases by 24% for 20s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.136,
+          "condition": "When the equipper launches an Aftershock, all squad members' DMG increases by 13.6% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "iridescent-starsong",
+  "gameId": 14166,
+  "nameKo": "은하의 운율",
+  "nameEn": "Iridescent Starsong",
+  "icon": "/ui/zzz/Weapon_S_1661.png",
+  "rarity": "S",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "robin"
+}

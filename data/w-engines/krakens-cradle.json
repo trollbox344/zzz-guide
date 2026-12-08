@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the equipper's HP decreases, their Ice Sheer DMG increases by 6%, stacking up to 3 times and lasting 25s. The duration of each stack is calculated separately. This effect can trigger once every 0.5s. When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 20%.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.06,
+          "condition": "When the equipper's HP decreases, their Ice Sheer DMG increases by 6%, stacking up to 3 times and lasting 25s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When the equipper's HP decreases, their Ice Sheer DMG increases by 7%, stacking up to 3 times and lasting 25s. The duration of each stack is calculated separately. This effect can trigger once every 0.5s. When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 23%.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.07,
+          "condition": "When the equipper's HP decreases, their Ice Sheer DMG increases by 7%, stacking up to 3 times and lasting 25s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.23,
+          "condition": "When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 23%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When the equipper's HP decreases, their Ice Sheer DMG increases by 8%, stacking up to 3 times and lasting 25s. The duration of each stack is calculated separately. This effect can trigger once every 0.5s. When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 26%.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.08,
+          "condition": "When the equipper's HP decreases, their Ice Sheer DMG increases by 8%, stacking up to 3 times and lasting 25s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When the equipper's HP decreases, their Ice Sheer DMG increases by 9%, stacking up to 3 times and lasting 25s. The duration of each stack is calculated separately. This effect can trigger once every 0.5s. When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 29%.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.09,
+          "condition": "When the equipper's HP decreases, their Ice Sheer DMG increases by 9%, stacking up to 3 times and lasting 25s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.29,
+          "condition": "When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 29%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When the equipper's HP decreases, their Ice Sheer DMG increases by 10%, stacking up to 3 times and lasting 25s. The duration of each stack is calculated separately. This effect can trigger once every 0.5s. When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 32%.",
+      "effects": [
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.1,
+          "condition": "When the equipper's HP decreases, their Ice Sheer DMG increases by 10%, stacking up to 3 times and lasting 25s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "When the equipper's HP falls to 50% of Max HP or below, CRIT Rate increases by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "krakens-cradle",
+  "gameId": 14105,
+  "nameKo": "크라켄의 요람",
+  "nameEn": "Kraken's Cradle",
+  "rarity": "S",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "yidhari",
+  "icon": "/ui/zzz/Weapon_S_1051.png"
+}

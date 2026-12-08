@@ -1,0 +1,110 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When launching an Aftershock, the equipper's Physical DMG increases by 15%, and their Daze inflicted increases by 10% for 10s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "When launching an Aftershock, the equipper's Physical DMG increases by 15%, and their Daze inflicted increases by 10% for 10s.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When launching an Aftershock, the equipper's Physical DMG increases by 17.3%, and their Daze inflicted increases by 11.5% for 10s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.17300000000000001,
+          "condition": "When launching an Aftershock, the equipper's Physical DMG increases by 17.3%, and their Daze inflicted increases by 11.5% for 10s.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When launching an Aftershock, the equipper's Physical DMG increases by 19.5%, and their Daze inflicted increases by 13% for 10s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.195,
+          "condition": "When launching an Aftershock, the equipper's Physical DMG increases by 19.5%, and their Daze inflicted increases by 13% for 10s.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When launching an Aftershock, the equipper's Physical DMG increases by 21.8%, and their Daze inflicted increases by 14.5% for 10s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.218,
+          "condition": "When launching an Aftershock, the equipper's Physical DMG increases by 21.8%, and their Daze inflicted increases by 14.5% for 10s.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When launching an Aftershock, the equipper's Physical DMG increases by 24%, and their Daze inflicted increases by 16% for 10s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.24,
+          "condition": "When launching an Aftershock, the equipper's Physical DMG increases by 24%, and their Daze inflicted increases by 16% for 10s.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "box-cutter",
+  "gameId": 13135,
+  "nameKo": "커터칼",
+  "nameEn": "Box Cutter",
+  "rarity": "A",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.06
+  },
+  "signatureFor": "pulchra",
+  "icon": "/ui/zzz/Weapon_A_1351.png"
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "freedom-blues",
+  "gameId": 31300,
+  "nameKo": "자유의 블루스",
+  "nameEn": "Freedom Blues",
+  "twoPiece": [
+    {
+      "stat": "anomalyProficiency",
+      "value": 30,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When an EX Special Attack hits an enemy, reduce the target's Anomaly Buildup RES to the equipper's Attribute by 20% for 8s. This effect does not stack with others of the same attribute.",
+    "effects": []
+  },
+  "icon": "/ui/zzz/SuitFreedomBlues.png"
+}

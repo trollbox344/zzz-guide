@@ -1,0 +1,96 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "nekomata",
+        "dialyn",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.11% · 평균 점수 30572 / 위험 강습 사용률 0.14% · 평균 점수 24187"
+    },
+    {
+      "members": [
+        "nekomata",
+        "norma",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.08% · 평균 점수 28893 / 위험 강습 사용률 0.04% · 평균 점수 24437"
+    },
+    {
+      "members": [
+        "nekomata",
+        "roxy",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.05% · 평균 점수 32840"
+    },
+    {
+      "members": [
+        "nekomata",
+        "dialyn",
+        "rina"
+      ],
+      "note": "위험 강습 사용률 0.04% · 평균 점수 22580"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/nekomata"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "nekomata",
+  "discSets": [
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "puffer-electro",
+        "branch-blade-song",
+        "fanged-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "fanged-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "critDmg",
+      "atkPct"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

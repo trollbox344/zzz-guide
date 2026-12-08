@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When attacked, reduces the attacker's DMG by 6% for 12s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.06,
+          "condition": "When attacked, reduces the attacker's DMG by 6% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When attacked, reduces the attacker's DMG by 7% for 12s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.07,
+          "condition": "When attacked, reduces the attacker's DMG by 7% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When attacked, reduces the attacker's DMG by 8% for 12s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.08,
+          "condition": "When attacked, reduces the attacker's DMG by 8% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When attacked, reduces the attacker's DMG by 9% for 12s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.09,
+          "condition": "When attacked, reduces the attacker's DMG by 9% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When attacked, reduces the attacker's DMG by 10% for 12s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "When attacked, reduces the attacker's DMG by 10% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "identity-inflection",
+  "gameId": 12014,
+  "nameKo": "「아이덴티티」-인플렉션",
+  "nameEn": "[Identity] Inflection",
+  "rarity": "B",
+  "specialty": "defense",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.128
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_14.png"
+}

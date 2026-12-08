@@ -1,0 +1,3592 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-capriccio",
+      "type": "basic",
+      "name": "Basic Attack: \"Capriccio\"",
+      "description": "Press to activate:\nPerform up to three attacks forward, dealing Ether DMG.\nDuring the 3rd-hit, hold to charge, drawing enemies in and expanding the attack range for a stronger attack.\nAfter using other skills, hold to initiate the 3rd-hit directly.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 43.8,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 59.1,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 120.9,
+              "dazePct": 114.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 270.7,
+              "dazePct": 219.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 47.8,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64.5,
+              "dazePct": 59,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 131.9,
+              "dazePct": 120.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 295.4,
+              "dazePct": 229.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.8,
+              "dazePct": 45.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 69.9,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 142.9,
+              "dazePct": 125.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 320.1,
+              "dazePct": 239.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.8,
+              "dazePct": 47,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 75.3,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 153.9,
+              "dazePct": 130.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 344.8,
+              "dazePct": 249.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.8,
+              "dazePct": 48.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 80.7,
+              "dazePct": 66.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 164.9,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 369.5,
+              "dazePct": 259.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.8,
+              "dazePct": 50.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 86.1,
+              "dazePct": 69.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 175.9,
+              "dazePct": 141.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 394.2,
+              "dazePct": 269.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67.8,
+              "dazePct": 52.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 91.5,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 186.9,
+              "dazePct": 146.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 418.9,
+              "dazePct": 279.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 71.8,
+              "dazePct": 54.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96.9,
+              "dazePct": 74.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 197.9,
+              "dazePct": 151.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 443.6,
+              "dazePct": 289.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.8,
+              "dazePct": 56.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 102.3,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 208.9,
+              "dazePct": 157.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 468.3,
+              "dazePct": 299.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.8,
+              "dazePct": 58.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 107.7,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 219.9,
+              "dazePct": 162.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 493,
+              "dazePct": 309.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 83.8,
+              "dazePct": 60.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 113.1,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 230.9,
+              "dazePct": 167.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 517.7,
+              "dazePct": 319.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.8,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 118.5,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 241.9,
+              "dazePct": 173.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 542.4,
+              "dazePct": 329.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 91.8,
+              "dazePct": 64.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 123.9,
+              "dazePct": 87.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 252.9,
+              "dazePct": 178.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 567.1,
+              "dazePct": 339.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.8,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 129.3,
+              "dazePct": 90.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 263.9,
+              "dazePct": 183.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 591.8,
+              "dazePct": 349.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 99.8,
+              "dazePct": 67.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 134.7,
+              "dazePct": 92.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 274.9,
+              "dazePct": 189,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 616.5,
+              "dazePct": 359.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 103.8,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 140.1,
+              "dazePct": 95.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Min",
+              "dmgPct": 285.9,
+              "dazePct": 194.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit Max",
+              "dmgPct": 641.2,
+              "dazePct": 369.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-interlude",
+      "type": "basic",
+      "name": "Basic Attack: Interlude",
+      "description": "While in the Idyllic Cadenza state, press to activate:\nRelease Tremolo forward to attack, dealing Ether DMG.\nA Quick Assist will be triggered when this skill hits an enemy.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (x2)",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "5th-Hit (x2)",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-chorus",
+      "type": "basic",
+      "name": "Basic Attack: Chorus",
+      "description": "While in the Idyllic Cadenza state, press during a Perfect Dodge to activate:\nLaunch multiple Tremolo attacks at enemies in front, dealing massive Ether DMG.\nA Quick Assist will be triggered when this skill hits an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "(% x4)",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-finale",
+      "type": "basic",
+      "name": "Basic Attack: Finale",
+      "description": "While in the Idyllic Cadenza state, hold to activate:\nRelease Tremolo forward to attack, dealing Ether DMG and exit the Idyllic Cadenza state.\nUpon activation of the skill, it grants the buff from Core Passive: \"Graceful Andante\".\nWith enough Energy, consumes Energy to follow up with 1 Tremolo and 3 Tone Clusters. This Tremolo attack released is considered an EX Special Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-mini-waltz",
+      "type": "dodge",
+      "name": "Dodge: \"Mini Waltz\"",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-lunar-eclipse-melody",
+      "type": "dodge",
+      "name": "Dash Attack: \"Lunar Eclipse Melody\"",
+      "description": "Press during a dodge to activate:\nAttack ahead, dealing Ether DMG.\nWhen triggered, dragging the joystick allows movement in the corresponding direction.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.7,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.1,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.5,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.9,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.3,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.7,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.1,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.5,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.9,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.3,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.7,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.1,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 169.5,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176.9,
+              "dazePct": 65.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.3,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.7,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-umbrella-waltz",
+      "type": "dodge",
+      "name": "Dodge Counter: \"Umbrella Waltz\"",
+      "description": "Press during a Perfect Dodge to activate:\nAttack enemies in front, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 96.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120,
+              "dazePct": 101.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130,
+              "dazePct": 105.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140,
+              "dazePct": 110,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150,
+              "dazePct": 114.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160,
+              "dazePct": 118.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 170,
+              "dazePct": 123.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180,
+              "dazePct": 127.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190,
+              "dazePct": 132,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 200,
+              "dazePct": 136.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210,
+              "dazePct": 140.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 220,
+              "dazePct": 145.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230,
+              "dazePct": 149.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 240,
+              "dazePct": 154,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 250,
+              "dazePct": 158.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 260,
+              "dazePct": 162.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-one-luminous-sky",
+      "type": "assist",
+      "name": "Quick Assist: \"One Luminous Sky\"",
+      "description": "When the active character is launched, press to activate:\nAttack enemies in front, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evasive-assist-two-hearts",
+      "type": "assist",
+      "name": "Evasive Assist: \"Two Hearts\"",
+      "description": "When the on-field character is about to be attacked, press to activate:\nDodges the enemy's attack and activates Vital View.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-three-lifetimes-of-fate",
+      "type": "assist",
+      "name": "Assist Follow-Up: \"Three Lifetimes of Fate\"",
+      "description": "Press after an Evasive Assist to activate:\nRelease an energy beam forward, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 304.6,
+              "dazePct": 261,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 332.3,
+              "dazePct": 272.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 360,
+              "dazePct": 284.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 387.7,
+              "dazePct": 296.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 415.4,
+              "dazePct": 308.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 443.1,
+              "dazePct": 320.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 470.8,
+              "dazePct": 332.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 498.5,
+              "dazePct": 344.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 526.2,
+              "dazePct": 356.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 553.9,
+              "dazePct": 368.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 581.6,
+              "dazePct": 380,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 609.3,
+              "dazePct": 391.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 637,
+              "dazePct": 403.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 664.7,
+              "dazePct": 415.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 692.4,
+              "dazePct": 427.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 720.1,
+              "dazePct": 439.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-windchimes-oaths",
+      "type": "special",
+      "name": "Special Attack: \"Windchimes & Oaths\"",
+      "description": "Press to activate:\nQuickly move away, then release Tremolo, dealing Ether DMG, and enter the Idyllic Cadenza state.\nDuring activation, dragging the joystick enables movement in the direction held.\nHold to charge during activation, drawing enemies in, and follow up with 1 to 4 Tremolos depending on the charge duration.\nA Quick Assist will be triggered when this skill hits an enemy.\nCharacter is invulnerable when quickly moving away.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 55,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 59,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 59,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 63,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 63,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 67,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 67,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 71,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 71,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 75,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 75,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 79,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 79,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 83,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 83,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 87,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 87,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 91,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 91,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 95,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 95,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 99,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 99,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 103,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 103,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 107,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 107,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 111,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 111,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Minimum",
+              "dmgPct": 115,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Maximum (x4)",
+              "dmgPct": 115,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "idyllic-cadenza",
+      "type": "special",
+      "name": "Idyllic Cadenza",
+      "description": "After entering the Idyllic Cadenza state, Astra Yao increases all squad members' DMG by X% and CRIT DMG by Y%.\nWhile in the Idyllic Cadenza state, Astra Yao cannot move, but pressing will activate Basic Attack: Interlude, and pressing will activate a dodge. After triggering a Perfect Dodge, press to activate Basic Attack: Chorus.\nWhile in this state, Astra Yao's Anti-Interrupt Level is increased, and the DMG she takes is reduced by 40%. After switching to another character, Astra Yao will remain on the field and become Invulnerable. When switching back to her, she will automatically follow up with Special Attack: \"Windchimes & Oaths\".\nDuring this state, hold to activate Basic Attack: Finale, exiting the Idyllic Cadenza state, or hold to exit the Idyllic Cadenza state directly.",
+      "levels": []
+    },
+    {
+      "id": "chord",
+      "type": "special",
+      "name": "Chord",
+      "description": "For every 25 Energy, Astra Yao will have 1 Chord.\nWhile in the Idyllic Cadenza state, when Astra Yao has Chords, a Quick Assist can be triggered in the following situations:\nWhen the active character's attack hits an enemy, once per 3s.\nWhen the active character's heavy attack hits an enemy, once per 1s.\nWhen other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, Astra Yao will consume 25 Energy and release 1 Tremolo to attack. This Tremolo attack released is considered an EX Special Attack.\nAfter triggering a Quick Assist, quickly press to switch characters and trigger a Precise Assist, causing Astra Yao to follow up with 3 Tone Clusters to attack. When other squad members switch in through a Chain Attack, Defensive Assist, or Evasive Assist, it will automatically trigger a Precise Assist.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 46,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 24,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 50.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 26.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 54.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 28.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 58.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 30.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 62.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 32.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 35,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 71.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 37.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 75.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 39.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 79.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 41.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 83.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 43.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 88,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 46,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 92.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 48.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 96.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 50.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 100.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 52.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 104.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 54.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Follow-Up Tremolo",
+              "dmgPct": 109,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Follow-Up Tone Cluster (% x3)",
+              "dmgPct": 57,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-tipsy-concerto",
+      "type": "chain",
+      "name": "Chain Attack: \"Tipsy Concerto\"",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUse song to channel energy into a blast, dealing massive Ether DMG.\nCharacter is invulnerable while using this skill.\nAfter the skill, Astra Yao enters the Idyllic Cadenza state.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 671.8,
+              "dazePct": 232.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 732.9,
+              "dazePct": 243.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 794,
+              "dazePct": 254.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 855.1,
+              "dazePct": 264.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 916.2,
+              "dazePct": 275.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977.3,
+              "dazePct": 285.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1038.4,
+              "dazePct": 296.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1099.5,
+              "dazePct": 307.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1160.6,
+              "dazePct": 317.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1221.7,
+              "dazePct": 328.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1282.8,
+              "dazePct": 338.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1343.9,
+              "dazePct": 349.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1405,
+              "dazePct": 360.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1466.1,
+              "dazePct": 370.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1527.2,
+              "dazePct": 381.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1588.3,
+              "dazePct": 391.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-fantasian-sonata",
+      "type": "ultimate",
+      "name": "Ultimate: \"Fantasian Sonata\"",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUse song to channel energy into a blast, dealing massive Ether DMG, and restoring X HP to all squad members.\nCharacter is invulnerable while using this skill.\nAfter the skill, Astra Yao enters the Idyllic Cadenza state.\nAfter the skill, the next two Quick Assists will be replaced by Chain Attacks.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1959.8,
+              "dazePct": 238.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2138,
+              "dazePct": 249.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2316.2,
+              "dazePct": 260.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2494.4,
+              "dazePct": 271,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2672.6,
+              "dazePct": 281.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2850.8,
+              "dazePct": 292.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3029,
+              "dazePct": 303.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3207.2,
+              "dazePct": 314.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3385.4,
+              "dazePct": 325.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3563.6,
+              "dazePct": 336.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3741.8,
+              "dazePct": 347.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3920,
+              "dazePct": 358.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4098.2,
+              "dazePct": 369.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4276.4,
+              "dazePct": 380,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4454.6,
+              "dazePct": 390.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4632.8,
+              "dazePct": 401.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 22% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 24% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 26% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 28% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 30% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 32% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "During the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, and when Astra Yao expends Energy to release Tremolo to attack, both Astra Yao and the incoming character's ATK are increased. The increase is equal to 35% of Astra Yao's initial ATK, up to a maximum of 1,200. The effect lasts for 20s and can be extended up to 30s with repeated triggers.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: \"Graceful Andante\"",
+    "additionalAbility": {
+      "name": "Additional Ability: \"Moonlit Frenzy\"",
+      "description": "When another character in your squad is an Attack, Anomaly, or Rupture character:\nWhen Energy is consumed to trigger a Precise Assist or Basic Attack: Finale, Astra Yao will additionally follow up with 1 Tremolo and 3 Tone Clusters."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "12-Tone Equal Temperament",
+      "description": "When Astra Yao's attack hits an enemy, the target's All-Attribute RES is reduced by 6%, stacking up to 3 times and lasting 30s. Repeated triggers refresh the duration.\nUpon entering the battlefield, Astra Yao immediately gains 1,000 Decibels.\nWhen activating her Ultimate, all squad members gain 1 stack of Song of Protection for 60s. When attacked by an enemy, consume Song of Protection, granting Invulnerability for 1s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Art of Greed",
+      "description": "The ATK buff from Core Passive: \"Graceful Andante\" is further increased by 19%, with an increased maximum of 400.\nWhile in the Idyllic Cadenza state, when other squad members switch in through a Quick Assist, Chain Attack, Defensive Assist, or Evasive Assist, Astra Yao will additionally follow up with 1 Tremolo and 3 Tone Clusters to attack. This effect can trigger once every 3s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Interwoven Staff Notation",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "\"Hair Upon Your Nape\"",
+      "description": "After activating a Chain Attack or Ultimate, within 15s, Astra Yao can trigger a Quick Assist even if she does not have Chords. When the attack hits an enemy, the interval for triggering a Quick Assist is reduced to 1s.\nWhile in the Idyllic Cadenza state, when other squad members enter the field via a Quick Assist, they will receive different buffs based on their specialty, and this effect can be triggered once every 3s for the entire squad:\nAttack: The next Quick Assist heavy attack on an enemy will deal extra DMG equal to 300% of Astra Yao's ATK;\nAnomaly: The next Quick Assist will have 50% increased Anomaly Buildup;\nStun: The next Quick Assist will inflict 50% increased Daze.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Proxy and Silk String",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "We Are the World",
+      "description": "While in the Idyllic Cadenza state, the DMG multiplier for Tremolo and Tone Clusters released or followed up with will increase to 200% of the original, and CRIT Rate is increased by 80%.\nWhen triggering a Precise Assist, Astra Yao will automatically follow up with the charged 3rd-hit of Basic Attack: \"Capriccio\", with a 80% increased CRIT Rate. This effect can trigger once every 10s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.8,
+          "condition": "While in the Idyllic Cadenza state, the DMG multiplier for Tremolo and Tone Clusters released or followed up with will increase to 200% of the original, and CRIT Rate is increased by 80%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "astra-yao",
+  "gameId": 1311,
+  "nameKo": "아스트라",
+  "nameEn": "Astra Yao",
+  "rarity": "S",
+  "attribute": "ether",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 692,
+      "atk": 103,
+      "impact": 83,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 92,
+      "anomalyMastery": 93
+    },
+    "growth": {
+      "hp": 93.9358,
+      "atk": 5.9961,
+      "def": 6.5524
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 475,
+        "atk": 37,
+        "def": 33
+      },
+      {
+        "hp": 950,
+        "atk": 74,
+        "def": 66
+      },
+      {
+        "hp": 1425,
+        "atk": 110,
+        "def": 99
+      },
+      {
+        "hp": 1900,
+        "atk": 147,
+        "def": 133
+      },
+      {
+        "hp": 2375,
+        "atk": 184,
+        "def": 166
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "energyRegen": 0
+      },
+      {
+        "atk": 0,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.36
+      },
+      {
+        "atk": 75,
+        "energyRegen": 0.36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle36.png"
+}

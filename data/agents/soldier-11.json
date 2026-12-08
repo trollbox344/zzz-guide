@@ -1,0 +1,3257 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-warmup-sparks",
+      "type": "basic",
+      "name": "Basic Attack: Warmup Sparks",
+      "description": "Press to activate:\nUnleashes up to 4 slashes, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 34.4,
+              "dazePct": 17.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 41.2,
+              "dazePct": 34.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 102.8,
+              "dazePct": 82.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 213.4,
+              "dazePct": 167.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 37.6,
+              "dazePct": 18,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 45,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 112.2,
+              "dazePct": 86.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 232.8,
+              "dazePct": 175.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 40.8,
+              "dazePct": 18.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48.8,
+              "dazePct": 37.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 121.6,
+              "dazePct": 89.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 252.2,
+              "dazePct": 183,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44,
+              "dazePct": 19.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 52.6,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 131,
+              "dazePct": 93.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 271.6,
+              "dazePct": 190.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 47.2,
+              "dazePct": 20.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 56.4,
+              "dazePct": 40.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 140.4,
+              "dazePct": 97.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 291,
+              "dazePct": 198.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50.4,
+              "dazePct": 21.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 60.2,
+              "dazePct": 42.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 149.8,
+              "dazePct": 101.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 310.4,
+              "dazePct": 206.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 53.6,
+              "dazePct": 22,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64,
+              "dazePct": 44,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 159.2,
+              "dazePct": 105.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 329.8,
+              "dazePct": 213.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.8,
+              "dazePct": 22.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 67.8,
+              "dazePct": 45.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 168.6,
+              "dazePct": 108.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 349.2,
+              "dazePct": 221.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60,
+              "dazePct": 23.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 71.6,
+              "dazePct": 47.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 178,
+              "dazePct": 112.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 368.6,
+              "dazePct": 229.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.2,
+              "dazePct": 24.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 75.4,
+              "dazePct": 48.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 187.4,
+              "dazePct": 116.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 388,
+              "dazePct": 236.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 66.4,
+              "dazePct": 25.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 196.8,
+              "dazePct": 120.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 407.4,
+              "dazePct": 244.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.6,
+              "dazePct": 26,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 83,
+              "dazePct": 52,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 206.2,
+              "dazePct": 124.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 426.8,
+              "dazePct": 252.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.8,
+              "dazePct": 26.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 86.8,
+              "dazePct": 53.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 215.6,
+              "dazePct": 127.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 446.2,
+              "dazePct": 260,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76,
+              "dazePct": 27.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90.6,
+              "dazePct": 55.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 225,
+              "dazePct": 131.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 465.6,
+              "dazePct": 267.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 28.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 94.4,
+              "dazePct": 56.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 234.4,
+              "dazePct": 135.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 485,
+              "dazePct": 275.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.4,
+              "dazePct": 29.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 98.2,
+              "dazePct": 58.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 243.8,
+              "dazePct": 139.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 504.4,
+              "dazePct": 283.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-fire-suppression",
+      "type": "basic",
+      "name": "Basic Attack: Fire Suppression",
+      "description": "Press at the right moment activate:\nUnleashes a set of more powerful slashes, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.1,
+              "dazePct": 18,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 57.2,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 132,
+              "dazePct": 75.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 340.7,
+              "dazePct": 192,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60.2,
+              "dazePct": 18.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 62.4,
+              "dazePct": 35.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 144,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 371.7,
+              "dazePct": 200.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.3,
+              "dazePct": 19.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 67.6,
+              "dazePct": 36.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 156,
+              "dazePct": 82.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 402.7,
+              "dazePct": 209.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70.4,
+              "dazePct": 20.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72.8,
+              "dazePct": 38.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 168,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 433.7,
+              "dazePct": 218.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.5,
+              "dazePct": 21.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 78,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 180,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 464.7,
+              "dazePct": 226.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80.6,
+              "dazePct": 22.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 83.2,
+              "dazePct": 41.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 192,
+              "dazePct": 92.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 495.7,
+              "dazePct": 235.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.7,
+              "dazePct": 23.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 88.4,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 204,
+              "dazePct": 96.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 526.7,
+              "dazePct": 244.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90.8,
+              "dazePct": 24.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 93.6,
+              "dazePct": 44.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 216,
+              "dazePct": 99.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 557.7,
+              "dazePct": 252.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.9,
+              "dazePct": 25.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 98.8,
+              "dazePct": 46.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 228,
+              "dazePct": 103.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 588.7,
+              "dazePct": 261.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 101,
+              "dazePct": 26.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 104,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 240,
+              "dazePct": 106.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 619.7,
+              "dazePct": 270.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 106.1,
+              "dazePct": 27,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 109.2,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 252,
+              "dazePct": 110.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 650.7,
+              "dazePct": 279,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 111.2,
+              "dazePct": 27.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 114.4,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 264,
+              "dazePct": 113.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 681.7,
+              "dazePct": 287.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 116.3,
+              "dazePct": 28.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 119.6,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 276,
+              "dazePct": 117.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 712.7,
+              "dazePct": 296.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 121.4,
+              "dazePct": 29.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 124.8,
+              "dazePct": 54.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 288,
+              "dazePct": 120.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 743.7,
+              "dazePct": 305.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 126.5,
+              "dazePct": 30.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 130,
+              "dazePct": 56,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 300,
+              "dazePct": 124.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 774.7,
+              "dazePct": 313.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 131.6,
+              "dazePct": 31.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 135.2,
+              "dazePct": 57.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 312,
+              "dazePct": 127.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 805.7,
+              "dazePct": 322.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-tempered-fire",
+      "type": "dodge",
+      "name": "Dodge: Tempered Fire",
+      "description": "Press to activate:\nA rapid dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-blazing-fire",
+      "type": "dodge",
+      "name": "Dash Attack: Blazing Fire",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.3,
+              "dazePct": 34.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.6,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.9,
+              "dazePct": 37.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.2,
+              "dazePct": 39,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.5,
+              "dazePct": 40.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.8,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.1,
+              "dazePct": 43.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.4,
+              "dazePct": 45.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.7,
+              "dazePct": 47,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 131.3,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 137.6,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.9,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.2,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156.5,
+              "dazePct": 56.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.8,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dash-attack-fire-suppression",
+      "type": "dodge",
+      "name": "Dash Attack: Fire Suppression",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.8,
+              "dazePct": 78.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.2,
+              "dazePct": 86,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.4,
+              "dazePct": 89.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.6,
+              "dazePct": 93.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.8,
+              "dazePct": 96.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122,
+              "dazePct": 100.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.2,
+              "dazePct": 104,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.4,
+              "dazePct": 107.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.6,
+              "dazePct": 111.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.8,
+              "dazePct": 114.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 158,
+              "dazePct": 118.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.2,
+              "dazePct": 122,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.4,
+              "dazePct": 125.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.6,
+              "dazePct": 129.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.8,
+              "dazePct": 132.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-backdraft",
+      "type": "dodge",
+      "name": "Dodge Counter: Backdraft",
+      "description": "Press during a Perfect Dodge to activate:\nExecutes a powerful slash against enemies in front, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 262,
+              "dazePct": 225.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285.9,
+              "dazePct": 236.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 309.8,
+              "dazePct": 246.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 333.7,
+              "dazePct": 256.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357.6,
+              "dazePct": 267,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 381.5,
+              "dazePct": 277.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 405.4,
+              "dazePct": 287.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 429.3,
+              "dazePct": 297.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.2,
+              "dazePct": 308.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 477.1,
+              "dazePct": 318.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 501,
+              "dazePct": 328.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 524.9,
+              "dazePct": 339.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 548.8,
+              "dazePct": 349.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 572.7,
+              "dazePct": 359.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 596.6,
+              "dazePct": 370,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 620.5,
+              "dazePct": 380.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-covering-fire",
+      "type": "assist",
+      "name": "Quick Assist: Covering Fire",
+      "description": "When the on-field character is launched, press to activate:\nSlashes enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120.8,
+              "dazePct": 120.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 131.8,
+              "dazePct": 126.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.8,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153.8,
+              "dazePct": 137.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.8,
+              "dazePct": 142.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 175.8,
+              "dazePct": 148.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.8,
+              "dazePct": 153.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 197.8,
+              "dazePct": 159.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208.8,
+              "dazePct": 164.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 219.8,
+              "dazePct": 170.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230.8,
+              "dazePct": 175.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.8,
+              "dazePct": 181.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252.8,
+              "dazePct": 186.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 263.8,
+              "dazePct": 192.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 274.8,
+              "dazePct": 197.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285.8,
+              "dazePct": 203.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-hold-the-line",
+      "type": "assist",
+      "name": "Defensive Assist: Hold the Line",
+      "description": "When the character on field is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-reignition",
+      "type": "assist",
+      "name": "Assist Follow-Up: Reignition",
+      "description": "Press after a Defensive Assist to activate:\nCharge and cross slash enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 383.7,
+              "dazePct": 335.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 418.6,
+              "dazePct": 350.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.5,
+              "dazePct": 366.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 488.4,
+              "dazePct": 381.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523.3,
+              "dazePct": 396.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 558.2,
+              "dazePct": 412,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 593.1,
+              "dazePct": 427.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 628,
+              "dazePct": 442.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 662.9,
+              "dazePct": 457.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 697.8,
+              "dazePct": 473.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 732.7,
+              "dazePct": 488.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 767.6,
+              "dazePct": 503.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 802.5,
+              "dazePct": 519.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 837.4,
+              "dazePct": 534.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 872.3,
+              "dazePct": 549.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 907.2,
+              "dazePct": 565,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-raging-fire",
+      "type": "special",
+      "name": "Special Attack: Raging Fire",
+      "description": "Press to activate:\nSlashes enemies nearby, dealing Fire DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.6,
+              "dazePct": 52.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57.4,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.2,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67,
+              "dazePct": 59.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.8,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.6,
+              "dazePct": 64.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.4,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.2,
+              "dazePct": 69.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91,
+              "dazePct": 71.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.8,
+              "dazePct": 74.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.6,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.4,
+              "dazePct": 79,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.2,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115,
+              "dazePct": 83.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.8,
+              "dazePct": 86.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.6,
+              "dazePct": 88.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-fervent-fire",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Fervent Fire",
+      "description": "With enough Energy, press to activate:\nSlashes enemies nearby, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, Soldier 11's Basic Attacks and Dash Attacks will trigger Fire Suppression for up to 30s or 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 675,
+              "dazePct": 543.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 736.4,
+              "dazePct": 568.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 797.8,
+              "dazePct": 593.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 859.2,
+              "dazePct": 617.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 920.6,
+              "dazePct": 642.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 982,
+              "dazePct": 667.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1043.4,
+              "dazePct": 692.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1104.8,
+              "dazePct": 717.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1166.2,
+              "dazePct": 741.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1227.6,
+              "dazePct": 766.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1289,
+              "dazePct": 791.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1350.4,
+              "dazePct": 816.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1411.8,
+              "dazePct": 841.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1473.2,
+              "dazePct": 865.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1534.6,
+              "dazePct": 890.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1596,
+              "dazePct": 915.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-uplifting-flame",
+      "type": "chain",
+      "name": "Chain Attack: Uplifting Flame",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful upward slash at enemies in a small area, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, Soldier 11's Basic Attacks and Dash Attacks trigger Fire Suppression for the next 30s, up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 632.5,
+              "dazePct": 213.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 690,
+              "dazePct": 223.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 747.5,
+              "dazePct": 233.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 805,
+              "dazePct": 243,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 862.5,
+              "dazePct": 252.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 920,
+              "dazePct": 262.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977.5,
+              "dazePct": 272.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1035,
+              "dazePct": 282.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1092.5,
+              "dazePct": 292,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1150,
+              "dazePct": 301.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1207.5,
+              "dazePct": 311.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1265,
+              "dazePct": 321.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1322.5,
+              "dazePct": 331.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1380,
+              "dazePct": 341,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1437.5,
+              "dazePct": 350.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1495,
+              "dazePct": 360.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-bellowing-flame",
+      "type": "ultimate",
+      "name": "Ultimate: Bellowing Flame",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful upward slash at enemies in a small area, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, Soldier 11's Basic Attacks and Dash Attacks trigger Fire Suppression for the next 30s, up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2103,
+              "dazePct": 285,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2294.2,
+              "dazePct": 298,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2485.4,
+              "dazePct": 311,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2676.6,
+              "dazePct": 324,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2867.8,
+              "dazePct": 337,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3059,
+              "dazePct": 350,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3250.2,
+              "dazePct": 363,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3441.4,
+              "dazePct": 376,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3632.6,
+              "dazePct": 389,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3823.8,
+              "dazePct": 402,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4015,
+              "dazePct": 415,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4206.2,
+              "dazePct": 428,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4397.4,
+              "dazePct": 441,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4588.6,
+              "dazePct": 454,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4779.8,
+              "dazePct": 467,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4971,
+              "dazePct": 480,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 35%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.35,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 40.8%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.408,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 40.8%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 46.6%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.466,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 46.6%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 52.5%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.525,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 52.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 58.3%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.583,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 58.3%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 64.1%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.6409999999999999,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 64.1%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 70%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.7,
+            "condition": "When triggering Fire Suppression during a Basic Attack or Dash Attack, increase that attack's DMG by 70%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Heatwave",
+    "additionalAbility": {
+      "name": "Additional Ability: Fields of Fire",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nSoldier 11 deals 10% more Fire DMG. When attacking Stunned enemies, this effect is further enhanced by an additional 22.5%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Rapid Heat",
+      "description": "When Soldier 11 enters combat or switches in, if her Energy is less than 40, her Energy is recovered to 80. This effect can trigger once every 50s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Scorching Convergence",
+      "description": "When triggering Fire Suppression, Basic Attack, Dash Attack, and Dodge Counter DMG increases by 3%, up to 12 stacks, lasting 15s, with the duration of each stack calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.03,
+          "condition": "When triggering Fire Suppression, Basic Attack, Dash Attack, and Dodge Counter DMG increases by 3%, up to 12 stacks, lasting 15s, with the duration of each stack calculated separately.",
+          "stacks": {
+            "max": 12,
+            "default": 12
+          },
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Elite Soldier",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Indulgent Blaze",
+      "description": "If Fire Suppression is triggered during the 1st, 2nd, or 3rd hit of Soldier 11's Basic Attack or a Dash Attack, Anti-Interrupt Level increases and DMG received is reduced by 18% during skill activation.\nIf Fire Suppression is triggered during the 4th hit of her Basic Attack, she becomes invulnerable during skill activation.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Perfect Soldier",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Scorching Flow",
+      "description": "When Soldier 11 uses her EX Special Attack, Chain Attack, or Ultimate, she gains 8 stacks of Charge (max 8 stacks).\nWhen Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire RES.",
+      "effects": [
+        {
+          "stat": "resIgnore",
+          "value": 0.25,
+          "condition": "When Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire RES.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "soldier-11",
+  "gameId": 1041,
+  "nameKo": "「11호」",
+  "nameEn": "Soldier 11",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 128,
+      "impact": 93,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 94
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 7.7554,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 46,
+        "def": 34
+      },
+      {
+        "hp": 847,
+        "atk": 91,
+        "def": 68
+      },
+      {
+        "hp": 1270,
+        "atk": 137,
+        "def": 101
+      },
+      {
+        "hp": 1694,
+        "atk": 183,
+        "def": 135
+      },
+      {
+        "hp": 2117,
+        "atk": 228,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "potentialVision": [
+    {
+      "rank": 1,
+      "name": "Blazing Melody I",
+      "description": "Unlocks: Basic Attack: Fire Suppression (AP), Basic Attack: Fire Assault (AP), EX Special Attack: Fervent Fire (AP), Chain Attack: Uplifting Flame (AP), Ultimate: Bellowing Flame (AP)",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Blazing Melody II",
+      "description": "Unlocks: Awakened Potential: Infernal Blaze (AP)\nAwakened Potential: Infernal Blaze\nIn \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 16%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.16,
+          "condition": "Unlocks: Awakened Potential: Infernal Blaze (AP) Awakened Potential: Infernal Blaze In \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 16%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Blazing Melody III",
+      "description": "Awakened Potential: Infernal Blaze\nIn \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 24%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.24,
+          "condition": "Awakened Potential: Infernal Blaze In \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Blazing Melody IV",
+      "description": "Awakened Potential: Infernal Blaze\nIn \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 32%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.32,
+          "condition": "Awakened Potential: Infernal Blaze In \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Blazing Melody V",
+      "description": "Awakened Potential: Infernal Blaze\nIn \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 40%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.4,
+          "condition": "Awakened Potential: Infernal Blaze In \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 40%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Blazing Melody VI",
+      "description": "Awakened Potential: Infernal Blaze\nIn \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 48%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.48,
+          "condition": "Awakened Potential: Infernal Blaze In \"Additional Ability: Fields of Fire\", Soldier 11's CRIT DMG is increased by 48%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "icon": "/ui/zzz/IconRoleCircle05.png"
+}

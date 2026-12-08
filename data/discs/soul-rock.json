@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "soul-rock",
+  "gameId": 31500,
+  "nameKo": "소울 록",
+  "nameEn": "Soul Rock",
+  "twoPiece": [
+    {
+      "stat": "defPct",
+      "value": 0.16,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Upon receiving an enemy attack and losing HP, the equipper takes 40% less DMG for 2.5s. This effect can trigger once every 15s.",
+    "effects": []
+  },
+  "icon": "/ui/zzz/SuitSoulRock.png"
+}

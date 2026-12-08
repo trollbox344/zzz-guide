@@ -1,0 +1,85 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "corin",
+        "roxy",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 27718 / 위험 강습 사용률 0.01% · 평균 점수 21704"
+    },
+    {
+      "members": [
+        "corin",
+        "norma",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 25659 / 위험 강습 사용률 0% · 평균 점수 -"
+    },
+    {
+      "members": [
+        "corin",
+        "dialyn",
+        "roxy"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 - / 위험 강습 사용률 0% · 평균 점수 -"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/corin"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "corin",
+  "discSets": [
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "fanged-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "hormone-punk",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "fanged-metal",
+        "astral-voice"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

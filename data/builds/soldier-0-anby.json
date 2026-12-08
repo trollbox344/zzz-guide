@@ -1,0 +1,75 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "soldier-0-anby",
+        "orphie-magus",
+        "trigger"
+      ],
+      "note": "시유 방어전 사용률 0.38% · 평균 점수 28105 / 위험 강습 사용률 0.97% · 평균 점수 21622"
+    },
+    {
+      "members": [
+        "soldier-0-anby",
+        "orphie-magus",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.02% · 평균 점수 26603 / 위험 강습 사용률 0.05% · 평균 점수 21691"
+    },
+    {
+      "members": [
+        "soldier-0-anby",
+        "trigger",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 25500 / 위험 강습 사용률 0.07% · 평균 점수 21019"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/anby-demara-soldier-0"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "soldier-0-anby",
+  "discSets": [
+    {
+      "fourPc": "shadow-harmony",
+      "twoPc": [
+        "woodpecker-electro",
+        "hormone-punk",
+        "astral-voice",
+        "thunder-metal",
+        "branch-blade-song",
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "critDmg"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

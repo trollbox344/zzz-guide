@@ -1,0 +1,2312 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-sweet-melody",
+      "type": "basic",
+      "name": "Basic Attack: Sweet Melody",
+      "description": "Press to activate:\nLaunches up to four consecutive attacks forward, dealing Ether DMG.\nAfter hitting an enemy with the fourth hit, 1 Fandom Power is generated on the field after the attack ends.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-perfect-pitch",
+      "type": "basic",
+      "name": "Basic Attack: Perfect Pitch",
+      "description": "Hold to activate:\nAria enters a charging state and can reach three levels of charge. Releasing or reaching the maximum charge time causes Aria to unleash a powerful downward attack forward based on the current charge level, dealing massive Ether DMG.\nIf there is Fandom Power nearby while Aria is charging, she will absorb the Fandom Power, with each absorbed Fandom Power instantly increasing charge level by 1 and granting 1 stack of a buff that increases the next Basic Attack: Perfect Pitch's Ether Anomaly Buildup by 10%. This buff can stack up to 2 times and is removed after the attack ends.\nAfter the 4th hit of Basic Attack: Sweet Melody, Special Attack: Full-Sugar Electronica - No Ice, an EX Special Attack, the 3rd hit of Basic Attack: Perfect Pitch, a Quick Assist, a Chain Attack, or an Ultimate, if there are at least 2 Fandom Power nearby, hold to consume 2 Fandom Power and quickly activate the 3rd hit of Basic Attack: Perfect Pitch. After the 3rd hit of Basic Attack: Perfect Pitch, a Chain Attack, or an Ultimate, if there are at least 2 Fandom Power nearby, the 3rd hit of Basic Attack: Perfect Pitch can also be quickly activated by pressing within a short window, consuming 2 Fandom Power.\nAnti-Interrupt Level is increased while charging, and received DMG is reduced by 40%. Character is invulnerable while using this attack.",
+      "levels": []
+    },
+    {
+      "id": "dodge-on-beat-precision",
+      "type": "dodge",
+      "name": "Dodge: On-Beat Precision",
+      "description": "Press to activate:\nA quick dash dodge.\nIf activated during a Basic Attack: Sweet Melody chain, this action does not reset the Basic Attack count.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-silky-smooth-combo",
+      "type": "dodge",
+      "name": "Dash Attack: Silky-Smooth Combo",
+      "description": "Press during a dodge to activate:\nFlies forward with a swift slashing attack, dealing Ether DMG.\nIf activated during a Basic Attack: Sweet Melody chain, this action does not reset the Basic Attack count.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45.8,
+              "dazePct": 22.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50,
+              "dazePct": 24,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.2,
+              "dazePct": 25.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.4,
+              "dazePct": 26.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.6,
+              "dazePct": 27.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.8,
+              "dazePct": 28.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71,
+              "dazePct": 29.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75.2,
+              "dazePct": 30.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.4,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83.6,
+              "dazePct": 32.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.8,
+              "dazePct": 33.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.2,
+              "dazePct": 36.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.4,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.6,
+              "dazePct": 38.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.8,
+              "dazePct": 39.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-slide-shift-variation",
+      "type": "dodge",
+      "name": "Dodge Counter: Slide-Shift Variation",
+      "description": "Press during a Perfect Dodge to activate:\nUnleashes a powerful slash against the target, dealing Ether DMG.\nAfter using this skill, it can be immediately followed up with the 3rd hit of Basic Attack: Sweet Melody.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.2,
+              "dazePct": 210.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 263.2,
+              "dazePct": 220.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285.2,
+              "dazePct": 230.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.2,
+              "dazePct": 239.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 329.2,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.2,
+              "dazePct": 258.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373.2,
+              "dazePct": 268.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 395.2,
+              "dazePct": 278.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.2,
+              "dazePct": 287.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 439.2,
+              "dazePct": 297.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.2,
+              "dazePct": 306.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 483.2,
+              "dazePct": 316.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 505.2,
+              "dazePct": 326.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 527.2,
+              "dazePct": 335.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 549.2,
+              "dazePct": 345.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 571.2,
+              "dazePct": 354.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-shatter-fantasy",
+      "type": "assist",
+      "name": "Quick Assist: Shatter Fantasy",
+      "description": "When the active character is launched, press to activate:\nDelivers a powerful slash to the target, dealing Ether DMG.\nAfter using this skill, it can be immediately followed up with the 3rd hit of Basic Attack: Sweet Melody.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49.6,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.2,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.8,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.4,
+              "dazePct": 56.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.6,
+              "dazePct": 61.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.2,
+              "dazePct": 63.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.8,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.4,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91,
+              "dazePct": 70.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.6,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.2,
+              "dazePct": 74.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.8,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.4,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114,
+              "dazePct": 81.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.6,
+              "dazePct": 84.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-clutch-save",
+      "type": "assist",
+      "name": "Defensive Assist: Clutch Save",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-encore-song",
+      "type": "assist",
+      "name": "Assist Follow-Up: Encore Song",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes a powerful series of slashes on the target, dealing massive Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 363.5,
+              "dazePct": 315.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 396.6,
+              "dazePct": 330.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 429.7,
+              "dazePct": 344.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 462.8,
+              "dazePct": 358.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 495.9,
+              "dazePct": 373.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 529,
+              "dazePct": 387.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 562.1,
+              "dazePct": 402.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 595.2,
+              "dazePct": 416.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 628.3,
+              "dazePct": 430.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 661.4,
+              "dazePct": 445.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 694.5,
+              "dazePct": 459.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 727.6,
+              "dazePct": 474.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 760.7,
+              "dazePct": 488.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 793.8,
+              "dazePct": 502.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 826.9,
+              "dazePct": 517.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 860,
+              "dazePct": 531.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-full-sugar-electronica",
+      "type": "special",
+      "name": "Special Attack: Full-Sugar Electronica",
+      "description": "Press to activate:\nDelivers a forward kick, dealing Ether DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.3,
+              "dazePct": 67.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.3,
+              "dazePct": 71,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.3,
+              "dazePct": 74.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.3,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.3,
+              "dazePct": 80.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.3,
+              "dazePct": 83.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.3,
+              "dazePct": 86.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.3,
+              "dazePct": 89.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.3,
+              "dazePct": 92.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.3,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.3,
+              "dazePct": 98.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.3,
+              "dazePct": 102,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.3,
+              "dazePct": 105.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.3,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.3,
+              "dazePct": 111.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.3,
+              "dazePct": 114.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-full-sugar-electronica-no-ice",
+      "type": "special",
+      "name": "Special Attack: Full-Sugar Electronica - No Ice",
+      "description": "After the 4th hit of Basic Attack: Sweet Melody, an Assist Follow-Up, a Chain Attack, or an Ultimate, press to activate:\nDelivers a quicker forward kick, dealing Ether DMG. If the attack hits an enemy, 1 Fandom Power is generated on the field after the attack ends.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.8,
+              "dazePct": 67.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.7,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.6,
+              "dazePct": 73.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.5,
+              "dazePct": 76.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.4,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.3,
+              "dazePct": 82.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.2,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.1,
+              "dazePct": 88.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112,
+              "dazePct": 91.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 95,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.8,
+              "dazePct": 98.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.7,
+              "dazePct": 101.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135.6,
+              "dazePct": 104.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.5,
+              "dazePct": 107.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.4,
+              "dazePct": 110.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153.3,
+              "dazePct": 113.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-fall-into-delusion",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Fall Into Delusion",
+      "description": "With enough energy, press to activate:\nDelivers a powerful forward kick followed by a sonic wave attack, dealing Ether DMG. If the attack hits an enemy, 3 Fandom Power are generated on the field after the attack ends.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 511.2,
+              "dazePct": 402.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 557.7,
+              "dazePct": 421.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 604.2,
+              "dazePct": 439.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 650.7,
+              "dazePct": 457.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 697.2,
+              "dazePct": 476.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 743.7,
+              "dazePct": 494.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 790.2,
+              "dazePct": 513.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 836.7,
+              "dazePct": 531.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 883.2,
+              "dazePct": 549.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 929.7,
+              "dazePct": 568.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 976.2,
+              "dazePct": 586.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1022.7,
+              "dazePct": 605.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1069.2,
+              "dazePct": 623.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1115.7,
+              "dazePct": 641.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1162.2,
+              "dazePct": 660.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1208.7,
+              "dazePct": 678.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-instantly-hooked",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Instantly Hooked",
+      "description": "After launching EX Special Attack: Fall Into Delusion, and with enough Energy, press to activate:\nPerforms a powerful downward attack in front, dealing Ether DMG. If the attack hits an enemy, 3 Fandom Power are generated on the field after the attack ends.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 544.5,
+              "dazePct": 433.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 594,
+              "dazePct": 453.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 643.5,
+              "dazePct": 473.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 693,
+              "dazePct": 493,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 742.5,
+              "dazePct": 512.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 792,
+              "dazePct": 532.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 841.5,
+              "dazePct": 552.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 891,
+              "dazePct": 572.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 940.5,
+              "dazePct": 592,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 990,
+              "dazePct": 611.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1039.5,
+              "dazePct": 631.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1089,
+              "dazePct": 651.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1138.5,
+              "dazePct": 671.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1188,
+              "dazePct": 691,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1237.5,
+              "dazePct": 710.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1287,
+              "dazePct": 730.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-dream-collab",
+      "type": "chain",
+      "name": "Chain Attack: Dream Collab",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunches a series of attacks forward, dealing massive Ether DMG. 4 Fandom Power are generated on the field on skill activation.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 816.2,
+              "dazePct": 231,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 890.4,
+              "dazePct": 241.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 964.6,
+              "dazePct": 252,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1038.8,
+              "dazePct": 262.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1113,
+              "dazePct": 273,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1187.2,
+              "dazePct": 283.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1261.4,
+              "dazePct": 294,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1335.6,
+              "dazePct": 304.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1409.8,
+              "dazePct": 315,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1484,
+              "dazePct": 325.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1558.2,
+              "dazePct": 336,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1632.4,
+              "dazePct": 346.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1706.6,
+              "dazePct": 357,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1780.8,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1855,
+              "dazePct": 378,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1929.2,
+              "dazePct": 388.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-100-energy",
+      "type": "ultimate",
+      "name": "Ultimate: 100% Energy",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nReleases all her power, entering Moment of Delusion, and fires multiple powerful shots at the target, dealing massive Ether DMG.\nUpon entering Moment of Delusion, Aria gains 3 stacks of All-Out Cheering and activates Ether Veil: Delusion Reprise. While Ether Veil: Delusion Reprise is active, all squad members gain an additional 50 ATK for 30s. Re-activating Ether Veil: Delusion Reprise will first cancel any existing instance of Ether Veil: Delusion Reprise.\nWhile Aria is charging, if she has All-Out Cheering, stacks of All-Out Cheering are consumed first to charge. Each stack of All-Out Cheering consumed increases the charge level by 2.\nUpon entering Moment of Delusion, if Aria already has All-Out Cheering, all remaining stacks of All-Out Cheering are first converted into Fandom Power and generated on the field. Each stack of All-Out Cheering is converted into 2 Fandom Power.\nMoment of Delusion lasts for up to 15s. During Moment of Delusion, Aria's Basic Attack: Perfect Pitch 3rd hit is upgraded to an enhanced version.\nWhen exiting Moment of Delusion, if Aria has All-Out Cheering, all remaining stacks of All-Out Cheering are converted into Fandom Power and generated on the field. Each stack of All-Out Cheering is converted into 2 Fandom Power.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1622.5,
+              "dazePct": 198,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1770,
+              "dazePct": 207,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1917.5,
+              "dazePct": 216,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2065,
+              "dazePct": 225,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2212.5,
+              "dazePct": 234,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2360,
+              "dazePct": 243,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2507.5,
+              "dazePct": 252,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2655,
+              "dazePct": 261,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2802.5,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2950,
+              "dazePct": 279,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3097.5,
+              "dazePct": 288,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3245,
+              "dazePct": 297,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3392.5,
+              "dazePct": 306,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3540,
+              "dazePct": 315,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3687.5,
+              "dazePct": 324,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3835,
+              "dazePct": 333,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Aria's Anomaly Proficiency increases by 45.\nIf Aria's 3rd hit of Basic Attack: Perfect Pitch lands a heavy attack on an enemy suffering an Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it will trigger Abloom, which resolves an additional instance of Attribute Anomaly DMG equal to A%/B%/C%/D%/E%/F% per 10 points of initial Anomaly Mastery of the original Anomaly DMG. If the target is Stunned, the DMG ratio is further increased by 50%.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 45,
+            "condition": "Aria's Anomaly Proficiency increases by 45.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Innate Stage Presence",
+    "additionalAbility": {
+      "name": "Additional Ability: Collaborative Stage",
+      "description": "When another character in your squad is a Stun, Support, or Anomaly character, or shares the same Faction:\nWhen Ether Veil is activated, 4 Fandom Power are generated on the field. This can trigger once every 1s.\nWhen any squad member applies Corruption to an enemy, its duration is extended by 3s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Energetic Sound Waves",
+      "description": "When Aria's Basic Attack, Special Attack, or EX Special Attack deals DMG to enemies, it ignores 10% of the target's Ether Anomaly Buildup RES.\nAdditionally, when Aria triggers Abloom, it has a chance to trigger a critical hit. The base CRIT Rate is 25%, and CRIT DMG is 25%. If initial Anomaly Mastery exceeds 100, each additional point of initial Anomaly Mastery increases this effect's CRIT Rate by 0.5%.",
+      "effects": [
+        {
+          "stat": "resIgnore",
+          "value": 0.1,
+          "condition": "When Aria's Basic Attack, Special Attack, or EX Special Attack deals DMG to enemies, it ignores 10% of the target's Ether Anomaly Buildup RES.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.005,
+          "condition": "If initial Anomaly Mastery exceeds 100, each additional point of initial Anomaly Mastery increases this effect's CRIT Rate by 0.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Fantastical Beat",
+      "description": "When Aria attacks or triggers Abloom, it ignores 16% of the target's DEF. During Moment of Delusion, attacks and Abloom triggers also ignore an additional 8% of the target's DEF.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.16,
+          "condition": "When Aria attacks or triggers Abloom, it ignores 16% of the target's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Delulu",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Mechanical Angel",
+      "description": "When Aria triggers Abloom, she gains 4 Energy and 70 Decibels. This effect can trigger once every 10s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Tears in the Rain",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Construct's Dream",
+      "description": "Upon entering the battlefield, Aria immediately gains 1,200 Decibels. In Investigation Zone mode, this effect can trigger once every 180s. After Aria enters Moment of Delusion, she will not exit it, and enhanced Basic Attack: Perfect Pitch and her Ultimate deal 40% increased Ether DMG.\nWhile in Moment of Delusion, when an enemy on the field enters an Anomaly state, Aria gains 1 stacks of All-Out Cheering. This effect can occur once every 6s.\nWhen gaining the All-Out Cheering effect, if already at 3 stacks of All-Out Cheering, any excess All-Out Cheering is converted into 2 Fandom Power and generated on the field.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "aria",
+  "gameId": 1501,
+  "nameKo": "아리아",
+  "nameEn": "Aria",
+  "rarity": "S",
+  "attribute": "ether",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 623,
+      "atk": 124,
+      "impact": 87,
+      "def": 50,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 116,
+      "anomalyMastery": 115
+    },
+    "growth": {
+      "hp": 84.5544,
+      "atk": 7.4992,
+      "def": 6.7561
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 428,
+        "atk": 44,
+        "def": 34
+      },
+      {
+        "hp": 855,
+        "atk": 89,
+        "def": 68
+      },
+      {
+        "hp": 1283,
+        "atk": 133,
+        "def": 103
+      },
+      {
+        "hp": 1710,
+        "atk": 177,
+        "def": 137
+      },
+      {
+        "hp": 2138,
+        "atk": 222,
+        "def": 171
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyMastery": 0
+      },
+      {
+        "atk": 0,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 36
+      },
+      {
+        "atk": 75,
+        "anomalyMastery": 36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle57.png"
+}

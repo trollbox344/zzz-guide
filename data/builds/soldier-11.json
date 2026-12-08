@@ -1,0 +1,112 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "soldier-11",
+        "norma",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.1% · 평균 점수 30223 / 위험 강습 사용률 0.13% · 평균 점수 26032"
+    },
+    {
+      "members": [
+        "soldier-11",
+        "norma",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.04% · 평균 점수 28019 / 위험 강습 사용률 0.13% · 평균 점수 25098"
+    },
+    {
+      "members": [
+        "soldier-11",
+        "lighter",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.02% · 평균 점수 28824"
+    },
+    {
+      "members": [
+        "soldier-11",
+        "norma",
+        "rina"
+      ],
+      "note": "위험 강습 사용률 0.06% · 평균 점수 24720"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/soldier-11"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "soldier-11",
+  "discSets": [
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "astral-voice",
+        "hormone-punk",
+        "branch-blade-song",
+        "inferno-metal",
+        "dawns-bloom"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "puffer-electro",
+        "inferno-metal",
+        "branch-blade-song",
+        "astral-voice",
+        "hormone-punk",
+        "dawns-bloom"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "dawns-bloom",
+      "twoPc": [
+        "woodpecker-electro",
+        "astral-voice",
+        "hormone-punk",
+        "branch-blade-song",
+        "inferno-metal",
+        "puffer-electro"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "atkPct",
+      "critDmg"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "anomalyProficiency",
+    "penFlat",
+    "atkFlat"
+  ]
+}

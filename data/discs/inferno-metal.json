@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "inferno-metal",
+  "gameId": 32200,
+  "nameKo": "불지옥 메탈",
+  "nameEn": "Inferno Metal",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "fire",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Upon hitting a Burning enemy, the equipper's CRIT Rate is increased by 28% for 8s.",
+    "effects": [
+      {
+        "stat": "critRate",
+        "value": 0.28,
+        "condition": "Upon hitting a Burning enemy, the equipper's CRIT Rate is increased by 28% for 8s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitInfernoMetal.png"
+}

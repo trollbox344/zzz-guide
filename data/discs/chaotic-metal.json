@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "chaotic-metal",
+  "gameId": 32300,
+  "nameKo": "카오스 메탈",
+  "nameEn": "Chaotic Metal",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "ether",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "The equipper's CRIT DMG increases by 20%. When any character in the squad triggers Corruption's additional DMG, this effect further increases by 5.5% for 8s, stacking up to 6 times. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "critDmg",
+        "value": 0.2,
+        "condition": "The equipper's CRIT DMG increases by 20%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "critDmg",
+        "value": 0.055,
+        "condition": "When any character in the squad triggers Corruption's additional DMG, this effect further increases by 5.5% for 8s, stacking up to 6 times.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true,
+        "stacks": {
+          "max": 6,
+          "default": 6
+        }
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitChaosMetal.png"
+}

@@ -1,0 +1,2384 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-swift-edge",
+      "type": "basic",
+      "name": "Basic Attack: Swift Edge",
+      "description": "Press to activate:\nLaunches up to 4 attacks forward, dealing Wind DMG.\nWhen the 4th attack hits an enemy, it accumulates 20 .\nThe 4th attack can dodge enemy attacks upon the moment of activation. Upon successfully dodging an enemy attack, this Basic Attack's DMG Multiplier and Daze Multiplier are increased to those of Basic Attack: Raging Whirlwind, and an additional 15 Flow is accumulated.\nCharacter is invulnerable during the 4th attack.\nWhen Severian uses a Dash Attack, Dodge Counter, or Dodge: Spontaneity during a Basic Attack combo, it does not interrupt the Basic Attack combo count.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-raging-whirlwind",
+      "type": "basic",
+      "name": "Basic Attack: Raging Whirlwind",
+      "description": "Automatically activates when Severian is attacked at the moment he launches the first three attacks of his Basic Attack, or when he has Shadowflash and is hit by a non-Control Skill enemy attack while not invulnerable:\nDashes forward, dealing massive Wind DMG to enemies in an area ahead.\nUpon activating this skill, accumulates 15 . Upon hitting an enemy, an additional 20 Flow is accumulated.\nHold while activating this skill to quickly launch Basic Attack: Azure Wind's Shadowhunt. When the final hit of Basic Attack: Azure Wind's Shadowhunt is unleashed, it accumulates 20 Flow.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 338.2,
+              "dazePct": 133.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 369,
+              "dazePct": 140,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 399.8,
+              "dazePct": 146.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 430.6,
+              "dazePct": 152.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.4,
+              "dazePct": 158.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.2,
+              "dazePct": 164.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523,
+              "dazePct": 170.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 553.8,
+              "dazePct": 176.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.6,
+              "dazePct": 182.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 615.4,
+              "dazePct": 188.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 646.2,
+              "dazePct": 194.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 677,
+              "dazePct": 201,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 707.8,
+              "dazePct": 207.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 738.6,
+              "dazePct": 213.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 769.4,
+              "dazePct": 219.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 800.2,
+              "dazePct": 225.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-azure-winds-shadowhunt",
+      "type": "basic",
+      "name": "Basic Attack: Azure Wind's Shadowhunt",
+      "description": "With enough , hold to consume 100 Flow and activate:\nDodges backward and charges up, then continuously darts around the field while unleashing slashes, dealing massive Wind DMG to enemies in an area in front.\nThe backward dodge can dodge enemy attacks. Successfully dodging an enemy attack triggers Vital View and accumulates 15 Flow.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2027.7,
+              "dazePct": 311.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2212.1,
+              "dazePct": 325.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2396.5,
+              "dazePct": 340.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2580.9,
+              "dazePct": 354.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2765.3,
+              "dazePct": 368.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2949.7,
+              "dazePct": 382.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3134.1,
+              "dazePct": 396.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3318.5,
+              "dazePct": 411.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3502.9,
+              "dazePct": 425.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3687.3,
+              "dazePct": 439.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3871.7,
+              "dazePct": 453.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4056.1,
+              "dazePct": 467.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4240.5,
+              "dazePct": 482.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4424.9,
+              "dazePct": 496.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4609.3,
+              "dazePct": 510.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4793.7,
+              "dazePct": 524.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-windshift",
+      "type": "dodge",
+      "name": "Dodge: Windshift",
+      "description": "Press to activate:\nA quick dash dodge.\nWhen Dodge: Windshift triggers a Perfect Dodge, it accumulates 15 Flow. This effect can trigger once every 0.5s.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-sheer-assault",
+      "type": "dodge",
+      "name": "Dash Attack: Sheer Assault",
+      "description": "Press during a dodge to activate:\nLaunches an attack forward, dealing Wind DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.4,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.2,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.8,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.6,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156.4,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166.2,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 185.8,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.6,
+              "dazePct": 60.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 205.4,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.2,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 225,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.8,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 244.6,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 254.4,
+              "dazePct": 72.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-fatal-end",
+      "type": "dodge",
+      "name": "Dodge Counter: Fatal End",
+      "description": "When Dodge: Windshift triggers a Perfect Dodge, press to activate:\nLaunches a quick slash forward, dealing Wind DMG.\nIf switched off-field immediately after triggering a Perfect Dodge with Dodge: Windshift, this skill is activated automatically.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 306.9,
+              "dazePct": 210.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 334.8,
+              "dazePct": 220.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 362.7,
+              "dazePct": 230.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 390.6,
+              "dazePct": 239.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 418.5,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 446.4,
+              "dazePct": 258.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 474.3,
+              "dazePct": 268.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 502.2,
+              "dazePct": 278.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 530.1,
+              "dazePct": 287.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 558,
+              "dazePct": 297.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 585.9,
+              "dazePct": 306.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 613.8,
+              "dazePct": 316.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 641.7,
+              "dazePct": 326.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 669.6,
+              "dazePct": 335.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 697.5,
+              "dazePct": 345.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 725.4,
+              "dazePct": 354.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-spontaneity",
+      "type": "dodge",
+      "name": "Dodge: Spontaneity",
+      "description": "After dodging backward, hold to activate:\nProvokes the enemy.",
+      "levels": []
+    },
+    {
+      "id": "quick-assist-field-orders",
+      "type": "assist",
+      "name": "Quick Assist: Field Orders",
+      "description": "When the active character is launched, press to activate:\nDashes forward quickly, unleashing claw strikes and slashes at enemies ahead to deal Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.2,
+              "dazePct": 50.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.1,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76,
+              "dazePct": 55.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.9,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.8,
+              "dazePct": 59.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.7,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.6,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.5,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.4,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.3,
+              "dazePct": 71.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.2,
+              "dazePct": 73.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.1,
+              "dazePct": 75.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135,
+              "dazePct": 78.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.9,
+              "dazePct": 80.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.8,
+              "dazePct": 82.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.7,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-provocation-prohibited",
+      "type": "assist",
+      "name": "Defensive Assist: Provocation Prohibited",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-fight-force-with-force",
+      "type": "assist",
+      "name": "Assist Follow-Up: Fight Force with Force",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes slashes, claw strikes, and cannon fire against enemies in sequence, dealing Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364.7,
+              "dazePct": 244.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 397.9,
+              "dazePct": 255.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 431.1,
+              "dazePct": 266.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 464.3,
+              "dazePct": 277.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 497.5,
+              "dazePct": 289.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 530.7,
+              "dazePct": 300.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 563.9,
+              "dazePct": 311.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 597.1,
+              "dazePct": 322.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 630.3,
+              "dazePct": 333.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663.5,
+              "dazePct": 345.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.7,
+              "dazePct": 356.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 729.9,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 763.1,
+              "dazePct": 378.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 796.3,
+              "dazePct": 389.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 829.5,
+              "dazePct": 401.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 862.7,
+              "dazePct": 412.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entry-skill-clear-out",
+      "type": "assist",
+      "name": "Entry Skill: Clear Out",
+      "description": "When Severian has and is in combat, press to switch him into battle and activate:\nUnleashes a powerful slash against enemies ahead, dealing Wind DMG.\nActivating this skill is considered activating a Quick Assist.\nThis skill is not counted as a heavy attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.1,
+              "dazePct": 60.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 168.2,
+              "dazePct": 63.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 182.3,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196.4,
+              "dazePct": 69,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210.5,
+              "dazePct": 71.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224.6,
+              "dazePct": 74.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 238.7,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252.8,
+              "dazePct": 80.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266.9,
+              "dazePct": 83,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 281,
+              "dazePct": 85.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 295.1,
+              "dazePct": 88.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 309.2,
+              "dazePct": 91.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 323.3,
+              "dazePct": 94.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 337.4,
+              "dazePct": 97,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.5,
+              "dazePct": 99.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 365.6,
+              "dazePct": 102.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-gale-rend",
+      "type": "special",
+      "name": "Special Attack: Gale Rend",
+      "description": "Press to activate:\nUnleashes slashes and stabs forward, dealing Wind DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.4,
+              "dazePct": 45.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.8,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.2,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.6,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.4,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.8,
+              "dazePct": 58.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.2,
+              "dazePct": 60.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.6,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107,
+              "dazePct": 64.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.4,
+              "dazePct": 66.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.8,
+              "dazePct": 69,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.2,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 128.6,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134,
+              "dazePct": 75.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.4,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-swiftwind-rupture",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Swiftwind Rupture",
+      "description": "With enough Energy, press to activate:\nUnleashes a combination of slashes, claw strikes, and cannon fire forward, dealing massive Wind DMG and gaining 1 stack of .\nHold to continuously consume Energy before the cannon attack, and repeatedly launch wind blades that deal Wind DMG to enemies.\nWhen reaching the maximum amount of Energy consumed, gains an additional stack of Shadowflash.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "chain-attack-coldblade-reap",
+      "type": "chain",
+      "name": "Chain Attack: Coldblade Reap",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nPerforms a series of attacks forward, dealing massive Wind DMG.\nAfter using this skill, accumulates 35 .\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 871.4,
+              "dazePct": 245.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 950.7,
+              "dazePct": 257,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1030,
+              "dazePct": 268.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1109.3,
+              "dazePct": 279.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1188.6,
+              "dazePct": 290.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1267.9,
+              "dazePct": 301.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1347.2,
+              "dazePct": 313,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1426.5,
+              "dazePct": 324.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1505.8,
+              "dazePct": 335.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1585.1,
+              "dazePct": 346.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1664.4,
+              "dazePct": 357.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1743.7,
+              "dazePct": 369,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1823,
+              "dazePct": 380.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1902.3,
+              "dazePct": 391.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1981.6,
+              "dazePct": 402.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2060.9,
+              "dazePct": 413.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-annihilating-windstorm",
+      "type": "ultimate",
+      "name": "Ultimate: Annihilating Windstorm",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes multiple rapid slashes in succession, dealing massive Wind DMG.\nAfter using this skill, accumulates 100 .\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2676.4,
+              "dazePct": 348.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2919.8,
+              "dazePct": 364.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3163.2,
+              "dazePct": 380.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3406.6,
+              "dazePct": 396.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3650,
+              "dazePct": 412,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3893.4,
+              "dazePct": 427.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4136.8,
+              "dazePct": 443.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4380.2,
+              "dazePct": 459.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4623.6,
+              "dazePct": 475.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4867,
+              "dazePct": 491.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5110.4,
+              "dazePct": 507.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5353.8,
+              "dazePct": 523.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5597.2,
+              "dazePct": 539.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5840.6,
+              "dazePct": 555.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6084,
+              "dazePct": 571,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6327.4,
+              "dazePct": 586.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%. If there is another Wind character in the squad, his DMG increases by an additional 30%.\nWhen Severian uses Basic Attack: Swift Edge just before being hit by an enemy attack, he can dodge the attack. If he dodges it with any of the first three hits of his Basic Attack, he automatically launches Basic Attack: Raging Whirlwind. If he dodges it with the 4th hit, that Basic Attack's DMG Multiplier and Daze Multiplier are increased to match Basic Attack: Raging Whirlwind.\nWhen Severian enters the battlefield, he gains 2 stacks of . This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has Shadowflash and is not invulnerable, if he is hit by a non-Control Skill enemy attack that he fails to actively dodge or parry, he consumes 1 stack of Shadowflash to automatically dodge the attack and launch Basic Attack: Raging Whirlwind.\nSuccessfully dodging an enemy attack with Basic Attack: Swift Edge, automatically dodging an enemy attack with Shadowflash, or directly dodging an enemy attack all count as a Perfect Dodge.\nShadowflash can stack up to 2 times. If Severian gains Shadowflash while already possessing maximum stacks, he gains 1 stack of instead, and the next Basic Attack: Swift Edge is enhanced to Basic Attack: Raging Whirlwind.\nEach time Severian performs a Perfect Dodge, he gains 1 stack of Windborne. While Severian has Windborne and is in combat, press to switch him from off-field to on-field and launch an Entry Skill.\nSeverian gains by hitting enemies with certain skills or triggering a Perfect Dodge. Flow is capped at 150 points.\nWhen Flow reaches 100 points, hold to consume 100 Flow and launch Basic Attack: Azure Wind's Shadowhunt.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.6,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "Severian's CRIT DMG increases by 60%, and his DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Endless Breeze",
+    "additionalAbility": {
+      "name": "Additional Ability: Optimal Setup",
+      "description": "When another character in your squad is a Support or Stun character, or shares the same faction:\nFor every 1% CRIT Rate Severian has, his ATK increases by 8.5. This effect is capped at 100% CRIT Rate."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Double Espresso",
+      "description": "When Severian uses a Chain Attack, the accumulated Flow increases to 50.\nWhen Severian switches in through Entry Skill: Clear Out, the skill is replaced with a Chain Attack. The entry type is not changed, and it is treated as a non-heavy attack. This effect can trigger once every 60s.\nEach time Severian uses Basic Attack: Azure Wind's Shadowhunt, he gains 1 stack of Windborne.\nWhen Severian's attacks hit a target, they ignore 15% of the target's Wind RES.",
+      "effects": [
+        {
+          "stat": "resIgnore",
+          "value": 0.15,
+          "condition": "When Severian's attacks hit a target, they ignore 15% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Reins of Reason",
+      "description": "When Severian enters the battlefield, he recovers 150 Flow. In Investigation Zone mode, this effect can trigger once every 180s.\nWhen Severian triggers a Perfect Dodge or uses Basic Attack: Azure Wind's Shadowhunt, his PEN Ratio increases by 20% for 25s.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.2,
+          "condition": "When Severian triggers a Perfect Dodge or uses Basic Attack: Azure Wind's Shadowhunt, his PEN Ratio increases by 20% for 25s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "The Last Light",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Between Light and Shadow",
+      "description": "When Severian enters combat or switches on-field, his ATK increases by 10% for 30s. Repeated triggers reset the duration.\nWhen Severian uses Basic Attack: Raging Whirlwind or Basic Attack: Azure Wind's Shadowhunt, his Decibel Generation Rate increases by 10% for 15s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.1,
+          "condition": "When Severian enters combat or switches on-field, his ATK increases by 10% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "A Heart Above 0°C",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Beneath a Little Star",
+      "description": "Severian's max Flow increases to 180, and the Flow gained when entering the battlefield increases to 180.\nThe additional DMG Multiplier of the final hit of Basic Attack: Azure Wind's Shadowhunt is increased by a fixed 350%.\nUpon using the final hit of Basic Attack: Azure Wind's Shadowhunt, Severian gains Windrise: Accumulates 5 Flow per second for 5s. Repeated triggers reset the duration.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "severian",
+  "gameId": 1631,
+  "nameKo": "세베리안",
+  "nameEn": "Severian",
+  "rarity": "S",
+  "attribute": "wind",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 629,
+      "atk": 134,
+      "impact": 94,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 91
+    },
+    "growth": {
+      "hp": 85.3932,
+      "atk": 8.2119,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 432,
+        "atk": 48,
+        "def": 33
+      },
+      {
+        "hp": 864,
+        "atk": 96,
+        "def": 67
+      },
+      {
+        "hp": 1296,
+        "atk": 144,
+        "def": 100
+      },
+      {
+        "hp": 1727,
+        "atk": 192,
+        "def": 134
+      },
+      {
+        "hp": 2159,
+        "atk": 240,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critDmg": 0
+      },
+      {
+        "atk": 0,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.288
+      },
+      {
+        "atk": 75,
+        "critDmg": 0.288
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle1631.png"
+}

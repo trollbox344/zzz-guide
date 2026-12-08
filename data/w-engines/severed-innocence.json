@@ -1,0 +1,110 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "CRIT DMG increased by 30%.\nWhen the equipper lands a hit with a Basic Attack, Special Attack, or Aftershock, they gain 1 stack of a buff. Each stack increases the equipper's CRIT DMG by an additional 10%, stacking up to 3 times. The effect lasts for 30s, with each stack's duration calculated separately, and can only be triggered once per use of a skill. With all 3 stacks, the equipper's Electric DMG increases by 20%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "With all 3 stacks, the equipper's Electric DMG increases by 20%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "CRIT DMG increased by 34.5%.\nWhen the equipper lands a hit with a Basic Attack, Special Attack, or Aftershock, they gain 1 stack of a buff. Each stack increases the equipper's CRIT DMG by an additional 11.5%, stacking up to 3 times. The effect lasts for 30s, with each stack's duration calculated separately, and can only be triggered once per use of a skill. With all 3 stacks, the equipper's Electric DMG increases by 23%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.23,
+          "condition": "With all 3 stacks, the equipper's Electric DMG increases by 23%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "CRIT DMG increased by 39%.\nWhen the equipper lands a hit with a Basic Attack, Special Attack, or Aftershock, they gain 1 stack of a buff. Each stack increases the equipper's CRIT DMG by an additional 13%, stacking up to 3 times. The effect lasts for 30s, with each stack's duration calculated separately, and can only be triggered once per use of a skill. With all 3 stacks, the equipper's Electric DMG increases by 26%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.26,
+          "condition": "With all 3 stacks, the equipper's Electric DMG increases by 26%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "CRIT DMG increased by 43.5%.\nWhen the equipper lands a hit with a Basic Attack, Special Attack, or Aftershock, they gain 1 stack of a buff. Each stack increases the equipper's CRIT DMG by an additional 14.5%, stacking up to 3 times. The effect lasts for 30s, with each stack's duration calculated separately, and can only be triggered once per use of a skill. With all 3 stacks, the equipper's Electric DMG increases by 29%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.29,
+          "condition": "With all 3 stacks, the equipper's Electric DMG increases by 29%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "CRIT DMG increased by 48%.\nWhen the equipper lands a hit with a Basic Attack, Special Attack, or Aftershock, they gain 1 stack of a buff. Each stack increases the equipper's CRIT DMG by an additional 16%, stacking up to 3 times. The effect lasts for 30s, with each stack's duration calculated separately, and can only be triggered once per use of a skill. With all 3 stacks, the equipper's Electric DMG increases by 32%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.32,
+          "condition": "With all 3 stacks, the equipper's Electric DMG increases by 32%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "severed-innocence",
+  "gameId": 14138,
+  "nameKo": "순결한 희생",
+  "nameEn": "Severed Innocence",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critDmg",
+    "value": 0.192
+  },
+  "signatureFor": "soldier-0-anby",
+  "icon": "/ui/zzz/Weapon_S_1381.png"
+}

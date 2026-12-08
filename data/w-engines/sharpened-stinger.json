@@ -1,0 +1,130 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Upon activating a Dash Attack, gain 1 stack of Predatory Instinct. Each stack of Predatory Instinct increases the equipper's Physical DMG by 12% for 10s, stacking up to 3 times. This effect can trigger once every 0.5s and repeated triggers reset the duration. When entering combat or triggering Perfect Dodge, gain 3 stacks of Predatory Instinct. While Predatory Instinct is at maximum stacks, the equipper's Anomaly Buildup Rate increases by 40%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.12,
+          "condition": "Each stack of Predatory Instinct increases the equipper's Physical DMG by 12% for 10s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Upon activating a Dash Attack, gain 1 stack of Predatory Instinct. Each stack of Predatory Instinct increases the equipper's Physical DMG by 15% for 10s, stacking up to 3 times. This effect can trigger once every 0.5s and repeated triggers reset the duration. When entering combat or triggering Perfect Dodge, gain 3 stacks of Predatory Instinct. While Predatory Instinct is at maximum stacks, the equipper's Anomaly Buildup Rate increases by 50%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "Each stack of Predatory Instinct increases the equipper's Physical DMG by 15% for 10s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Upon activating a Dash Attack, gain 1 stack of Predatory Instinct. Each stack of Predatory Instinct increases the equipper's Physical DMG by 18% for 10s, stacking up to 3 times. This effect can trigger once every 0.5s and repeated triggers reset the duration. When entering combat or triggering Perfect Dodge, gain 3 stacks of Predatory Instinct. While Predatory Instinct is at maximum stacks, the equipper's Anomaly Buildup Rate increases by 60%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.18,
+          "condition": "Each stack of Predatory Instinct increases the equipper's Physical DMG by 18% for 10s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Upon activating a Dash Attack, gain 1 stack of Predatory Instinct. Each stack of Predatory Instinct increases the equipper's Physical DMG by 21% for 10s, stacking up to 3 times. This effect can trigger once every 0.5s and repeated triggers reset the duration. When entering combat or triggering Perfect Dodge, gain 3 stacks of Predatory Instinct. While Predatory Instinct is at maximum stacks, the equipper's Anomaly Buildup Rate increases by 70%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.21,
+          "condition": "Each stack of Predatory Instinct increases the equipper's Physical DMG by 21% for 10s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Upon activating a Dash Attack, gain 1 stack of Predatory Instinct. Each stack of Predatory Instinct increases the equipper's Physical DMG by 24% for 10s, stacking up to 3 times. This effect can trigger once every 0.5s and repeated triggers reset the duration. When entering combat or triggering Perfect Dodge, gain 3 stacks of Predatory Instinct. While Predatory Instinct is at maximum stacks, the equipper's Anomaly Buildup Rate increases by 80%.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.24,
+          "condition": "Each stack of Predatory Instinct increases the equipper's Physical DMG by 24% for 10s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "sharpened-stinger",
+  "gameId": 14126,
+  "nameKo": "예리한 집게칼",
+  "nameEn": "Sharpened Stinger",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyProficiency",
+    "value": 36
+  },
+  "signatureFor": "jane",
+  "icon": "/ui/zzz/Weapon_S_1261.png"
+}

@@ -1,0 +1,124 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When launching a Chain Attack or Ultimate, the equipper gains 1 stack of a buff effect. Each stack increases the equipper's Sheer Force by 80, stacking up to 3 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "sheerForce",
+          "value": 80,
+          "condition": "Each stack increases the equipper's Sheer Force by 80, stacking up to 3 times, and lasting 12s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When launching a Chain Attack or Ultimate, the equipper gains 1 stack of a buff effect. Each stack increases the equipper's Sheer Force by 92, stacking up to 3 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "sheerForce",
+          "value": 92,
+          "condition": "Each stack increases the equipper's Sheer Force by 92, stacking up to 3 times, and lasting 12s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When launching a Chain Attack or Ultimate, the equipper gains 1 stack of a buff effect. Each stack increases the equipper's Sheer Force by 104, stacking up to 3 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "sheerForce",
+          "value": 104,
+          "condition": "Each stack increases the equipper's Sheer Force by 104, stacking up to 3 times, and lasting 12s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When launching a Chain Attack or Ultimate, the equipper gains 1 stack of a buff effect. Each stack increases the equipper's Sheer Force by 116, stacking up to 3 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "sheerForce",
+          "value": 116,
+          "condition": "Each stack increases the equipper's Sheer Force by 116, stacking up to 3 times, and lasting 12s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When launching a Chain Attack or Ultimate, the equipper gains 1 stack of a buff effect. Each stack increases the equipper's Sheer Force by 128, stacking up to 3 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "sheerForce",
+          "value": 128,
+          "condition": "Each stack increases the equipper's Sheer Force by 128, stacking up to 3 times, and lasting 12s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "radiowave-journey",
+  "gameId": 13014,
+  "nameKo": "일렉트로 워크",
+  "nameEn": "Radiowave Journey",
+  "rarity": "A",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_14.png"
+}

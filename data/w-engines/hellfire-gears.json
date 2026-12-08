@@ -1,0 +1,111 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.6/s.\nWhen using an EX Special Attack, the equipper's Impact is increased by 10% for 10s, stacking up to 2 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.1,
+          "condition": "When using an EX Special Attack, the equipper's Impact is increased by 10% for 10s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.75/s.\nWhen using an EX Special Attack, the equipper's Impact is increased by 12.5% for 10s, stacking up to 2 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.125,
+          "condition": "When using an EX Special Attack, the equipper's Impact is increased by 12.5% for 10s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.9/s.\nWhen using an EX Special Attack, the equipper's Impact is increased by 15% for 10s, stacking up to 2 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.15,
+          "condition": "When using an EX Special Attack, the equipper's Impact is increased by 15% for 10s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "While off-field, the equipper's Energy Regen increases by 1.15/s.\nWhen using an EX Special Attack, the equipper's Impact is increased by 17,5% for 10s, stacking up to 2 times. The duration of each stack is calculated separately.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "While off-field, the equipper's Energy Regen increases by 1.2/s.\nWhen using an EX Special Attack, the equipper's Impact is increased by 20% for 10s, stacking up to 2 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.2,
+          "condition": "When using an EX Special Attack, the equipper's Impact is increased by 20% for 10s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "hellfire-gears",
+  "gameId": 14110,
+  "nameKo": "헬파이어 기어",
+  "nameEn": "Hellfire Gears",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.072
+  },
+  "signatureFor": "koleda",
+  "icon": "/ui/zzz/Weapon_S_1101.png"
+}

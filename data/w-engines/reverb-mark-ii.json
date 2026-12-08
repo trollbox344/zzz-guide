@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 10 for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 10,
+          "condition": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 10 for 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 12 for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 12,
+          "condition": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 12 for 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 13 for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 13,
+          "condition": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 13 for 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 15 for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 15,
+          "condition": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 15 for 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 16 for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 16,
+          "condition": "Launching an EX Special Attack or Chain Attack increases all squad members' Anomaly Mastery and Anomaly Proficiency by 16 for 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "reverb-mark-ii",
+  "gameId": 12005,
+  "nameKo": "「잔향」-Ⅱ형",
+  "nameEn": "[Reverb] Mark II",
+  "rarity": "B",
+  "specialty": "support",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.16
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_05.png"
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "proto-punk",
+  "gameId": 31900,
+  "nameKo": "원시 펑크",
+  "nameEn": "Proto Punk",
+  "twoPiece": [],
+  "fourPiece": {
+    "description": "When any squad member triggers a Defensive Assist or Evasive Assist, all squad members deal 15% increased DMG, lasting 10s. Passive effects of the same name do not stack.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.15,
+        "condition": "When any squad member triggers a Defensive Assist or Evasive Assist, all squad members deal 15% increased DMG, lasting 10s.",
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitProtoPunk.png"
+}

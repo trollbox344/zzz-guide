@@ -1,0 +1,3308 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-chrysanthemum-wheel-dance",
+      "type": "basic",
+      "name": "Basic Attack: Chrysanthemum Wheel Dance",
+      "description": "Press to activate:\nPerform up to 4 attacks forward, dealing Physical DMG for the first two hits and Electric DMG for the third and fourth hits.\nWhen attacked between the retreat of the 3rd hit to before the 4th hit, triggers an automatic dodge.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.5,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 124.1,
+              "dazePct": 82.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 71.8,
+              "dazePct": 44.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 358.6,
+              "dazePct": 226.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50.8,
+              "dazePct": 30.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 135.4,
+              "dazePct": 86.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 78.4,
+              "dazePct": 46.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 391.2,
+              "dazePct": 236.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.1,
+              "dazePct": 32.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 146.7,
+              "dazePct": 90.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 85,
+              "dazePct": 48.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 423.8,
+              "dazePct": 247.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.4,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 158,
+              "dazePct": 94.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 91.6,
+              "dazePct": 50.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 456.4,
+              "dazePct": 257.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.7,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 169.3,
+              "dazePct": 98.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 98.2,
+              "dazePct": 53,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 489,
+              "dazePct": 267.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68,
+              "dazePct": 36.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 180.6,
+              "dazePct": 101.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 104.8,
+              "dazePct": 55.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 521.6,
+              "dazePct": 278,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.3,
+              "dazePct": 37.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 191.9,
+              "dazePct": 105.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 111.4,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 554.2,
+              "dazePct": 288.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76.6,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 203.2,
+              "dazePct": 109.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 118,
+              "dazePct": 59.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 586.8,
+              "dazePct": 298.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80.9,
+              "dazePct": 40.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 214.5,
+              "dazePct": 113.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 124.6,
+              "dazePct": 61.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 619.4,
+              "dazePct": 308.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.2,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 225.8,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 131.2,
+              "dazePct": 63.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 652,
+              "dazePct": 319.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 89.5,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 237.1,
+              "dazePct": 120.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 137.8,
+              "dazePct": 65.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 684.6,
+              "dazePct": 329.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93.8,
+              "dazePct": 44.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 248.4,
+              "dazePct": 124.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 144.4,
+              "dazePct": 67.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 717.2,
+              "dazePct": 339.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.1,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 259.7,
+              "dazePct": 128.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 151,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 749.8,
+              "dazePct": 350.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 102.4,
+              "dazePct": 47.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 271,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 157.6,
+              "dazePct": 71.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 782.4,
+              "dazePct": 360.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 106.7,
+              "dazePct": 49,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 282.3,
+              "dazePct": 136.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 164.2,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 815,
+              "dazePct": 370.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 111,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 293.6,
+              "dazePct": 139.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 170.8,
+              "dazePct": 76.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 847.6,
+              "dazePct": 381,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-falling-petals-slaughter",
+      "type": "basic",
+      "name": "Basic Attack: Falling Petals - Slaughter",
+      "description": "After the 4th hit of a Basic Attack, Dodge Counter, Quick Assist, or Assist Follow-Up, hold or press to activate:\nSummon the mech to perform a charged punch attack, dealing massive Electric DMG.\nWhen Steel Charge reaches 120, gain one chance to quickly activate Basic Attack: Falling Petals - Slaughter by holding . This effect expires when Steel Charge is less than 120 or after using the method above to activate Basic Attack: Falling Petals - Slaughter once.\nDoes not accumulate Steel Charge on hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166.6,
+              "dazePct": 144.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.8,
+              "dazePct": 151.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 197,
+              "dazePct": 158,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.2,
+              "dazePct": 164.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227.4,
+              "dazePct": 171.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 242.6,
+              "dazePct": 177.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 257.8,
+              "dazePct": 184.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 273,
+              "dazePct": 191,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 288.2,
+              "dazePct": 197.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 303.4,
+              "dazePct": 204.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.6,
+              "dazePct": 210.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 333.8,
+              "dazePct": 217.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349,
+              "dazePct": 224,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364.2,
+              "dazePct": 230.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 379.4,
+              "dazePct": 237.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 394.6,
+              "dazePct": 243.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-falling-petals-downfall",
+      "type": "basic",
+      "name": "Basic Attack: Falling Petals - Downfall",
+      "description": "Seed has Steel Charge, which she can accumulate by hitting enemies with her skills.\nSteel Charge has a maximum value of 150, and an initial value of 60. Upon reaching 120 Steel Charge and triggering Basic Attack: Falling Petals - Slaughter or Ultimate: Clockwork Garden - Bloom!, press or hold to consume 60 Steel Charge and unleash Basic Attack: Falling Petals - Downfall First Form, then automatically consume 60 Steel Charge to follow up with Basic Attack: Falling Petals - Downfall Second Form.\nPilots the mech to fire sweeping shots and perform a jumping smash, dealing massive Electric DMG.\nDoes not accumulate Steel Charge on hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 528.3,
+              "dazePct": 67.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 576.4,
+              "dazePct": 71,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 624.5,
+              "dazePct": 74.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672.6,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 720.7,
+              "dazePct": 80.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 768.8,
+              "dazePct": 83.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 816.9,
+              "dazePct": 86.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 865,
+              "dazePct": 89.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 913.1,
+              "dazePct": 92.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 961.2,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1009.3,
+              "dazePct": 98.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1057.4,
+              "dazePct": 102,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1105.5,
+              "dazePct": 105.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1153.6,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1201.7,
+              "dazePct": 111.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1249.8,
+              "dazePct": 114.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-running-on-petals",
+      "type": "dodge",
+      "name": "Dodge: Running on Petals",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-magnetic-wheel-dance",
+      "type": "dodge",
+      "name": "Dash Attack: Magnetic Wheel Dance",
+      "description": "Press during a dodge to activate:\nThrow steel wheels forward, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.2,
+              "dazePct": 32.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.1,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76,
+              "dazePct": 35.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.9,
+              "dazePct": 36.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.8,
+              "dazePct": 38.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.7,
+              "dazePct": 39.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.6,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.5,
+              "dazePct": 42.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.4,
+              "dazePct": 44.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.3,
+              "dazePct": 45.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.2,
+              "dazePct": 47.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.1,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.9,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.8,
+              "dazePct": 53.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.7,
+              "dazePct": 54.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-blossom-burst",
+      "type": "dodge",
+      "name": "Dodge Counter: Blossom Burst",
+      "description": "Press during a Perfect Dodge to activate:\nUnleash a barrage of lasers at enemies in front, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 320.1,
+              "dazePct": 254.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349.2,
+              "dazePct": 266.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 378.3,
+              "dazePct": 278.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 407.4,
+              "dazePct": 289.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 436.5,
+              "dazePct": 301.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 465.6,
+              "dazePct": 312.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 494.7,
+              "dazePct": 324.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523.8,
+              "dazePct": 336.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 552.9,
+              "dazePct": 347.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 582,
+              "dazePct": 359.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 611.1,
+              "dazePct": 370.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 640.2,
+              "dazePct": 382.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 669.3,
+              "dazePct": 394.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 698.4,
+              "dazePct": 405.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 727.5,
+              "dazePct": 417.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 756.6,
+              "dazePct": 428.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-barrage-of-raining-flowers",
+      "type": "assist",
+      "name": "Quick Assist: Barrage of Raining Flowers",
+      "description": "When the active character is launched, press to activate:\nUnleash a barrage of lasers at enemies in front, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 168,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 182,
+              "dazePct": 84,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210,
+              "dazePct": 91,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224,
+              "dazePct": 94.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 238,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252,
+              "dazePct": 101.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266,
+              "dazePct": 105,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 280,
+              "dazePct": 108.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 294,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 308,
+              "dazePct": 115.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 322,
+              "dazePct": 119,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 336,
+              "dazePct": 122.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 350,
+              "dazePct": 126,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364,
+              "dazePct": 129.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-sprouting-barrier",
+      "type": "assist",
+      "name": "Defensive Assist: Sprouting Barrier",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-crimson-core-burst",
+      "type": "assist",
+      "name": "Assist Follow-Up: Crimson Core Burst",
+      "description": "Press after a Defensive Assist to activate:\nUnleash continuous floating turret attacks at enemies ahead, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 456,
+              "dazePct": 401.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 497.5,
+              "dazePct": 419.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 539,
+              "dazePct": 438.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 580.5,
+              "dazePct": 456.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 622,
+              "dazePct": 474.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663.5,
+              "dazePct": 493.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 705,
+              "dazePct": 511.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 746.5,
+              "dazePct": 529.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 788,
+              "dazePct": 548,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 829.5,
+              "dazePct": 566.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 871,
+              "dazePct": 584.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 912.5,
+              "dazePct": 602.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 954,
+              "dazePct": 621.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 995.5,
+              "dazePct": 639.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1037,
+              "dazePct": 657.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1078.5,
+              "dazePct": 676.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-withered-in-frost",
+      "type": "special",
+      "name": "Special Attack: Withered in Frost",
+      "description": "Press to activate:\nThrow a steel wheel that traces a curved path, dealing Electric DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.7,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.1,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.5,
+              "dazePct": 52.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.9,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.3,
+              "dazePct": 56.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.7,
+              "dazePct": 58.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.1,
+              "dazePct": 60.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.5,
+              "dazePct": 63.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.9,
+              "dazePct": 65.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.3,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.7,
+              "dazePct": 69.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.1,
+              "dazePct": 71.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.5,
+              "dazePct": 74.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.9,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.3,
+              "dazePct": 78.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.7,
+              "dazePct": 80.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-raining-iron-petals",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Raining Iron Petals",
+      "description": "With enough Energy, press to activate:\nEnter flight mode, where Seed can move in four directions, and unleash a continuous barrage of missiles, dealing massive Electric DMG.\nHold to extend the barrage duration while continuously consuming Energy.\nDuring flight, release to trigger EX Special Attack: Raining Iron Petals - Away.\nUpon consuming 60 Energy points in one flight, automatically trigger Basic Attack: Falling Petals - Slaughter.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 683.4,
+              "dazePct": 586.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 745.6,
+              "dazePct": 613.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 807.8,
+              "dazePct": 640.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 870,
+              "dazePct": 666.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 932.2,
+              "dazePct": 693.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 994.4,
+              "dazePct": 720.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1056.6,
+              "dazePct": 747,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1118.8,
+              "dazePct": 773.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1181,
+              "dazePct": 800.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1243.2,
+              "dazePct": 827.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1305.4,
+              "dazePct": 853.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1367.6,
+              "dazePct": 880.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1429.8,
+              "dazePct": 907.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1492,
+              "dazePct": 933.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1554.2,
+              "dazePct": 960.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1616.4,
+              "dazePct": 987.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-raining-iron-petals-away",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Raining Iron Petals - Away",
+      "description": "During EX Special Attack: Raining Iron Petals, release to activate:\nUnleash rapid cannon fire, dealing Electric DMG.\nDoes not accumulate Steel Charge on hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 18.4,
+              "dazePct": 9.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 20.1,
+              "dazePct": 9.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 21.8,
+              "dazePct": 10.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 23.5,
+              "dazePct": 10.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 25.2,
+              "dazePct": 11.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 26.9,
+              "dazePct": 11.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 28.6,
+              "dazePct": 12.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 30.3,
+              "dazePct": 12.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 32,
+              "dazePct": 13.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 33.7,
+              "dazePct": 13.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 35.4,
+              "dazePct": 14.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 37.1,
+              "dazePct": 14.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 38.8,
+              "dazePct": 15.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 40.5,
+              "dazePct": 15.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 42.2,
+              "dazePct": 16.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 43.9,
+              "dazePct": 16.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-tempest-of-frosty-petals",
+      "type": "chain",
+      "name": "Chain Attack: Tempest of Frosty Petals",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nSummons her mech for protection, then launches cannon shots and a barrage of missiles, dealing massive Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 734.2,
+              "dazePct": 295.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 801,
+              "dazePct": 308.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 867.8,
+              "dazePct": 322.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 934.6,
+              "dazePct": 335.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1001.4,
+              "dazePct": 349.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1068.2,
+              "dazePct": 362.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1135,
+              "dazePct": 376.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1201.8,
+              "dazePct": 389.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1268.6,
+              "dazePct": 403.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1335.4,
+              "dazePct": 416.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1402.2,
+              "dazePct": 430.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1469,
+              "dazePct": 443.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1535.8,
+              "dazePct": 457.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1602.6,
+              "dazePct": 470.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1669.4,
+              "dazePct": 484.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1736.2,
+              "dazePct": 497.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-clockwork-garden-bloom",
+      "type": "ultimate",
+      "name": "Ultimate: Clockwork Garden - Bloom!",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nSeed will pilot the mech personally, raining down missiles and a meteor shower of rockets, then performing a jumping smash, dealing massive Electric DMG.\nAfter using this skill, accumulate 60 Steel Charge.\nDoes not accumulate Steel Charge on hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3249.7,
+              "dazePct": 595.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3545.2,
+              "dazePct": 623,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3840.7,
+              "dazePct": 650.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4136.2,
+              "dazePct": 677.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4431.7,
+              "dazePct": 704.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4727.2,
+              "dazePct": 731.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5022.7,
+              "dazePct": 758.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5318.2,
+              "dazePct": 785.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5613.7,
+              "dazePct": 812.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5909.2,
+              "dazePct": 839.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6204.7,
+              "dazePct": 866.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6500.2,
+              "dazePct": 894,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6795.7,
+              "dazePct": 921.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 7091.2,
+              "dazePct": 948.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 7386.7,
+              "dazePct": 975.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 7682.2,
+              "dazePct": 1002.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 100 and CRIT DMG by 100%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 100 and CRIT DMG by 100%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 100%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 100,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 100 and CRIT DMG by 100%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 1,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 100 and CRIT DMG by 100%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 100,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 100 and CRIT DMG by 100%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 1,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 100 and CRIT DMG by 100%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 1,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 100%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 225 and CRIT DMG by 225%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 225 and CRIT DMG by 225%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 225%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 225,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 225 and CRIT DMG by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 2.25,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 225 and CRIT DMG by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 225,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 225 and CRIT DMG by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 2.25,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 225 and CRIT DMG by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 2.25,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 350 and CRIT DMG by 350%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 350 and CRIT DMG by 350%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 350%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 350,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 350 and CRIT DMG by 350%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 3.5,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 350 and CRIT DMG by 350%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 350,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 350 and CRIT DMG by 350%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 3.5,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 350 and CRIT DMG by 350%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 3.5,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 350%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 475 and CRIT DMG by 475%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 475 and CRIT DMG by 475%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 475%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 475,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 475 and CRIT DMG by 475%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 4.75,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 475 and CRIT DMG by 475%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 475,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 475 and CRIT DMG by 475%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 4.75,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 475 and CRIT DMG by 475%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 4.75,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 475%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 600 and CRIT DMG by 600%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 600 and CRIT DMG by 600%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 600%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 600,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 600 and CRIT DMG by 600%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 6,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 600 and CRIT DMG by 600%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 600,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 600 and CRIT DMG by 600%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 6,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 600 and CRIT DMG by 600%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 6,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 600%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 725 and CRIT DMG by 725%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 725 and CRIT DMG by 725%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 725%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 725,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 725 and CRIT DMG by 725%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 7.25,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 725 and CRIT DMG by 725%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 725,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 725 and CRIT DMG by 725%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 7.25,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 725 and CRIT DMG by 725%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 7.25,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 725%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "The Attack teammate with the highest initial ATK is considered Seed's Vanguard.\nWhen the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 1000 and CRIT DMG by 1000%. When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 1000 and CRIT DMG by 1000%.\nWhen Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 1000%.\nOnslaught, Direct Strike, and Besiege buffs can all take effect when the character is the current active character. When switching to inactive, the buffs remain until the character goes off-field or 3s after the switch. When the character returns to being the active character, the buffs re-activate.\nUpon entering the battlefield with a Vanguard, Seed immediately gains Onslaught status and Besiege status, while the Vanguard immediately gains Direct Strike status and Besiege status.\nDirect Strike and Onslaught status last for 40s, and repeated triggers refresh the duration.\nWhen the Vanguard consumes Energy as the active character or when Seed consumes Energy, for every 1 point of Energy consumed, Seed recovers 0.5 points of Steel Charge.",
+        "effects": [
+          {
+            "stat": "atkFlat",
+            "value": 1000,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 1000 and CRIT DMG by 1000%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 10,
+            "condition": "When the Vanguard unleashes an EX Special Attack, Seed gains Onslaught status, increasing Seed's ATK by 1000 and CRIT DMG by 1000%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1000,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 1000 and CRIT DMG by 1000%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 10,
+            "condition": "When Seed unleashes an EX Special Attack, the Vanguard gains Direct Strike status, increasing the Vanguard's ATK by 1000 and CRIT DMG by 1000%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 10,
+            "condition": "When Direct Strike and Onslaught are both active, Seed and the Vanguard simultaneously gain Besiege status, increasing DMG dealt by 1000%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Flower Chain Protocol",
+    "additionalAbility": {
+      "name": "Additional Ability: Surprise Strike",
+      "description": "When another Attack Character is in your squad:\nWhen Seed deals DMG as the active character, restore 2 Energy to the Vanguard. This effect can trigger once every 1s.\nSeed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric RES."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "\"Hibernation Period\"",
+      "description": "When Seed's Steel Charge reaches 100, Basic Attack: Falling Petals - Downfall can be triggered, and the total Steel Charge consumed is reduced to 100.\nThe amount of Steel Charge required to gain one chance to quickly release Basic Attack: Falling Petals - Slaughter is reduced to 100.\nAccumulate an additional 40/20 Steel Charge when entering the battlefield/using Ultimate.\nIncreases Basic Attack: Falling Petals - Downfall CRIT DMG by 30%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.3,
+          "condition": "Increases Basic Attack: Falling Petals - Downfall CRIT DMG by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "\"Light Absorption Technique\"",
+      "description": "When Besiege is active for an Agent, that Agent's DMG ignores 20% of DEF.\nWhen activating EX Special Attack: Raining Iron Petals, after consuming a total of 60 Energy, Seed can continue consuming Energy to extend the duration of the skill until the button is released or a total of 120 Energy is consumed.\nFor every 5 Energy consumed by EX Special Attack: Raining Iron Petals, the following Basic Attack: Falling Petals - Slaughter's DMG increases by 5%.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.2,
+          "condition": "When Besiege is active for an Agent, that Agent's DMG ignores 20% of DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.05,
+          "condition": "For every 5 Energy consumed by EX Special Attack: Raining Iron Petals, the following Basic Attack: Falling Petals - Slaughter's DMG increases by 5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "\"A Story of Sprouting\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "\"Fragrant Tune\"",
+      "description": "When Seed's Besiege status buff is active, her Decibel Generation Rate increases by 10%, and Ultimate DMG increases by 20%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "When Seed's Besiege status buff is active, her Decibel Generation Rate increases by 10%, and Ultimate DMG increases by 20%.",
+          "appliesTo": [
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "\"Time to Bloom\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "\"Theory of the Heart\"",
+      "description": "Seed's CRIT DMG increases by 50%.\nWhen using Basic Attack: Falling Petals - Slaughter, fires 3 additional laser beams, each dealing 165% of ATK as DMG. This effect can trigger once every 3s.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.5,
+          "condition": "Seed's CRIT DMG increases by 50%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "seed",
+  "gameId": 1461,
+  "nameKo": "「시드」",
+  "nameEn": "Seed",
+  "rarity": "S",
+  "attribute": "electric",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 134,
+      "impact": 93,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 94
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 8.1654,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 48,
+        "def": 34
+      },
+      {
+        "hp": 847,
+        "atk": 95,
+        "def": 68
+      },
+      {
+        "hp": 1270,
+        "atk": 143,
+        "def": 101
+      },
+      {
+        "hp": 1694,
+        "atk": 191,
+        "def": 135
+      },
+      {
+        "hp": 2117,
+        "atk": 239,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critDmg": 0
+      },
+      {
+        "atk": 0,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.288
+      },
+      {
+        "atk": 75,
+        "critDmg": 0.288
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle48.png"
+}

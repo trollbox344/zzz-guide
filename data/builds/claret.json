@@ -1,0 +1,127 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "claret",
+        "norma",
+        "rina"
+      ],
+      "alternatives": [
+        [],
+        [
+          "roxy"
+        ],
+        [
+          "nicole"
+        ]
+      ],
+      "note": "공략 추천 팀 #1"
+    },
+    {
+      "members": [
+        "claret",
+        "koleda",
+        "rina"
+      ],
+      "alternatives": [
+        [],
+        [
+          "lycaon"
+        ],
+        [
+          "nicole"
+        ]
+      ],
+      "note": "공략 추천 팀 #2"
+    },
+    {
+      "members": [
+        "claret",
+        "trigger",
+        "nicole"
+      ],
+      "alternatives": [
+        [],
+        [],
+        []
+      ],
+      "note": "공략 추천 팀 #3"
+    },
+    {
+      "members": [
+        "claret",
+        "roxy",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 1.25% · 평균 점수 29175 / 위험 강습 사용률 7.2% · 평균 점수 35462"
+    },
+    {
+      "members": [
+        "claret",
+        "norma",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 0.48% · 평균 점수 28705 / 위험 강습 사용률 6.88% · 평균 점수 36135"
+    },
+    {
+      "members": [
+        "claret",
+        "trigger",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 0.18% · 평균 점수 28078"
+    },
+    {
+      "members": [
+        "claret",
+        "koleda",
+        "rina"
+      ],
+      "note": "위험 강습 사용률 7.16% · 평균 점수 29845"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/claret"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "claret",
+  "discSets": [
+    {
+      "fourPc": "thorned-rose",
+      "twoPc": [
+        "puffer-electro",
+        "woodpecker-electro",
+        "soul-rock",
+        "thunder-metal",
+        "branch-blade-song"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate"
+    ],
+    "slot5": [
+      "penRatio"
+    ],
+    "slot6": [
+      "defPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "defPct",
+    "critDmg",
+    "penFlat",
+    "defFlat"
+  ]
+}

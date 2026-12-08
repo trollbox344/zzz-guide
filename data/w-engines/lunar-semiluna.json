@@ -1,0 +1,119 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When using an EX Special Attack, Basic Attack DMG increases by 18% for 10s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "When using an EX Special Attack, Basic Attack DMG increases by 18% for 10s.",
+          "appliesTo": [
+            "basic",
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When using an EX Special Attack, Basic Attack DMG increases by 21% for 10s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.21,
+          "condition": "When using an EX Special Attack, Basic Attack DMG increases by 21% for 10s.",
+          "appliesTo": [
+            "basic",
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When using an EX Special Attack, Basic Attack DMG increases by 24% for 10s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "When using an EX Special Attack, Basic Attack DMG increases by 24% for 10s.",
+          "appliesTo": [
+            "basic",
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When using an EX Special Attack, Basic Attack DMG increases by 27% for 10s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.27,
+          "condition": "When using an EX Special Attack, Basic Attack DMG increases by 27% for 10s.",
+          "appliesTo": [
+            "basic",
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When using an EX Special Attack, Basic Attack DMG increases by 30% for 10s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "When using an EX Special Attack, Basic Attack DMG increases by 30% for 10s.",
+          "appliesTo": [
+            "basic",
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lunar-semiluna",
+  "gameId": 12016,
+  "nameKo": "「루나」-반달",
+  "nameEn": "[Lunar] Semiluna",
+  "rarity": "B",
+  "specialty": "armorer",
+  "mainStat": {
+    "stat": "def",
+    "value": 19
+  },
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.128
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_16.png"
+}

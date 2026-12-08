@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "swing-jazz",
+  "gameId": 31600,
+  "nameKo": "스윙 재즈",
+  "nameEn": "Swing Jazz",
+  "twoPiece": [
+    {
+      "stat": "energyRegenPct",
+      "value": 0.2,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Launching a Chain Attack or Ultimate increases all squad members' DMG by 15% for 12s. Passive effects of the same name do not stack.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.15,
+        "condition": "Launching a Chain Attack or Ultimate increases all squad members' DMG by 15% for 12s.",
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitSwingJazz.png"
+}

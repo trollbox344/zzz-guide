@@ -1,0 +1,78 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "burnice",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 5.31% · 평균 점수 34491 / 위험 강습 사용률 4.2% · 평균 점수 30234"
+    },
+    {
+      "members": [
+        "burnice",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.47% · 평균 점수 32941 / 위험 강습 사용률 0.34% · 평균 점수 23829"
+    },
+    {
+      "members": [
+        "remielle",
+        "phoenix",
+        "burnice"
+      ],
+      "note": "시유 방어전 사용률 0.36% · 평균 점수 30888 / 위험 강습 사용률 0.22% · 평균 점수 25427"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/burnice"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "burnice",
+  "discSets": [
+    {
+      "fourPc": "freedom-blues",
+      "twoPc": [
+        "swing-jazz",
+        "moonlight-lullaby"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "chaos-jazz",
+      "twoPc": [
+        "swing-jazz",
+        "moonlight-lullaby"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "penRatio",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

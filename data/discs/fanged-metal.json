@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "fanged-metal",
+  "gameId": 32600,
+  "nameKo": "송곳니 메탈",
+  "nameEn": "Fanged Metal",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "physical",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Whenever a squad member inflicts Assault on an enemy, the equipper deals 35% additional DMG to the target for 12s.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.35,
+        "condition": "Whenever a squad member inflicts Assault on an enemy, the equipper deals 35% additional DMG to the target for 12s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitFangedMetal.png"
+}

@@ -1,0 +1,135 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 6% for 8s, stacking up to 5 times. This effect can trigger at most once during each skill. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.06,
+          "condition": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 6% for 8s, stacking up to 5 times.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": [
+            "basic"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 7.5% for 8s, stacking up to 5 times. This effect can trigger at most once during each skill. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.075,
+          "condition": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 7.5% for 8s, stacking up to 5 times.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": [
+            "basic"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 9% for 8s, stacking up to 5 times. This effect can trigger at most once during each skill. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.09,
+          "condition": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 9% for 8s, stacking up to 5 times.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": [
+            "basic"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 10.5% for 8s, stacking up to 5 times. This effect can trigger at most once during each skill. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.105,
+          "condition": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 10.5% for 8s, stacking up to 5 times.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": [
+            "basic"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 12% for 8s, stacking up to 5 times. This effect can trigger at most once during each skill. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.12,
+          "condition": "When an attack hits an enemy, DMG and Daze from Basic Attacks increase by 12% for 8s, stacking up to 5 times.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": [
+            "basic"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "the-restrained",
+  "gameId": 14114,
+  "nameKo": "구속된 자",
+  "nameEn": "The Restrained",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.072
+  },
+  "signatureFor": "lycaon",
+  "icon": "/ui/zzz/Weapon_S_1141.png"
+}

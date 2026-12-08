@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Energy Regen increases by 0.4/s. When the equipper activates Ether Veil or extends its duration, all squad members gain 25% increased DMG and 15% increased Max HP for 45s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.25,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 25% increased DMG and 15% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "hpPct",
+          "value": 0.15,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 25% increased DMG and 15% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Energy Regen increases by 0.46/s. When the equipper activates Ether Veil or extends its duration, all squad members gain 28.8% increased DMG and 17.3% increased Max HP for 45s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.28800000000000003,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 28.8% increased DMG and 17.3% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "hpPct",
+          "value": 0.17300000000000001,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 28.8% increased DMG and 17.3% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Energy Regen increases by 0.52/s. When the equipper activates Ether Veil or extends its duration, all squad members gain 32.5% increased DMG and 19.5% increased Max HP for 45s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.325,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 32.5% increased DMG and 19.5% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "hpPct",
+          "value": 0.195,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 32.5% increased DMG and 19.5% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Energy Regen increases by 0.58/s. When the equipper activates Ether Veil or extends its duration, all squad members gain 36.3% increased DMG and 21.8% increased Max HP for 45s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.363,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 36.3% increased DMG and 21.8% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "hpPct",
+          "value": 0.218,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 36.3% increased DMG and 21.8% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Energy Regen increases by 0.64/s. When the equipper activates Ether Veil or extends its duration, all squad members gain 40% increased DMG and 24% increased Max HP for 45s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.4,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 40% increased DMG and 24% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "hpPct",
+          "value": 0.24,
+          "condition": "When the equipper activates Ether Veil or extends its duration, all squad members gain 40% increased DMG and 24% increased Max HP for 45s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "dreamlit-hearth",
+  "gameId": 14145,
+  "nameKo": "꿈을 빚는 용광로의 노래",
+  "nameEn": "Dreamlit Hearth",
+  "rarity": "S",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "lucia",
+  "icon": "/ui/zzz/Weapon_S_1451.png"
+}

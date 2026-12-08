@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "notes-from-the-chained",
+  "gameId": 33800,
+  "nameKo": "수감자 수기",
+  "nameEn": "Notes From the Chained",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "ice",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper triggers Abloom, their Anomaly Proficiency increases by 48 for 30s; repeated triggers reset the duration. When the equipper triggers a Freeze effect, their All-Attribute Anomaly DMG and Disorder DMG increase by 16% for 30s; repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "anomalyProficiency",
+        "value": 48,
+        "condition": "When the equipper triggers Abloom, their Anomaly Proficiency increases by 48 for 30s; repeated triggers reset the duration.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "anomalyDmgBonus",
+        "value": 0.16,
+        "condition": "When the equipper triggers a Freeze effect, their All-Attribute Anomaly DMG increases by 16% and Disorder DMG increases by 16% for 30s; repeated triggers reset the duration.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "disorderDmgBonus",
+        "value": 0.16,
+        "condition": "When the equipper triggers a Freeze effect, their All-Attribute Anomaly DMG increases by 16% and Disorder DMG increases by 16% for 30s; repeated triggers reset the duration.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitNotesFromtheChained.png"
+}

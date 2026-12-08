@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The Shield value provided by the equipper increases by 30%. When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 18% and Daze dealt increases by 12% for 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 18% and Daze dealt increases by 12% for 20s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The Shield value provided by the equipper increases by 38%. When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 22.5% and Daze dealt increases by 15% for 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.225,
+          "condition": "When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 22.5% and Daze dealt increases by 15% for 20s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The Shield value provided by the equipper increases by 46%. When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 27% and Daze dealt increases by 18% for 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.27,
+          "condition": "When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 27% and Daze dealt increases by 18% for 20s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The Shield value provided by the equipper increases by 54%. When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 31.5% and Daze dealt increases by 21% for 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.315,
+          "condition": "When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 31.5% and Daze dealt increases by 21% for 20s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The Shield value provided by the equipper increases by 60%. When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 36% and Daze dealt increases by 24% for 20s. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.36,
+          "condition": "When any squad member triggers Interrupt or Perfect Dodge, all squad members' DMG increases by 36% and Daze dealt increases by 24% for 20s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "tusks-of-fury",
+  "gameId": 14107,
+  "nameKo": "저돌적인 송곳니",
+  "nameEn": "Tusks of Fury",
+  "rarity": "S",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.072
+  },
+  "signatureFor": "caesar",
+  "icon": "/ui/zzz/Weapon_S_1071.png"
+}

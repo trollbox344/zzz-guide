@@ -1,0 +1,83 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "jane",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 3.69% · 평균 점수 30906 / 위험 강습 사용률 0.54% · 평균 점수 23104"
+    },
+    {
+      "members": [
+        "jane",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.36% · 평균 점수 31605 / 위험 강습 사용률 0.01% · 평균 점수 20947"
+    },
+    {
+      "members": [
+        "remielle",
+        "jane",
+        "burnice"
+      ],
+      "note": "시유 방어전 사용률 0.18% · 평균 점수 26348"
+    },
+    {
+      "members": [
+        "alice",
+        "jane",
+        "yuzuha"
+      ],
+      "note": "위험 강습 사용률 0% · 평균 점수 -"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/jane-doe"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "jane",
+  "discSets": [
+    {
+      "fourPc": "fanged-metal",
+      "twoPc": [
+        "puffer-electro",
+        "phaethons-melody",
+        "freedom-blues",
+        "chaos-jazz",
+        "astral-voice",
+        "hormone-punk",
+        "white-water-ballad"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "penRatio",
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Whenever a squad member inflicts an Attribute Anomaly on an enemy, the equipper generates 3.5 Energy. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "Whenever a squad member inflicts an Attribute Anomaly on an enemy, the equipper generates 4 Energy. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "Whenever a squad member inflicts an Attribute Anomaly on an enemy, the equipper generates 4.5 Energy. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "Whenever a squad member inflicts an Attribute Anomaly on an enemy, the equipper generates 5 Energy. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "Whenever a squad member inflicts an Attribute Anomaly on an enemy, the equipper generates 5.5 Energy. This effect can trigger once every 12s.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "magnetic-storm-charlie",
+  "gameId": 12012,
+  "nameKo": "「자기 폭풍」-찰리",
+  "nameEn": "[Magnetic Storm] Charlie",
+  "rarity": "B",
+  "specialty": "anomaly",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "penRatio",
+    "value": 0.064
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_12.png"
+}

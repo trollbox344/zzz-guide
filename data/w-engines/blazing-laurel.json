@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 25% for 8s. When the equipper launches and hits an enemy with a Basic Attack, apply Wilt to the target for 30s, stacking up to 20 times, repeated triggers reset the duration. When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.5%. Only one of this effect can be active at a time in the same squad.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.25,
+          "condition": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 25% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.015,
+          "condition": "When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 28.75% for 8s. When the equipper launches and hits an enemy with a Basic Attack, apply Wilt to the target for 30s, stacking up to 20 times, repeated triggers reset the duration. When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.72%. Only one of this effect can be active at a time in the same squad.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.2875,
+          "condition": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 28.75% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.0172,
+          "condition": "When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.72%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 32.5% for 8s. When the equipper launches and hits an enemy with a Basic Attack, apply Wilt to the target for 30s, stacking up to 20 times, repeated triggers reset the duration. When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.95%. Only one of this effect can be active at a time in the same squad.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.325,
+          "condition": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 32.5% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.0195,
+          "condition": "When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 1.95%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 36.25% for 8s. When the equipper launches and hits an enemy with a Basic Attack, apply Wilt to the target for 30s, stacking up to 20 times, repeated triggers reset the duration. When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 2.17%. Only one of this effect can be active at a time in the same squad.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.3625,
+          "condition": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 36.25% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.0217,
+          "condition": "When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 2.17%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 40% for 8s. When the equipper launches and hits an enemy with a Basic Attack, apply Wilt to the target for 30s, stacking up to 20 times, repeated triggers reset the duration. When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 2.4%. Only one of this effect can be active at a time in the same squad.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.4,
+          "condition": "Upon launching a Quick Assist or Perfect Assist, the equipper's Impact increases by 40% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.024,
+          "condition": "When any squad member hits an enemy, for every stack of Wilt applied to the target, the CRIT DMG of the Ice DMG and Fire DMG dealt by that attack increases by 2.4%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "blazing-laurel",
+  "gameId": 14116,
+  "nameKo": "화염의 월계관",
+  "nameEn": "Blazing Laurel",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.072
+  },
+  "signatureFor": "lighter",
+  "icon": "/ui/zzz/Weapon_S_1161.png"
+}

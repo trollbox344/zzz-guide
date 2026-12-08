@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Reduces DMG taken by 7.5%. When attacked, the equipper's Energy Generation Rate increased by 10% for 12s. When the equipper switches off-field, this buff will be transferred to the new on-field character with its duration refreshed. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.075,
+          "condition": "Reduces DMG taken by 7.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Reduces DMG taken by 8.5%. When attacked, the equipper's Energy Generation Rate increased by 11.5% for 12s. When the equipper switches off-field, this buff will be transferred to the new on-field character with its duration refreshed. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.085,
+          "condition": "Reduces DMG taken by 8.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Reduces DMG taken by 9.5%. When attacked, the equipper's Energy Generation Rate increased by 13% for 12s. When the equipper switches off-field, this buff will be transferred to the new on-field character with its duration refreshed. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.095,
+          "condition": "Reduces DMG taken by 9.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Reduces DMG taken by 10.5%. When attacked, the equipper's Energy Generation Rate increased by 14.5% for 12s. When the equipper switches off-field, this buff will be transferred to the new on-field character with its duration refreshed. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.105,
+          "condition": "Reduces DMG taken by 10.5%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Reduces DMG taken by 12%. When attacked, the equipper's Energy Generation Rate increased by 16% for 12s. When the equipper switches off-field, this buff will be transferred to the new on-field character with its duration refreshed. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgTaken",
+          "value": 0.12,
+          "condition": "Reduces DMG taken by 12%.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "spring-embrace",
+  "gameId": 13011,
+  "nameKo": "봄날의 포옹",
+  "nameEn": "Spring Embrace",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_11.png"
+}

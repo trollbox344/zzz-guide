@@ -1,0 +1,113 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "miyabi",
+        "yuzuha",
+        "soukaku"
+      ],
+      "note": "시유 방어전 사용률 0.07% · 평균 점수 26180 / 위험 강습 사용률 0.1% · 평균 점수 22535"
+    },
+    {
+      "members": [
+        "sigrid",
+        "lycaon",
+        "soukaku"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 26789"
+    },
+    {
+      "members": [
+        "ellen",
+        "soukaku",
+        "lucia"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 45211"
+    },
+    {
+      "members": [
+        "miyabi",
+        "soukaku",
+        "zhao"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 20498"
+    },
+    {
+      "members": [
+        "miyabi",
+        "lycaon",
+        "soukaku"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 20446"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/soukaku"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "soukaku",
+  "discSets": [
+    {
+      "fourPc": "freedom-blues",
+      "twoPc": [
+        "phaethons-melody",
+        "astral-voice",
+        "hormone-punk",
+        "chaos-jazz"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "moonlight-lullaby",
+      "twoPc": [
+        "phaethons-melody",
+        "astral-voice",
+        "hormone-punk",
+        "chaos-jazz",
+        "freedom-blues"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "astral-voice",
+      "twoPc": [
+        "phaethons-melody",
+        "hormone-punk",
+        "chaos-jazz",
+        "freedom-blues"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "atkPct",
+      "critRate"
+    ],
+    "slot5": [
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "energyRegenPct",
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "atkPct",
+    "critRate",
+    "critDmg",
+    "penFlat",
+    "atkFlat"
+  ]
+}

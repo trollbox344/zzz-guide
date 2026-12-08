@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "feathered-fate",
+  "gameId": 34100,
+  "nameKo": "깃털에 얽힌 맹세",
+  "nameEn": "Feathered Fate",
+  "twoPiece": [
+    {
+      "stat": "anomalyProficiency",
+      "value": 30,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper enters the battlefield or is switched in as the active character, they gain the following buff: Anomaly Proficiency increases by 50. If the equipper is a Lumiflux character, Attribute Anomaly DMG increases by 15%, lasting 15s.\nThis buff remains active while the equipper is off-field.",
+    "effects": [
+      {
+        "stat": "anomalyProficiency",
+        "value": 50,
+        "condition": "When the equipper enters the battlefield or is switched in as the active character, they gain the following buff: Anomaly Proficiency increases by 50.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "anomalyDmgBonus",
+        "value": 0.15,
+        "condition": "If the equipper is a Lumiflux character, Attribute Anomaly DMG increases by 15%, lasting 15s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitFeatheredFate.png"
+}

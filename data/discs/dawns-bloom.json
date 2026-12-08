@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "dawns-bloom",
+  "gameId": 33300,
+  "nameKo": "여명의 꽃",
+  "nameEn": "Dawn's Bloom",
+  "twoPiece": [],
+  "fourPiece": {
+    "description": "Increases Basic Attack DMG by 20%. When equipped by an Attack character, using an EX Special Attack or Ultimate will further increase Basic Attack DMG by 20% for 25s. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "Increases Basic Attack DMG by 20%.",
+        "appliesTo": [
+          "basic"
+        ],
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "When equipped by an Attack character, using an EX Special Attack or Ultimate will further increase Basic Attack DMG by 20% for 25s.",
+        "appliesTo": [
+          "basic"
+        ],
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitDawnsBloom.png"
+}

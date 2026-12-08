@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "thunder-metal",
+  "gameId": 32400,
+  "nameKo": "썬더 메탈",
+  "nameEn": "Thunder Metal",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "electric",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "As long as an enemy in combat is Shocked, the equipper's ATK is increased by 28%.",
+    "effects": [
+      {
+        "stat": "atkPct",
+        "value": 0.28,
+        "condition": "As long as an enemy in combat is Shocked, the equipper's ATK is increased by 28%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitThunderMetal.png"
+}

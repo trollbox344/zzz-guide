@@ -1,0 +1,3733 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-tanuki-claws",
+      "type": "basic",
+      "name": "Basic Attack: Tanuki Claws",
+      "description": "Press to activate:\nUnleashes up to 5 strikes ahead, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 37.7,
+              "dazePct": 44,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 57.7,
+              "dazePct": 63.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 66,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 98.1,
+              "dazePct": 112.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 164.1,
+              "dazePct": 163.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 41.2,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 63,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 72,
+              "dazePct": 69,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 107.1,
+              "dazePct": 117.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 179.1,
+              "dazePct": 171.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44.7,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 68.3,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 78,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 116.1,
+              "dazePct": 123.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 194.1,
+              "dazePct": 178.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 48.2,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 73.6,
+              "dazePct": 71.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 84,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 125.1,
+              "dazePct": 128.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 209.1,
+              "dazePct": 186.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.7,
+              "dazePct": 52,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 78.9,
+              "dazePct": 74.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 90,
+              "dazePct": 78,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 134.1,
+              "dazePct": 133.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 224.1,
+              "dazePct": 193.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.2,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84.2,
+              "dazePct": 77.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 96,
+              "dazePct": 81,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 143.1,
+              "dazePct": 138.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 239.1,
+              "dazePct": 201.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 58.7,
+              "dazePct": 56,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 89.5,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 102,
+              "dazePct": 84,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 152.1,
+              "dazePct": 143.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 254.1,
+              "dazePct": 208.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.2,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 94.8,
+              "dazePct": 83.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 108,
+              "dazePct": 87,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 161.1,
+              "dazePct": 149.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 269.1,
+              "dazePct": 216.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.7,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 100.1,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 114,
+              "dazePct": 90,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 170.1,
+              "dazePct": 154.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 284.1,
+              "dazePct": 223.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.2,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 105.4,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 120,
+              "dazePct": 93,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 179.1,
+              "dazePct": 159.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 299.1,
+              "dazePct": 231.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.7,
+              "dazePct": 64,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 110.7,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126,
+              "dazePct": 96,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 188.1,
+              "dazePct": 164.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 314.1,
+              "dazePct": 238.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76.2,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 116,
+              "dazePct": 95,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 132,
+              "dazePct": 99,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 197.1,
+              "dazePct": 169.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 329.1,
+              "dazePct": 246.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.7,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 121.3,
+              "dazePct": 97.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 138,
+              "dazePct": 102,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 206.1,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 344.1,
+              "dazePct": 253.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 83.2,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 126.6,
+              "dazePct": 100.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 144,
+              "dazePct": 105,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 215.1,
+              "dazePct": 180.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 359.1,
+              "dazePct": 261.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.7,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 131.9,
+              "dazePct": 103.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 150,
+              "dazePct": 108,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 224.1,
+              "dazePct": 185.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 374.1,
+              "dazePct": 268.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90.2,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 137.2,
+              "dazePct": 106.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 156,
+              "dazePct": 111,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 233.1,
+              "dazePct": 190.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 389.1,
+              "dazePct": 276.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-tanuki-cloak",
+      "type": "basic",
+      "name": "Basic Attack: Tanuki Cloak",
+      "description": "Hold to activate:\nEnter a defensive stance for up to 1.5 seconds. If hit during this time, parry the attack and inflict massive Daze against the attacking enemy.\nSuccessfully parrying an attack gains 1 Sugar Points.\nCharacter is invulnerable when successfully parrying.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-hard-candy-shot",
+      "type": "basic",
+      "name": "Basic Attack: Hard Candy Shot",
+      "description": "When Yuzuha has Sugar Points, landing a hit with other active characters' attacks will have Yuzuha continuously twirl her umbrella and attack centered around the target before launching a powerful shell, dealing Physical DMG. When this attack lands a heavy attack, Yuzuha consumes 1 Sugar Point.\nBasic Attack: Hard Candy Shot is considered an Aftershock.\nBasic Attack: Hard Candy Shot can be triggered once every 8s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144,
+              "dazePct": 92,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156,
+              "dazePct": 96,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 168,
+              "dazePct": 100,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180,
+              "dazePct": 104,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 192,
+              "dazePct": 108,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 216,
+              "dazePct": 116,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228,
+              "dazePct": 120,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 240,
+              "dazePct": 124,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252,
+              "dazePct": 128,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 264,
+              "dazePct": 132,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 276,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 288,
+              "dazePct": 140,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 300,
+              "dazePct": 144,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 312,
+              "dazePct": 148,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-sugarburst-sparkles",
+      "type": "basic",
+      "name": "Basic Attack: Sugarburst Sparkles",
+      "description": "Enemies under the effect of Sweet Scare will be attacked by a Basic Attack: Sugarburst Sparkles once every 1s.\nBasic Attack: Sugarburst Sparkles initially deals Physical DMG.\nBasic Attack: Sugarburst Sparkles does not contribute its accumulated Attribute Anomaly Buildup toward Anomaly DMG calculation.\nBasic Attack: Sugarburst Sparkles Anomaly Buildup Rate increases by X%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 27.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 30,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 32.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 35,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 37.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 40,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 42.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-sugarburst-sparkles-max",
+      "type": "basic",
+      "name": "Basic Attack: Sugarburst Sparkles - Max",
+      "description": "Enemies affected by Sweet Scare will be attacked by a Basic Attack: Sugarburst Sparkles - Max when hit with a heavy attack from Basic Attack: Hard Candy Shot or Assist Follow-Up: Stuffed Hard Candy Shot.\nBasic Attack: Sugarburst Sparkles - Max initially deals Physical DMG.\nBasic Attack: Sugarburst Sparkles - Max does not contribute its accumulated Attribute Anomaly Buildup toward Anomaly DMG calculation.\nBasic Attack: Sugarburst Sparkles - Max Anomaly Buildup Rate increases by X%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 308,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 336,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 392,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 420,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 448,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 504,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 560,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 588,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 616,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 644,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 700,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 728,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-tanuki-helper",
+      "type": "basic",
+      "name": "Basic Attack: Tanuki Helper",
+      "description": "When Yuzuha is off-field, tanuki Kama assists the active character in attacking enemies, dealing Physical DMG.\nWhen Yuzuha performs Basic Attack: Tanuki Cloak, tanuki Kama joins her in attacking the enemy, dealing Physical DMG.\nTanuki Kama inherits Yuzuha's initial ATK.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 110,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 110,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 120,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 120,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 130,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 130,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 140,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 140,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 150,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 150,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 160,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 160,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 170,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 170,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 180,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 180,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 190,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 190,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 200,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 200,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 210,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 210,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 220,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 220,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 230,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 230,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 240,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 240,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 250,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 250,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Tanuki Kama & Yuzuha Coordinated Attack",
+              "dmgPct": 260,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Tanuki Kama Auto-Attack",
+              "dmgPct": 260,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-did-i-scare-you",
+      "type": "dodge",
+      "name": "Dodge: Did I Scare You?",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-youre-outta-luck",
+      "type": "dodge",
+      "name": "Dash Attack: You're Outta Luck!",
+      "description": "Press during a dodge to activate:\nRapidly strikes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.8,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.2,
+              "dazePct": 36.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.6,
+              "dazePct": 38.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.4,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.8,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.2,
+              "dazePct": 44.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.6,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.4,
+              "dazePct": 49.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.8,
+              "dazePct": 50.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.2,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.6,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153,
+              "dazePct": 55.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 159.4,
+              "dazePct": 57.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.8,
+              "dazePct": 58.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-time-for-payback",
+      "type": "dodge",
+      "name": "Dodge Counter: Time for Payback~",
+      "description": "Press during a Perfect Dodge to activate:\nDeliver a quick strike forward, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 276.9,
+              "dazePct": 238.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 302.1,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 327.3,
+              "dazePct": 260.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 352.5,
+              "dazePct": 271.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 377.7,
+              "dazePct": 282,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 402.9,
+              "dazePct": 292.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 428.1,
+              "dazePct": 303.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.3,
+              "dazePct": 314.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 478.5,
+              "dazePct": 325.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 503.7,
+              "dazePct": 336.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 528.9,
+              "dazePct": 347.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 554.1,
+              "dazePct": 358.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 579.3,
+              "dazePct": 369.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 604.5,
+              "dazePct": 380.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 629.7,
+              "dazePct": 391,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 654.9,
+              "dazePct": 401.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-dessert-time",
+      "type": "assist",
+      "name": "Quick Assist: Dessert Time",
+      "description": "When the active character is launched, press to activate:\nStrike enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.9,
+              "dazePct": 61.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.1,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145.3,
+              "dazePct": 67.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156.5,
+              "dazePct": 69.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 167.7,
+              "dazePct": 72.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.9,
+              "dazePct": 75.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190.1,
+              "dazePct": 78.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201.3,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.5,
+              "dazePct": 83.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 223.7,
+              "dazePct": 86.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.9,
+              "dazePct": 89.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 246.1,
+              "dazePct": 92.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 257.3,
+              "dazePct": 95.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268.5,
+              "dazePct": 97.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 279.7,
+              "dazePct": 100.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 290.9,
+              "dazePct": 103.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-replenish-your-fun",
+      "type": "assist",
+      "name": "Defensive Assist: Replenish Your Fun",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nUpon a successful parry, gain 1 Sugar Points.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-we-have-cookies",
+      "type": "assist",
+      "name": "Assist Follow-Up: We Have Cookies",
+      "description": "After triggering a Defensive Assist or successfully parrying an enemy attack with Basic Attack: Tanuki Cloak, press to activate:\nStrike enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 294.3,
+              "dazePct": 251.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 321.1,
+              "dazePct": 262.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 347.9,
+              "dazePct": 274.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374.7,
+              "dazePct": 285.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 401.5,
+              "dazePct": 297.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 428.3,
+              "dazePct": 308.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 455.1,
+              "dazePct": 320.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 481.9,
+              "dazePct": 331.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 508.7,
+              "dazePct": 343.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.5,
+              "dazePct": 354.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 562.3,
+              "dazePct": 366.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 589.1,
+              "dazePct": 377.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 615.9,
+              "dazePct": 389.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 642.7,
+              "dazePct": 400.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 669.5,
+              "dazePct": 412.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.3,
+              "dazePct": 423.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-stuffed-hard-candy-shot",
+      "type": "assist",
+      "name": "Assist Follow-Up: Stuffed Hard Candy Shot",
+      "description": "After triggering a Defensive Assist or successfully parrying an enemy attack with Basic Attack: Tanuki Cloak, press at the right moment to activate:\nFollowing a continuous spinning umbrella attack, fire a powerful projectile that deals Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 463.6,
+              "dazePct": 408.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 505.8,
+              "dazePct": 427.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 548,
+              "dazePct": 445.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 590.2,
+              "dazePct": 464.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 632.4,
+              "dazePct": 483.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 674.6,
+              "dazePct": 501.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 716.8,
+              "dazePct": 520.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 759,
+              "dazePct": 538.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 801.2,
+              "dazePct": 557.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 843.4,
+              "dazePct": 576.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 885.6,
+              "dazePct": 594.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 927.8,
+              "dazePct": 613.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 970,
+              "dazePct": 631.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1012.2,
+              "dazePct": 650.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1054.4,
+              "dazePct": 669.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1096.6,
+              "dazePct": 687.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-gummy-bombardment",
+      "type": "special",
+      "name": "Special Attack: Gummy Bombardment",
+      "description": "Press to activate:\nFire a cannon shot forward, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.5,
+              "dazePct": 50.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55.1,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.7,
+              "dazePct": 55.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.3,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.9,
+              "dazePct": 59.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.5,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.1,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.7,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.3,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.9,
+              "dazePct": 71.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.5,
+              "dazePct": 73.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.1,
+              "dazePct": 75.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.7,
+              "dazePct": 78.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.3,
+              "dazePct": 80.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.9,
+              "dazePct": 82.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.5,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-cavity-alert",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Cavity Alert",
+      "description": "With enough Energy, press to activate:\nThrow a bomb at the enemy, dealing Physical DMG.\nUpon hitting an enemy with a heavy attack, it inflicts the Sweet Scare state.\nGains 2 Sugar Points upon activation.\nA Quick Assist is triggered when this skill hits an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 421,
+              "dazePct": 421,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 459.3,
+              "dazePct": 440.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 497.6,
+              "dazePct": 459.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.9,
+              "dazePct": 478.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 574.2,
+              "dazePct": 497.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 612.5,
+              "dazePct": 517,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 650.8,
+              "dazePct": 536.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 689.1,
+              "dazePct": 555.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 727.4,
+              "dazePct": 574.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 765.7,
+              "dazePct": 593.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 804,
+              "dazePct": 613,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 842.3,
+              "dazePct": 632.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 880.6,
+              "dazePct": 651.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 918.9,
+              "dazePct": 670.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 957.2,
+              "dazePct": 689.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 995.5,
+              "dazePct": 709,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-cavity-alert-right-now",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Cavity Alert, Right Now!",
+      "description": "After using Dodge Counter: Time for Payback~, Quick Assist: Dessert Time, Assist Follow-Up: We Have Cookies, or Assist Follow-Up: Stuffed Hard Candy Shot, or when a Perfect Dodge is triggered, press to activate:\nQuickly throw a bomb at the enemy, dealing Physical DMG.\nOn hitting an enemy with a heavy attack, it inflicts the Sweet Scare state.\nGains 2 Sugar Points upon activation.\nA Quick Assist is triggered when this skill hits an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.4,
+              "dazePct": 267,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 263.4,
+              "dazePct": 279.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285.4,
+              "dazePct": 291.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.4,
+              "dazePct": 303.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 329.4,
+              "dazePct": 315.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.4,
+              "dazePct": 328,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373.4,
+              "dazePct": 340.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 395.4,
+              "dazePct": 352.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.4,
+              "dazePct": 364.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 439.4,
+              "dazePct": 376.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.4,
+              "dazePct": 389,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 483.4,
+              "dazePct": 401.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 505.4,
+              "dazePct": 413.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 527.4,
+              "dazePct": 425.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 549.4,
+              "dazePct": 437.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 571.4,
+              "dazePct": 450,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-scare",
+      "type": "special",
+      "name": "Sweet Scare",
+      "description": "The Sweet Scare state lasts for Xs, repeated triggers reset the duration.\nWhen an enemy affected by Sweet Scare is first hit by an active character using an attack of their attribute, Flavor Match is triggered against that enemy, changing the attribute of Basic Attack: Sugarburst Sparkles and Basic Attack: Sugarburst Sparkles - Max against that enemy to match that of the character who triggered Flavor Match.\nWhen Sweet Scare is triggered again on an enemy, their existing Flavor Match state is removed. The process can be repeated to change the attribute of Basic Attack: Sugarburst Sparkles and Basic Attack: Sugarburst Sparkles - Max again.",
+      "levels": []
+    },
+    {
+      "id": "chain-attack-prank-assault",
+      "type": "chain",
+      "name": "Chain Attack: Prank Assault",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleash a powerful strike on enemies in a small area ahead, dealing massive Physical DMG.\nGains 1 Sugar Points when used.\nA Quick Assist is triggered when this skill hits an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 598.7,
+              "dazePct": 232.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 653.2,
+              "dazePct": 243.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 707.7,
+              "dazePct": 254.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 762.2,
+              "dazePct": 265.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 816.7,
+              "dazePct": 276.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 871.2,
+              "dazePct": 287.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 925.7,
+              "dazePct": 298.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 980.2,
+              "dazePct": 309.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1034.7,
+              "dazePct": 320.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1089.2,
+              "dazePct": 331,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1143.7,
+              "dazePct": 341.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1198.2,
+              "dazePct": 352.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1252.7,
+              "dazePct": 363.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1307.2,
+              "dazePct": 374.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1361.7,
+              "dazePct": 385.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1416.2,
+              "dazePct": 396.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-surrender-or-suffer-the-mischief",
+      "type": "ultimate",
+      "name": "Ultimate: Surrender or Suffer the Mischief",
+      "description": "When Decibel Rating reaches Maximum, press to trigger:\nUnleash a powerful strike on enemies in a large area around the character, dealing massive Physical DMG.\nEnemies hit with a heavy attack are inflicted with the Sweet Scare state.\nUpon activating this skill, other squad members gain X Energy.\nUpon activating this skill, gain 2 Sugar Points.\nA Quick Assist is triggered when this skill hits an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1443.2,
+              "dazePct": 286,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1574.4,
+              "dazePct": 299,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1705.6,
+              "dazePct": 312,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1836.8,
+              "dazePct": 325,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1968,
+              "dazePct": 338,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2099.2,
+              "dazePct": 351,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2230.4,
+              "dazePct": 364,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2361.6,
+              "dazePct": 377,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2492.8,
+              "dazePct": 390,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2624,
+              "dazePct": 403,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2755.2,
+              "dazePct": 416,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2886.4,
+              "dazePct": 429,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3017.6,
+              "dazePct": 442,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3148.8,
+              "dazePct": 455,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3280,
+              "dazePct": 468,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3411.2,
+              "dazePct": 481,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 600, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 1,500, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 700, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 1,750, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 800, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 2,000, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 900, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 2,250, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 1,000, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 2,500, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 1,100, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 2,750, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "Upon entering the battlefield, Yuzuha immediately gains 3 Sugar Points.\nYuzuha can have up to 6 Sugar Points.\nWhen Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members receive the Tanuki Wish effect.\nTanuki Wish grants an ATK increase equal to 40% of Yuzuha's initial ATK, up to a maximum increase of 1,200, and increases the DMG dealt by those with the effect by 15%, lasting 40s. Repeated triggers reset the duration.\nIf Yuzuha's initial ATK reaches 3,000, she grants the full ATK bonus to all squad members.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Whimsical Wonder",
+    "additionalAbility": {
+      "name": "Additional Ability: The More the Merrier",
+      "description": "When another character in your squad is an Anomaly character or shares the same Faction:\nIf Yuzuha's Anomaly Mastery exceeds 100, every point over increases the Anomaly Buildup Rate of characters with Tanuki Wish by 0.2%, up to a maximum of 20%, and all Attribute Anomaly DMG and Disorder DMG by 0.2%, up to a maximum of 20%. When Yuzuha's Anomaly Mastery is at 200, she grants the full buff effect."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Lucky Constitution",
+      "description": "Yuzuha regains 30 Energy when she enters the battlefield. In Investigation Zone Mode, this effect can trigger at most once every 180s.\nEnemies in the Sweet Scare state have their All-Attribute RES reduced by 10%. The Attribute Anomaly DMG and Disorder DMG buff from her Additional Ability is increased to 130% of its original value.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Full of Colorful Company",
+      "description": "When Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members' DMG increases by 15% and Anomaly Buildup Rate by 15%, lasting 40s and repeated triggers reset the duration. When a heavy attack hits an enemy that is not Stunned, it will trigger a forced Chain Attack. Chain Attacks triggered this way have reduced Interrupt Level and forced Chain Attacks can only occur once every 20s. Whenever another character enters through a Chain Attack, Yuzuha gains 1 Sugar Points. Yuzuha's Basic Attack: Hard Candy Shot cooldown is reduced by 25%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "When Yuzuha's EX Special Attack: Cavity Alert, EX Special Attack: Cavity Alert, Right Now!, or Ultimate: Surrender or Suffer the Mischief hits an enemy, all squad members' DMG increases by 15% and Anomaly Buildup Rate by 15%, lasting 40s and repeated triggers reset the duration.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Fairytale of the Haunted City",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Falling Magic",
+      "description": "The DMG of Yuzuha's Assist Follow-Up: Stuffed Hard Candy Shot and Assist Follow-Up: We Have Cookies increases by 30%, Anomaly Buildup Rate by 20%, and triggers a Quick Assist when it hits an enemy.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Dreams of a Fading Winter",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Put Down Roots",
+      "description": "Gain 1 additional Sugar Points when successfully parrying an enemy attack using a Defensive Assist or Basic Attack: Tanuki Cloak. When using Assist Follow-Up: Stuffed Hard Candy Shot, hold to charge for up to 0.8 seconds. Releasing or reaching full charge fires an extra powerful shell at the enemy. For every 0.4s charged, Yuzuha consumes 1 Sugar Point to fire an additional powerful shell, each dealing 300% of her ATK as Physical DMG.\nIf any powerful shell from Assist Follow-Up: Stuffed Hard Candy Shot hits an enemy, all squad members' Disorder DMG Multiplier increases by 105% for 40s, and stacking up to 3 times, with each stack duration being calculated separately. In addition, if the powerful shell hits an enemy under Sweet Scare, it'll trigger 1 Basic Attack: Sugarburst Sparkles - Max attack.\nIf Yuzuha is attacked while charging, she will automatically dodge the attack and immediately unleash the max-charged attack.",
+      "effects": [
+        {
+          "stat": "disorderDmgBonus",
+          "value": 1.05,
+          "condition": "If any powerful shell from Assist Follow-Up: Stuffed Hard Candy Shot hits an enemy, all squad members' Disorder DMG Multiplier increases by 105% for 40s, and stacking up to 3 times, with each stack duration being calculated separately.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "yuzuha",
+  "gameId": 1411,
+  "nameKo": "유즈하",
+  "nameEn": "Yuzuha",
+  "rarity": "S",
+  "attribute": "physical",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 710,
+      "atk": 109,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 88
+    },
+    "growth": {
+      "hp": 96.33,
+      "atk": 6.4272,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 487,
+        "atk": 39,
+        "def": 34
+      },
+      {
+        "hp": 974,
+        "atk": 78,
+        "def": 68
+      },
+      {
+        "hp": 1461,
+        "atk": 117,
+        "def": 101
+      },
+      {
+        "hp": 1949,
+        "atk": 156,
+        "def": 135
+      },
+      {
+        "hp": 2436,
+        "atk": 195,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyMastery": 0
+      },
+      {
+        "atk": 0,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 36
+      },
+      {
+        "atk": 75,
+        "anomalyMastery": 36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle47.png"
+}

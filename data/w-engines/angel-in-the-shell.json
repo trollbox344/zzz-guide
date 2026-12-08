@@ -1,0 +1,195 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases the equipper's Anomaly Proficiency by 90. When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 20%, and all Attribute Anomaly DMG they trigger increases by 10%, lasting 15s. Repeated triggers reset the duration, and the effect is removed when switching off-field.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 90,
+          "condition": "Increases the equipper's Anomaly Proficiency by 90.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 20%, and all Attribute Anomaly DMG they trigger increases by 10%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.1,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 20%, and all Attribute Anomaly DMG they trigger increases by 10%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases the equipper's Anomaly Proficiency by 103. When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 23%, and all Attribute Anomaly DMG they trigger increases by 11%, lasting 15s. Repeated triggers reset the duration, and the effect is removed when switching off-field.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 103,
+          "condition": "Increases the equipper's Anomaly Proficiency by 103.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.23,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 23%, and all Attribute Anomaly DMG they trigger increases by 11%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.11,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 23%, and all Attribute Anomaly DMG they trigger increases by 11%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases the equipper's Anomaly Proficiency by 117. When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 26%, and all Attribute Anomaly DMG they trigger increases by 13%, lasting 15s. Repeated triggers reset the duration, and the effect is removed when switching off-field.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 117,
+          "condition": "Increases the equipper's Anomaly Proficiency by 117.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.26,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 26%, and all Attribute Anomaly DMG they trigger increases by 13%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.13,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 26%, and all Attribute Anomaly DMG they trigger increases by 13%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases the equipper's Anomaly Proficiency by 130. When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 29%, and all Attribute Anomaly DMG they trigger increases by 14.5%, lasting 15s. Repeated triggers reset the duration, and the effect is removed when switching off-field.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 130,
+          "condition": "Increases the equipper's Anomaly Proficiency by 130.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.29,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 29%, and all Attribute Anomaly DMG they trigger increases by 14.5%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.145,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 29%, and all Attribute Anomaly DMG they trigger increases by 14.5%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases the equipper's Anomaly Proficiency by 144. When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 32%, and all Attribute Anomaly DMG they trigger increases by 16%, lasting 15s. Repeated triggers reset the duration, and the effect is removed when switching off-field.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 144,
+          "condition": "Increases the equipper's Anomaly Proficiency by 144.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.32,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 32%, and all Attribute Anomaly DMG they trigger increases by 16%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.16,
+          "condition": "When the equipper is an Ether character, and comes on-field or uses a Special Attack or EX Special Attack, they gain a buff: DMG dealt to enemies afflicted with Attribute Anomalies increases by 32%, and all Attribute Anomaly DMG they trigger increases by 16%, lasting 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "angel-in-the-shell",
+  "gameId": 14150,
+  "nameKo": "껍데기 속 영혼",
+  "nameEn": "Angel in the Shell",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyMasteryPct",
+    "value": 0.12
+  },
+  "signatureFor": "aria",
+  "icon": "/ui/zzz/Weapon_S_1501.png"
+}

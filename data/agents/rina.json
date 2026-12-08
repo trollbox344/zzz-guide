@@ -1,0 +1,2644 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-whack-the-dimwit",
+      "type": "basic",
+      "name": "Basic Attack: Whack the Dimwit",
+      "description": "Press to activate:\nOrder Drusilla and Anastella to attack up to 4 times, dealing Physical DMG and Electric DMG.\nPerforming other actions with Rina during Drusilla and Anastella's attacks will not interrupt Rina's Basic Attack combo count.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44,
+              "dazePct": 24.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 111.4,
+              "dazePct": 88.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 117.1,
+              "dazePct": 96.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 183.9,
+              "dazePct": 146.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 48,
+              "dazePct": 25.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 121.6,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 127.8,
+              "dazePct": 101,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 200.7,
+              "dazePct": 153.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52,
+              "dazePct": 26.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 131.8,
+              "dazePct": 96.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 138.5,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 217.5,
+              "dazePct": 160.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56,
+              "dazePct": 28.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 142,
+              "dazePct": 100.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 149.2,
+              "dazePct": 109.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 234.3,
+              "dazePct": 166.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60,
+              "dazePct": 29.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 152.2,
+              "dazePct": 104.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 159.9,
+              "dazePct": 114.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 251.1,
+              "dazePct": 173.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 64,
+              "dazePct": 30.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 162.4,
+              "dazePct": 108.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 170.6,
+              "dazePct": 118.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 267.9,
+              "dazePct": 180.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 172.6,
+              "dazePct": 113,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 181.3,
+              "dazePct": 123,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 284.7,
+              "dazePct": 187,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72,
+              "dazePct": 32.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 182.8,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 192,
+              "dazePct": 127.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 301.5,
+              "dazePct": 193.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76,
+              "dazePct": 34.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 193,
+              "dazePct": 121.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 202.7,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 318.3,
+              "dazePct": 200.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80,
+              "dazePct": 35.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 203.2,
+              "dazePct": 125.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 213.4,
+              "dazePct": 136.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 335.1,
+              "dazePct": 207.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 84,
+              "dazePct": 36.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 213.4,
+              "dazePct": 129.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 224.1,
+              "dazePct": 140.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 351.9,
+              "dazePct": 213.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 88,
+              "dazePct": 37.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 223.6,
+              "dazePct": 133.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 234.8,
+              "dazePct": 145,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 368.7,
+              "dazePct": 220.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 92,
+              "dazePct": 38.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 233.8,
+              "dazePct": 137.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 245.5,
+              "dazePct": 149.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 385.5,
+              "dazePct": 227.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 96,
+              "dazePct": 40.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 244,
+              "dazePct": 141.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 256.2,
+              "dazePct": 153.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 402.3,
+              "dazePct": 233.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 254.2,
+              "dazePct": 145.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 266.9,
+              "dazePct": 158.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 419.1,
+              "dazePct": 240.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 104,
+              "dazePct": 42.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 264.4,
+              "dazePct": 149.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 277.6,
+              "dazePct": 162.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 435.9,
+              "dazePct": 247.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-shoo-the-fool",
+      "type": "basic",
+      "name": "Basic Attack: Shoo the Fool",
+      "description": "Hold or to activate:\nCalls back Drusilla and Anastella to swing them around for a ranged attack, dealing Electric DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 315.1,
+              "dazePct": 315.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 343.8,
+              "dazePct": 329.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 372.5,
+              "dazePct": 343.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 401.2,
+              "dazePct": 358.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 429.9,
+              "dazePct": 372.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 458.6,
+              "dazePct": 387.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 487.3,
+              "dazePct": 401.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 516,
+              "dazePct": 415.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 544.7,
+              "dazePct": 430.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 573.4,
+              "dazePct": 444.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 602.1,
+              "dazePct": 459.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 630.8,
+              "dazePct": 473.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 659.5,
+              "dazePct": 487.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 688.2,
+              "dazePct": 502.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 716.9,
+              "dazePct": 516.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 745.6,
+              "dazePct": 531.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-dress-adjustment",
+      "type": "dodge",
+      "name": "Dodge: Dress Adjustment",
+      "description": "Press to activate:\nA rapid dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-sudden-surprise",
+      "type": "dodge",
+      "name": "Dash Attack: Sudden Surprise",
+      "description": "Press during a dodge to activate:\nOrder Drusilla and Anastella to execute a piercing attack, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.6,
+              "dazePct": 54.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.2,
+              "dazePct": 57.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.8,
+              "dazePct": 59.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.4,
+              "dazePct": 62.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153,
+              "dazePct": 64.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.6,
+              "dazePct": 66.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.2,
+              "dazePct": 69.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.8,
+              "dazePct": 71.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.4,
+              "dazePct": 74.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201,
+              "dazePct": 76.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210.6,
+              "dazePct": 78.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 220.2,
+              "dazePct": 81.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 229.8,
+              "dazePct": 83.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 239.4,
+              "dazePct": 86.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249,
+              "dazePct": 88.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-bangboo-callback",
+      "type": "dodge",
+      "name": "Dodge Counter: Bangboo Callback",
+      "description": "Press during a Perfect Dodge to activate:\nOrder Drusilla and Anastella to spin forward and trigger an explosion, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227.6,
+              "dazePct": 227.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.3,
+              "dazePct": 238,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 269,
+              "dazePct": 248.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 289.7,
+              "dazePct": 258.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 310.4,
+              "dazePct": 269.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 331.1,
+              "dazePct": 279.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.8,
+              "dazePct": 290,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 372.5,
+              "dazePct": 300.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 393.2,
+              "dazePct": 310.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413.9,
+              "dazePct": 321.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 434.6,
+              "dazePct": 331.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 455.3,
+              "dazePct": 342,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476,
+              "dazePct": 352.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 496.7,
+              "dazePct": 362.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 517.4,
+              "dazePct": 373.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 538.1,
+              "dazePct": 383.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-duple-meter-allemande",
+      "type": "assist",
+      "name": "Quick Assist: Duple Meter Allemande",
+      "description": "When the on-field character is launched, press to activate:\nOrder Drusilla and Anastella to spin forward and trigger an explosion, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.6,
+              "dazePct": 122.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.8,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145,
+              "dazePct": 133.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 156.2,
+              "dazePct": 139.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 167.4,
+              "dazePct": 145,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.6,
+              "dazePct": 150.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189.8,
+              "dazePct": 156.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201,
+              "dazePct": 161.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.2,
+              "dazePct": 167.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 223.4,
+              "dazePct": 173,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.6,
+              "dazePct": 178.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 245.8,
+              "dazePct": 184.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 257,
+              "dazePct": 189.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268.2,
+              "dazePct": 195.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 279.4,
+              "dazePct": 201,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 290.6,
+              "dazePct": 206.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evasive-assist-triple-meter-courante",
+      "type": "assist",
+      "name": "Evasive Assist: Triple Meter Courante",
+      "description": "When the character on-field is about to be attacked, press to activate:\nDodges the enemy's attack and activates Vital View.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-quadruple-meter-gavotte",
+      "type": "assist",
+      "name": "Assist Follow-Up: Quadruple Meter Gavotte",
+      "description": "Press after an Evasive Assist to activate:\nOrder Drusilla and Anastella to push forward and generate an electrical vortex, dealing Electric DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349.4,
+              "dazePct": 303.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 381.2,
+              "dazePct": 317.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413,
+              "dazePct": 331.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.8,
+              "dazePct": 345,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476.6,
+              "dazePct": 358.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 508.4,
+              "dazePct": 372.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 540.2,
+              "dazePct": 386.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 572,
+              "dazePct": 400.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 603.8,
+              "dazePct": 414,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 635.6,
+              "dazePct": 427.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 667.4,
+              "dazePct": 441.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 699.2,
+              "dazePct": 455.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 731,
+              "dazePct": 469.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 762.8,
+              "dazePct": 483,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 794.6,
+              "dazePct": 496.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 826.4,
+              "dazePct": 510.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-beat-the-blockhead",
+      "type": "special",
+      "name": "Special Attack: Beat the Blockhead",
+      "description": "Press to activate:\nOrder Anastella to execute a downward smash, dealing Electric DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.3,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.9,
+              "dazePct": 64.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.5,
+              "dazePct": 66.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.1,
+              "dazePct": 69.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83.7,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.3,
+              "dazePct": 75.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.9,
+              "dazePct": 78.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.5,
+              "dazePct": 80.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.1,
+              "dazePct": 83.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.7,
+              "dazePct": 86.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.3,
+              "dazePct": 89.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.9,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 128.5,
+              "dazePct": 94.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.1,
+              "dazePct": 97.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.7,
+              "dazePct": 100.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145.3,
+              "dazePct": 103.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-dimwit-disappearing-trick",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Dimwit Disappearing Trick",
+      "description": "With enough Energy, press to activate:\nOrder Drusilla and Anastella to execute multiple downward smashes, dealing massive Electric DMG.\nCharacter is invulnerable while using this skill.\nA Quick Assist is triggered when this skill hits an enemy.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 546,
+              "dazePct": 445.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 595.7,
+              "dazePct": 465.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 645.4,
+              "dazePct": 486.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 695.1,
+              "dazePct": 506.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 744.8,
+              "dazePct": 526.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 794.5,
+              "dazePct": 547,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 844.2,
+              "dazePct": 567.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 893.9,
+              "dazePct": 587.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 943.6,
+              "dazePct": 607.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 993.3,
+              "dazePct": 628.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1043,
+              "dazePct": 648.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1092.7,
+              "dazePct": 668.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1142.4,
+              "dazePct": 689.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1192.1,
+              "dazePct": 709.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1241.8,
+              "dazePct": 729.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1291.5,
+              "dazePct": 750,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-code-of-conduct",
+      "type": "chain",
+      "name": "Chain Attack: Code of Conduct",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nOrder Drusilla and Anastella to push forward and generate a ball-shaped electrical field that deals massive Electric DMG.\nDuring this skill, Drusilla and Anastella are unable to perform Basic Attacks, Dash Attacks, Special Attacks, and EX Special Attacks, but can be recalled to Rina's side through Basic Attack: Shoo the Fool.\nCharacter is invulnerable while using this skill.\nA Quick Assist is triggered when this skill hits an enemy.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1013,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1105.1,
+              "dazePct": 255.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1197.2,
+              "dazePct": 335.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1289.3,
+              "dazePct": 415.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1381.4,
+              "dazePct": 495.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1473.5,
+              "dazePct": 575.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1565.6,
+              "dazePct": 655.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1657.7,
+              "dazePct": 735.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1749.8,
+              "dazePct": 815.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1841.9,
+              "dazePct": 895.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1934,
+              "dazePct": 975.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2026.1,
+              "dazePct": 1055.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2118.2,
+              "dazePct": 1135.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2210.3,
+              "dazePct": 1215.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2302.4,
+              "dazePct": 1295.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2394.5,
+              "dazePct": 1375.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-the-queens-attendants",
+      "type": "ultimate",
+      "name": "Ultimate: The Queen's Attendants",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nOrder Drusilla and Anastella to spin forward, dealing massive Electric DMG.\nDuring this skill, Drusilla and Anastella are unable to respond to Basic Attack, Dash Attack, Special Attack, or EX Special Attack commands, but can be recalled to Rina's side through Basic Attack: Shoo the Fool.\nUpon activating this skill, the other squad members recover 10 Energy. The next character to switch in recovers an additional 20 Energy.\nCharacter is invulnerable while using this skill.\nA Quick Assist is triggered when this skill hits an enemy.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2116.7,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2309.2,
+              "dazePct": 119,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2501.7,
+              "dazePct": 124.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2694.2,
+              "dazePct": 129.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2886.7,
+              "dazePct": 134.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3079.2,
+              "dazePct": 139.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3271.7,
+              "dazePct": 145,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3464.2,
+              "dazePct": 150.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3656.7,
+              "dazePct": 155.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3849.2,
+              "dazePct": 160.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4041.7,
+              "dazePct": 165.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4234.2,
+              "dazePct": 171,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4426.7,
+              "dazePct": 176.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4619.2,
+              "dazePct": 181.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4811.7,
+              "dazePct": 186.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5004.2,
+              "dazePct": 191.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "When ordering Drusilla or Anastella to attack, other squad members' PEN Ratio increases together with Rina's, by 25% of Rina's PEN Ratio + 7.5%–12%, up to 30%. The effect ends when both Drusilla and Anastella return to Rina.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Mini Destruction Partner",
+    "additionalAbility": {
+      "name": "Additional Ability: Banquet of Perfection",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nIncreases the duration of Shock inflicted on enemies by any character by 3s. When Shocked enemies are on the field, all squad members' Electric DMG increases by 10%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Dance Duet",
+      "description": "After being sent out to launch an attack, Drusilla and Anastella stay in place for an additional 5.5s before returning to Rina.\nThe buff gained from Core Passive: Mini Destruction Partner by characters within 10m is increased to 130%.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Master's Paragon",
+      "description": "Upon entering combat or switching in, Rina's DMG increases by 15% for 12s. This effect can trigger once every 18s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "Upon entering combat or switching in, Rina's DMG increases by 15% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Head Maid's Specialty",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Needle and Hammer",
+      "description": "Rina's Energy Regen increases by 0.5/s when both Drusilla and Anastella are deployed.\nThe effect ends when Drusilla or Anastella returns to Rina.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Head Maid Perfectionist",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv.+2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Stormy Night's Fright",
+      "description": "When EX Special Attack, Chain Attack, or Ultimate hits an enemy, the entire squad’s Electric DMG is increased by 15% for 8s.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "When EX Special Attack, Chain Attack, or Ultimate hits an enemy, the entire squad’s Electric DMG is increased by 15% for 8s.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "rina",
+  "gameId": 1211,
+  "nameKo": "리나",
+  "nameEn": "Rina",
+  "rarity": "S",
+  "attribute": "electric",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 692,
+      "atk": 103,
+      "impact": 83,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 92,
+      "anomalyMastery": 93
+    },
+    "growth": {
+      "hp": 93.9358,
+      "atk": 6.0201,
+      "def": 6.5524
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 475,
+        "atk": 37,
+        "def": 33
+      },
+      {
+        "hp": 950,
+        "atk": 74,
+        "def": 66
+      },
+      {
+        "hp": 1425,
+        "atk": 111,
+        "def": 99
+      },
+      {
+        "hp": 1900,
+        "atk": 147,
+        "def": 133
+      },
+      {
+        "hp": 2375,
+        "atk": 184,
+        "def": 166
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "penRatio": 0
+      },
+      {
+        "atk": 0,
+        "penRatio": 0.048
+      },
+      {
+        "atk": 25,
+        "penRatio": 0.048
+      },
+      {
+        "atk": 25,
+        "penRatio": 0.096
+      },
+      {
+        "atk": 50,
+        "penRatio": 0.096
+      },
+      {
+        "atk": 50,
+        "penRatio": 0.144
+      },
+      {
+        "atk": 75,
+        "penRatio": 0.144
+      }
+    ]
+  },
+  "potentialVision": [
+    {
+      "rank": 1,
+      "name": "Big Cleanup I",
+      "description": "Unlocks: Basic Attack: Morning Cleanup (AP), Basic Attack: Midnight Cleanup (AP)",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Big Cleanup II",
+      "description": "Unlocks: Awakened Potential: Perfect Service (AP)\nAwakened Potential: Perfect Service\nPEN Ratio increases by 1.6%. While the buff gained from Core Passive: Mini Destruction Partner is active, for every 1% of Rina's PEN Ratio, all squad members gain 3 ATK and 2.5 DEF, up to a maximum of 576 ATK and 468 DEF.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.016,
+          "condition": "Unlocks: Awakened Potential: Perfect Service (AP) Awakened Potential: Perfect Service PEN Ratio increases by 1.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Big Cleanup III",
+      "description": "Awakened Potential: Perfect Service\nPEN Ratio increases by 1.6%. While the buff gained from Core Passive: Mini Destruction Partner is active, for every 1% of Rina's PEN Ratio, all squad members gain 4.2 ATK and 3.5 DEF, up to a maximum of 576 ATK and 468 DEF.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.016,
+          "condition": "Awakened Potential: Perfect Service PEN Ratio increases by 1.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Big Cleanup IV",
+      "description": "Awakened Potential: Perfect Service\nPEN Ratio increases by 1.6%. While the buff gained from Core Passive: Mini Destruction Partner is active, for every 1% of Rina's PEN Ratio, all squad members gain 5.5 ATK and 4.5 DEF, up to a maximum of 576 ATK and 468 DEF.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.016,
+          "condition": "Awakened Potential: Perfect Service PEN Ratio increases by 1.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Big Cleanup V",
+      "description": "Awakened Potential: Perfect Service\nPEN Ratio increases by 1.6%. While the buff gained from Core Passive: Mini Destruction Partner is active, for every 1% of Rina's PEN Ratio, all squad members gain 6.7 ATK and 5.5 DEF, up to a maximum of 576 ATK and 468 DEF.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.016,
+          "condition": "Awakened Potential: Perfect Service PEN Ratio increases by 1.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Big Cleanup VI",
+      "description": "Awakened Potential: Perfect Service\nPEN Ratio increases by 1.6%. While the buff gained from Core Passive: Mini Destruction Partner is active, for every 1% of Rina's PEN Ratio, all squad members gain 8 ATK and 6.5 DEF, up to a maximum of 576 ATK and 468 DEF.",
+      "effects": [
+        {
+          "stat": "penRatio",
+          "value": 0.016,
+          "condition": "Awakened Potential: Perfect Service PEN Ratio increases by 1.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "icon": "/ui/zzz/IconRoleCircle22.png"
+}

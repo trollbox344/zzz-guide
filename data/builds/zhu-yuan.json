@@ -1,0 +1,99 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "zhu-yuan",
+        "norma",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 - / 위험 강습 사용률 0.01% · 평균 점수 20603"
+    },
+    {
+      "members": [
+        "severian",
+        "zhu-yuan",
+        "zhao"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 - / 위험 강습 사용률 0% · 평균 점수 -"
+    },
+    {
+      "members": [
+        "zhu-yuan",
+        "norma",
+        "nicole"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 - / 위험 강습 사용률 0% · 평균 점수 -"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/zhu-yuan"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "zhu-yuan",
+  "discSets": [
+    {
+      "fourPc": "chaotic-metal",
+      "twoPc": [
+        "woodpecker-electro",
+        "astral-voice",
+        "hormone-punk",
+        "branch-blade-song",
+        "dawns-bloom"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "astral-voice",
+        "hormone-punk",
+        "chaotic-metal"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "branch-blade-song",
+        "chaotic-metal",
+        "astral-voice",
+        "hormone-punk",
+        "dawns-bloom"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critDmg",
+      "critRate"
+    ],
+    "slot5": [
+      "atkPct",
+      "elementDmgBonus",
+      "penRatio"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

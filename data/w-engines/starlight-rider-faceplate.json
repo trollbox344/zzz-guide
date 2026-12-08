@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases CRIT Rate by 20%. When the equipper launches a Special Attack, their Physical Sheer DMG increases by 10%, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "Increases CRIT Rate by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.1,
+          "condition": "When the equipper launches a Special Attack, their Physical Sheer DMG increases by 10%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases CRIT Rate by 23%. When the equipper launches a Special Attack, their Physical Sheer DMG increases by 11.5%, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.23,
+          "condition": "Increases CRIT Rate by 23%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.115,
+          "condition": "When the equipper launches a Special Attack, their Physical Sheer DMG increases by 11.5%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases CRIT Rate by 26%. When the equipper launches a Special Attack, their Physical Sheer DMG increases by 13%, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "Increases CRIT Rate by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.13,
+          "condition": "When the equipper launches a Special Attack, their Physical Sheer DMG increases by 13%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases CRIT Rate by 29%. When the equipper launches a Special Attack, their Physical Sheer DMG increases by 14.5%, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.29,
+          "condition": "Increases CRIT Rate by 29%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.145,
+          "condition": "When the equipper launches a Special Attack, their Physical Sheer DMG increases by 14.5%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases CRIT Rate by 32%. When the equipper launches a Special Attack, their Physical Sheer DMG increases by 16%, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "Increases CRIT Rate by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.16,
+          "condition": "When the equipper launches a Special Attack, their Physical Sheer DMG increases by 16%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "starlight-rider-faceplate",
+  "gameId": 14153,
+  "nameKo": "별빛 기사의 가면",
+  "nameEn": "Starlight Rider Faceplate",
+  "rarity": "S",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "starlight-billy",
+  "icon": "/ui/zzz/Weapon_S_1531.png"
+}

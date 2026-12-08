@@ -1,0 +1,3479 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-smash-n-bash",
+      "type": "basic",
+      "name": "Basic Attack: Smash 'n' Bash",
+      "description": "Press to activate:\nUnleashes up to 4 slashes, dealing Physical DMG.\nWhen Koleda has the Furnace Fire effect, she can launch an enhanced Basic Attack after the 2nd hit, consuming the Furnace Fire effect and dealing massive Fire DMG.\nKoleda and Ben can team up when fighting together to launch a coordinated attack, further increasing the power of the attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.6,
+              "dazePct": 31.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 65.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126.1,
+              "dazePct": 104.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 317.4,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 160.8,
+              "dazePct": 61.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 404.8,
+              "dazePct": 156.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 501.3,
+              "dazePct": 234.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.4,
+              "dazePct": 33.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 86.4,
+              "dazePct": 68.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 137.6,
+              "dazePct": 109.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 346.3,
+              "dazePct": 260.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 175.5,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 441.7,
+              "dazePct": 163.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 546.9,
+              "dazePct": 245.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.2,
+              "dazePct": 34.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 93.6,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 149.1,
+              "dazePct": 113.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 375.2,
+              "dazePct": 272.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 190.2,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 478.6,
+              "dazePct": 171,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 592.5,
+              "dazePct": 256,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 81,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 100.8,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 160.6,
+              "dazePct": 118.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 404.1,
+              "dazePct": 283.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 204.9,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 515.5,
+              "dazePct": 178.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 638.1,
+              "dazePct": 266.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.8,
+              "dazePct": 37.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 108,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 172.1,
+              "dazePct": 123.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 433,
+              "dazePct": 294.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 219.6,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 552.4,
+              "dazePct": 185.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 683.7,
+              "dazePct": 277.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 92.6,
+              "dazePct": 39.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 115.2,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 183.6,
+              "dazePct": 128.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 461.9,
+              "dazePct": 306.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 234.3,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 589.3,
+              "dazePct": 192.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 729.3,
+              "dazePct": 288.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.4,
+              "dazePct": 40.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 122.4,
+              "dazePct": 83.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 195.1,
+              "dazePct": 133.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 490.8,
+              "dazePct": 317.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 249,
+              "dazePct": 78.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 626.2,
+              "dazePct": 199.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 774.9,
+              "dazePct": 298.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 104.2,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 129.6,
+              "dazePct": 86.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 206.6,
+              "dazePct": 137.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 519.7,
+              "dazePct": 329.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 263.7,
+              "dazePct": 81,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 663.1,
+              "dazePct": 207,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 820.5,
+              "dazePct": 309.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 110,
+              "dazePct": 43.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 136.8,
+              "dazePct": 89.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 218.1,
+              "dazePct": 142.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 548.6,
+              "dazePct": 340.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 278.4,
+              "dazePct": 83.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 700,
+              "dazePct": 214.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 866.1,
+              "dazePct": 320.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 115.8,
+              "dazePct": 45.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 144,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 229.6,
+              "dazePct": 147.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 577.5,
+              "dazePct": 351.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 293.1,
+              "dazePct": 86.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 736.9,
+              "dazePct": 221.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 911.7,
+              "dazePct": 330.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 121.6,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 151.2,
+              "dazePct": 95.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 241.1,
+              "dazePct": 152.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 606.4,
+              "dazePct": 363.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 307.8,
+              "dazePct": 89.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 773.8,
+              "dazePct": 228.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 957.3,
+              "dazePct": 341.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 127.4,
+              "dazePct": 48.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 158.4,
+              "dazePct": 98.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 252.6,
+              "dazePct": 157.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 635.3,
+              "dazePct": 374.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 322.5,
+              "dazePct": 92.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 810.7,
+              "dazePct": 235.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 1002.9,
+              "dazePct": 352.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 133.2,
+              "dazePct": 49.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 165.6,
+              "dazePct": 101.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 264.1,
+              "dazePct": 161.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 664.2,
+              "dazePct": 386.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 337.2,
+              "dazePct": 95,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 847.6,
+              "dazePct": 243,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 1048.5,
+              "dazePct": 363,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 139,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 172.8,
+              "dazePct": 104.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 275.6,
+              "dazePct": 166.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 693.1,
+              "dazePct": 397.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 351.9,
+              "dazePct": 97.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 884.5,
+              "dazePct": 250.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 1094.1,
+              "dazePct": 373.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 144.8,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 180,
+              "dazePct": 107.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 287.1,
+              "dazePct": 171.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 722,
+              "dazePct": 408.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 366.6,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 921.4,
+              "dazePct": 257.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 1139.7,
+              "dazePct": 384.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 150.6,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 187.2,
+              "dazePct": 110.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 298.6,
+              "dazePct": 176.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 750.9,
+              "dazePct": 420.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 1st-Hit",
+              "dmgPct": 381.3,
+              "dazePct": 103.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit",
+              "dmgPct": 958.3,
+              "dazePct": 264.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Enhanced Basic Attack 2nd-Hit (Teamwork) (%)",
+              "dmgPct": 1185.3,
+              "dazePct": 395.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-wait-n-see",
+      "type": "dodge",
+      "name": "Dodge: Wait 'n' See",
+      "description": "Press to activate:\nA rapid dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-tremble",
+      "type": "dodge",
+      "name": "Dash Attack: Tremble!",
+      "description": "Press during a dodge to activate:\nSlashes all nearby enemies, dealing Physical damage.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.1,
+              "dazePct": 28.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.2,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.3,
+              "dazePct": 30.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.4,
+              "dazePct": 32,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.5,
+              "dazePct": 33.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.6,
+              "dazePct": 34.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.7,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.8,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.9,
+              "dazePct": 38.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102,
+              "dazePct": 39.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.1,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.2,
+              "dazePct": 42.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.3,
+              "dazePct": 43.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.4,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.5,
+              "dazePct": 46.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.6,
+              "dazePct": 47.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-dont-look-down-on-me",
+      "type": "dodge",
+      "name": "Dodge Counter: Don't Look Down on Me",
+      "description": "Press during a Perfect Dodge to activate:\nStrikes enemies in front and creates an explosion, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 343.9,
+              "dazePct": 288.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 375.2,
+              "dazePct": 302,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 406.5,
+              "dazePct": 315.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 437.8,
+              "dazePct": 328.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.1,
+              "dazePct": 341.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 500.4,
+              "dazePct": 354.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 531.7,
+              "dazePct": 368,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 563,
+              "dazePct": 381.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 594.3,
+              "dazePct": 394.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 625.6,
+              "dazePct": 407.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 656.9,
+              "dazePct": 420.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 688.2,
+              "dazePct": 434,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 719.5,
+              "dazePct": 447.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 750.8,
+              "dazePct": 460.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 782.1,
+              "dazePct": 473.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 813.4,
+              "dazePct": 486.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dash-attack-tremble",
+      "type": "dodge",
+      "name": "Dash Attack: Tremble!",
+      "description": "Press during a dodge to activate:\nPerforms a forward strike, dealing Physical DMG.\nDuring this skill, if Koleda has Furnace Fire, its Anti-Interrupt Level is increased. Hold to follow up with an enhanced Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.1,
+              "dazePct": 28.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.2,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.3,
+              "dazePct": 30.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.4,
+              "dazePct": 32,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.5,
+              "dazePct": 33.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.6,
+              "dazePct": 34.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.7,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.8,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.9,
+              "dazePct": 38.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102,
+              "dazePct": 39.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.1,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.2,
+              "dazePct": 42.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.3,
+              "dazePct": 43.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.4,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.5,
+              "dazePct": 46.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.6,
+              "dazePct": 47.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-coming-thru",
+      "type": "assist",
+      "name": "Quick Assist: Coming Thru!",
+      "description": "When the on-field character is launched, press to activate:\nStrikes enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 183.8,
+              "dazePct": 183.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 200.6,
+              "dazePct": 192.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 217.4,
+              "dazePct": 200.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.2,
+              "dazePct": 209,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 251,
+              "dazePct": 217.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 267.8,
+              "dazePct": 225.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284.6,
+              "dazePct": 234.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 301.4,
+              "dazePct": 242.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.2,
+              "dazePct": 251,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335,
+              "dazePct": 259.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.8,
+              "dazePct": 267.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 368.6,
+              "dazePct": 276.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 385.4,
+              "dazePct": 284.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 402.2,
+              "dazePct": 293,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 419,
+              "dazePct": 301.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 435.8,
+              "dazePct": 309.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-protective-hammer",
+      "type": "assist",
+      "name": "Defensive Assist: Protective Hammer",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nThis skill excels at parrying enemy attacks and reduces the consumption of Assist Points when the character is under intense attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-hammer-bell",
+      "type": "assist",
+      "name": "Assist Follow-Up: Hammer Bell",
+      "description": "Press after a Defensive Assist to activate:\nKoleda charges and strikes enemies in front, dealing Fire DMG and obtaining Furnace Fire effect.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 359.2,
+              "dazePct": 312.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 391.9,
+              "dazePct": 327,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 424.6,
+              "dazePct": 341.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 457.3,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 490,
+              "dazePct": 369.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 522.7,
+              "dazePct": 384.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 555.4,
+              "dazePct": 398.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 588.1,
+              "dazePct": 412.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 620.8,
+              "dazePct": 427.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 653.5,
+              "dazePct": 441.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 686.2,
+              "dazePct": 455.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 718.9,
+              "dazePct": 470,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 751.6,
+              "dazePct": 484.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 784.3,
+              "dazePct": 498.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 817,
+              "dazePct": 512.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 849.7,
+              "dazePct": 527.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-hammer-time",
+      "type": "special",
+      "name": "Special Attack: Hammer Time",
+      "description": "Press to activate:\nStrikes enemies in front and triggers an explosion, dealing Fire DMG.\nThis skill launches faster and triggers an explosion when used after the 2nd or 4th hit of Koleda's Basic Attack or enhanced Basic Attack.\nWhen Koleda and Ben are both in your squad, and this skill is activated after an enhanced Basic Attack, they team up to launch a coordinated attack, further increasing the power of the skill.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 51.9,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 77.8,
+              "dazePct": 77.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 85.5,
+              "dazePct": 77.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 56.7,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 84.9,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 93.3,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 61.5,
+              "dazePct": 56.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 92,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 101.1,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 66.3,
+              "dazePct": 59.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 99.1,
+              "dazePct": 88.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 108.9,
+              "dazePct": 88.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 71.1,
+              "dazePct": 61.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 106.2,
+              "dazePct": 92.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 116.7,
+              "dazePct": 92.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 75.9,
+              "dazePct": 63.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 113.3,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 124.5,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 80.7,
+              "dazePct": 66.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 120.4,
+              "dazePct": 99.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 132.3,
+              "dazePct": 99.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 85.5,
+              "dazePct": 68.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 127.5,
+              "dazePct": 103,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 140.1,
+              "dazePct": 103,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 90.3,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 134.6,
+              "dazePct": 106.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 147.9,
+              "dazePct": 106.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 95.1,
+              "dazePct": 73.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 141.7,
+              "dazePct": 110.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 155.7,
+              "dazePct": 110.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 99.9,
+              "dazePct": 75.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 148.8,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 163.5,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 104.7,
+              "dazePct": 78.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 155.9,
+              "dazePct": 117.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 171.3,
+              "dazePct": 117.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 109.5,
+              "dazePct": 80.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 163,
+              "dazePct": 121,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 179.1,
+              "dazePct": 121,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 114.3,
+              "dazePct": 83.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 170.1,
+              "dazePct": 124.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 186.9,
+              "dazePct": 124.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 119.1,
+              "dazePct": 85.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 177.2,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 194.7,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 123.9,
+              "dazePct": 87.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 184.3,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 202.5,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-boiling-furnace",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Boiling Furnace",
+      "description": "With enough Energy, press to activate:\nStrikes enemies in front and triggers a powerful explosion, dealing massive Fire DMG. Koleda also gains the Furnace Fire effect.\nThis skill activates faster and triggers an explosion when used after the 2nd or 4th hit of Koleda's Basic Attack or enhanced Basic Attack.\nWhen Koleda and Ben are both in your squad and this skill is activated after an enhanced Basic Attack, they team up to launch a coordinated attack, further increasing the power of the skill.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 152.3,
+              "dazePct": 152.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 606,
+              "dazePct": 494,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 666.6,
+              "dazePct": 494,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 166.2,
+              "dazePct": 159.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 661.1,
+              "dazePct": 516.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 727.2,
+              "dazePct": 516.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 180.1,
+              "dazePct": 166.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 716.2,
+              "dazePct": 539,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 787.8,
+              "dazePct": 539,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 194,
+              "dazePct": 173.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 771.3,
+              "dazePct": 561.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 848.4,
+              "dazePct": 561.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 207.9,
+              "dazePct": 180.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 826.4,
+              "dazePct": 584,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 909,
+              "dazePct": 584,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 221.8,
+              "dazePct": 187.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 881.5,
+              "dazePct": 606.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 969.6,
+              "dazePct": 606.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 235.7,
+              "dazePct": 194.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 936.6,
+              "dazePct": 629,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1030.2,
+              "dazePct": 629,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 249.6,
+              "dazePct": 201.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 991.7,
+              "dazePct": 651.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1090.8,
+              "dazePct": 651.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 263.5,
+              "dazePct": 208.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1046.8,
+              "dazePct": 674,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1151.4,
+              "dazePct": 674,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 277.4,
+              "dazePct": 215.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1101.9,
+              "dazePct": 696.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1212,
+              "dazePct": 696.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 291.3,
+              "dazePct": 222.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1157,
+              "dazePct": 719,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1272.6,
+              "dazePct": 719,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 305.2,
+              "dazePct": 229.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1212.1,
+              "dazePct": 741.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1333.2,
+              "dazePct": 741.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 319.1,
+              "dazePct": 236.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1267.2,
+              "dazePct": 764,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1393.8,
+              "dazePct": 764,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 333,
+              "dazePct": 243.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1322.3,
+              "dazePct": 786.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1454.4,
+              "dazePct": 786.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 346.9,
+              "dazePct": 250.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1377.4,
+              "dazePct": 809,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1515,
+              "dazePct": 809,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Strike",
+              "dmgPct": 360.8,
+              "dazePct": 257.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 1432.5,
+              "dazePct": 831.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Explosion (Teamwork) (%)",
+              "dmgPct": 1575.6,
+              "dazePct": 831.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-natural-disaster",
+      "type": "chain",
+      "name": "Chain Attack: Natural Disaster",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful explosion on enemies in a large area, dealing massive Fire DMG while also obtaining the Furnace Fire effect.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 636,
+              "dazePct": 217,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 693.9,
+              "dazePct": 226.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 751.8,
+              "dazePct": 236.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 809.7,
+              "dazePct": 246.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 867.6,
+              "dazePct": 256.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 925.5,
+              "dazePct": 266.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 983.4,
+              "dazePct": 276.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1041.3,
+              "dazePct": 286.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1099.2,
+              "dazePct": 296.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1157.1,
+              "dazePct": 306.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1215,
+              "dazePct": 316,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1272.9,
+              "dazePct": 325.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1330.8,
+              "dazePct": 335.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1388.7,
+              "dazePct": 345.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1446.6,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1504.5,
+              "dazePct": 365.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-hammerquake",
+      "type": "ultimate",
+      "name": "Ultimate: Hammerquake",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful explosion on enemies in a large area in front, dealing massive Fire DMG while also obtaining the Furnace Fire effect.\nKoleda and Ben can team up when fighting together to launch a coordinated attack, further increasing the power of the attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1548.8,
+              "dazePct": 1004.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 1694,
+              "dazePct": 1096.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1689.6,
+              "dazePct": 1050.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 1848,
+              "dazePct": 1146.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1830.4,
+              "dazePct": 1096.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2002,
+              "dazePct": 1196.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1971.2,
+              "dazePct": 1142,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2156,
+              "dazePct": 1246.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2112,
+              "dazePct": 1187.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2310,
+              "dazePct": 1296.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2252.8,
+              "dazePct": 1233.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2464,
+              "dazePct": 1346,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2393.6,
+              "dazePct": 1279.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2618,
+              "dazePct": 1395.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2534.4,
+              "dazePct": 1324.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2772,
+              "dazePct": 1445.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2675.2,
+              "dazePct": 1370.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 2926,
+              "dazePct": 1495.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2816,
+              "dazePct": 1416.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3080,
+              "dazePct": 1545.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2956.8,
+              "dazePct": 1461.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3234,
+              "dazePct": 1595.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3097.6,
+              "dazePct": 1507.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3388,
+              "dazePct": 1645.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3238.4,
+              "dazePct": 1553.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3542,
+              "dazePct": 1695.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3379.2,
+              "dazePct": 1599,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3696,
+              "dazePct": 1745.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3520,
+              "dazePct": 1644.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 3850,
+              "dazePct": 1795.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3660.8,
+              "dazePct": 1690.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "(Teamwork) (%)",
+              "dmgPct": 4004,
+              "dazePct": 1845,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 30%.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 35%.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 40%.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 45%.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 50%.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 55%.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "When Koleda uses her Ex Special Attack or consumes Furnace Fire to use an enhanced Basic Attack, the Daze she deals increases by 60%.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Demolition Hammer",
+    "additionalAbility": {
+      "name": "Additional Ability: Belobog Management",
+      "description": "When another character in your squad shares the same Attribute or Faction or is a Rupture character:\nWhen the explosion from Koleda's EX Special Attack hits an enemy, it applies a debuff to the target. While the target is Stunned, Chain Attacks deal 35% more DMG to the target. This effect can stack up to 2 times and resets when the Stunned effect ends."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Beat of the Hammer",
+      "description": "After the 2nd or 4th hit of Koleda's Basic Attack or her enhanced Basic Attack, quickly use a Special Attack or EX Special Attack to increase the Daze dealt by 15%.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Kinetic Recovery",
+      "description": "When Koleda's EX Special Attack hits an enemy, she recovers 60 Energy. Can trigger once every 45s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "\"Mind Your Own!\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Furnace's Glow",
+      "description": "Koleda gains one stack of Charge (max 2 stacks) when consuming Furnace Fire to use her Enhanced Basic Attack.\nWhen her Chain Attack: Natural Disaster or Ultimate: Hammerquake hits an enemy, she consumes all stacks of Charge to increase the attack's DMG by 18% per stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "When her Chain Attack: Natural Disaster or Ultimate: Hammerquake hits an enemy, she consumes all stacks of Charge to increase the attack's DMG by 18% per stack.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "\"You Dare Underestimate Me?\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Saturated Blast",
+      "description": "When EX Special Attack, Chain Attack, or Ultimate triggers an explosion that hits an enemy, it deals additional DMG equal to 360% of Koleda's ATK.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "koleda",
+  "gameId": 1101,
+  "nameKo": "콜레다",
+  "nameEn": "Koleda",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "stun",
+  "stats": {
+    "base": {
+      "hp": 653,
+      "atk": 106,
+      "impact": 116,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 96,
+      "anomalyMastery": 97
+    },
+    "growth": {
+      "hp": 88.6832,
+      "atk": 6.2007,
+      "def": 6.4845
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 448,
+        "atk": 38,
+        "def": 33
+      },
+      {
+        "hp": 897,
+        "atk": 76,
+        "def": 66
+      },
+      {
+        "hp": 1345,
+        "atk": 113,
+        "def": 98
+      },
+      {
+        "hp": 1794,
+        "atk": 151,
+        "def": 131
+      },
+      {
+        "hp": 2242,
+        "atk": 189,
+        "def": 164
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "impact": 0
+      },
+      {
+        "atk": 0,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 18
+      },
+      {
+        "atk": 75,
+        "impact": 18
+      }
+    ]
+  },
+  "potentialVision": [
+    {
+      "rank": 1,
+      "name": "Get Workin'! I",
+      "description": "Unlocks: Basic Attack: Smash 'n' Bash (AP), Dash Attack: Tremble! (AP), Dodge Counter: Don't Look Down on Me (AP), Assist Follow-Up: Hammer Bell (AP), Special Attack: Hammer Time (AP), EX Special Attack: Boiling Furnace (AP), Ultimate: Hammerquake (AP), Additional Ability: Belobog Management (AP)",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Get Workin'! II",
+      "description": "Unlocks: Potential Awakening: Demolition Ops (AP)\nPotential Awakening: Demolition Ops\nArmorer Agents in the team gain 4% increased Laceration DMG, while non-Armorer Agents gain 11% increased CRIT DMG.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Get Workin'! III",
+      "description": "Potential Awakening: Demolition Ops\nArmorer Agents in the team gain 6% increased Laceration DMG, while non-Armorer Agents gain 17% increased CRIT DMG.",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Get Workin'! IV",
+      "description": "Potential Awakening: Demolition Ops\nArmorer Agents in the team gain 8% increased Laceration DMG, while non-Armorer Agents gain 23% increased CRIT DMG.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Get Workin'! V",
+      "description": "Potential Awakening: Demolition Ops\nArmorer Agents in the team gain 10% increased Laceration DMG, while non-Armorer Agents gain 29% increased CRIT DMG.",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Get Workin'! VI",
+      "description": "Potential Awakening: Demolition Ops\nArmorer Agents in the team gain 12% increased Laceration DMG, while non-Armorer Agents gain 35% increased CRIT DMG.",
+      "effects": []
+    }
+  ],
+  "icon": "/ui/zzz/IconRoleCircle14.png"
+}

@@ -1,0 +1,2839 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-lightning-strike",
+      "type": "basic",
+      "name": "Basic Attack: Lightning Strike",
+      "description": "Press to activate:\nUnleashes up to 4 attacks in front, dealing Physical DMG and Electric DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 36.2,
+              "dazePct": 18.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 56.5,
+              "dazePct": 45.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 193.3,
+              "dazePct": 151.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 97.4,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 39.5,
+              "dazePct": 19,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 61.7,
+              "dazePct": 47.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 210.9,
+              "dazePct": 158.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 106.3,
+              "dazePct": 84.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 42.8,
+              "dazePct": 19.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66.9,
+              "dazePct": 49.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 228.5,
+              "dazePct": 165.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 115.2,
+              "dazePct": 87.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.1,
+              "dazePct": 20.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72.1,
+              "dazePct": 51.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 246.1,
+              "dazePct": 172,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 124.1,
+              "dazePct": 91.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 49.4,
+              "dazePct": 21.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 77.3,
+              "dazePct": 53.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 263.7,
+              "dazePct": 178.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 133,
+              "dazePct": 95.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.7,
+              "dazePct": 22.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 82.5,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 281.3,
+              "dazePct": 185.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 141.9,
+              "dazePct": 99,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56,
+              "dazePct": 23.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 87.7,
+              "dazePct": 57.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 298.9,
+              "dazePct": 192.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 150.8,
+              "dazePct": 102.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.3,
+              "dazePct": 24.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 92.9,
+              "dazePct": 59.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 316.5,
+              "dazePct": 199.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 159.7,
+              "dazePct": 106.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.6,
+              "dazePct": 25.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 98.1,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 334.1,
+              "dazePct": 206.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 168.6,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.9,
+              "dazePct": 26.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 103.3,
+              "dazePct": 64,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 351.7,
+              "dazePct": 213.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 177.5,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.2,
+              "dazePct": 27.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 108.5,
+              "dazePct": 66.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 369.3,
+              "dazePct": 220.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 186.4,
+              "dazePct": 117.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.5,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 113.7,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 386.9,
+              "dazePct": 227.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 195.3,
+              "dazePct": 121.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.8,
+              "dazePct": 28.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 118.9,
+              "dazePct": 70.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 404.5,
+              "dazePct": 234.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 204.2,
+              "dazePct": 124.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.1,
+              "dazePct": 29.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 124.1,
+              "dazePct": 72.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 422.1,
+              "dazePct": 241,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 213.1,
+              "dazePct": 128.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.4,
+              "dazePct": 30.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 129.3,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 439.7,
+              "dazePct": 247.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 222,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.7,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 134.5,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 457.3,
+              "dazePct": 254.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 230.9,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-lightning-strike-electrified",
+      "type": "basic",
+      "name": "Basic Attack: Lightning Strike - Electrified",
+      "description": "When Resolve reaches 75%, hold to activate.\nConsume 75% Resolve to launch consecutive attacks in front, followed by a Finishing Move, dealing Electric DMG.\nWhen the Finishing Move hits an enemy, it triggers the Quick Assist of the squad member positioned before Seth.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 382.8,
+              "dazePct": 161.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 424.2,
+              "dazePct": 145.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 417.6,
+              "dazePct": 169.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 462.8,
+              "dazePct": 152.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 452.4,
+              "dazePct": 176.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 501.4,
+              "dazePct": 158.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 487.2,
+              "dazePct": 183.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 540,
+              "dazePct": 165.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 522,
+              "dazePct": 191.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 578.6,
+              "dazePct": 172.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 556.8,
+              "dazePct": 198.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 617.2,
+              "dazePct": 179,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 591.6,
+              "dazePct": 206.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 655.8,
+              "dazePct": 185.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 626.4,
+              "dazePct": 213.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 694.4,
+              "dazePct": 192.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 661.2,
+              "dazePct": 220.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 733,
+              "dazePct": 199.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 696,
+              "dazePct": 228.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 771.6,
+              "dazePct": 205.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 730.8,
+              "dazePct": 235.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 810.2,
+              "dazePct": 212.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 765.6,
+              "dazePct": 243.1,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 848.8,
+              "dazePct": 219.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 800.4,
+              "dazePct": 250.5,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 887.4,
+              "dazePct": 225.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 835.2,
+              "dazePct": 257.9,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 926,
+              "dazePct": 232.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 870,
+              "dazePct": 265.3,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 964.6,
+              "dazePct": 239.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Consecutive Attack",
+              "dmgPct": 904.8,
+              "dazePct": 272.7,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "Finishing Move",
+              "dmgPct": 1003.2,
+              "dazePct": 246,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-evasion-maneuver",
+      "type": "dodge",
+      "name": "Dodge: Evasion Maneuver",
+      "description": "Press to activate:\nA rapid dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-thunder-assault",
+      "type": "dodge",
+      "name": "Dash Attack: Thunder Assault",
+      "description": "Press during a Dodge to activate:\nCharge forward with a shield attack, dealing Physical DMG.\nDamage received during the move is decreased by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140,
+              "dazePct": 62.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150,
+              "dazePct": 65,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 170,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 200,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210,
+              "dazePct": 80,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 220,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 240,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 250,
+              "dazePct": 90,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 260,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-retreat-to-advance",
+      "type": "dodge",
+      "name": "Dodge Counter: Retreat to Advance",
+      "description": "Press during a Perfect Dodge to activate:\nUnleash a quick downward slash on enemies in front, dealing Electric DMG.\nAfter the move, hold to chain into EX Special Attack: Thunder Shield Rush - High Voltage, enabling faster charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230,
+              "dazePct": 200,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 251,
+              "dazePct": 209.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 272,
+              "dazePct": 218.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 293,
+              "dazePct": 227.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 314,
+              "dazePct": 236.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335,
+              "dazePct": 245.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 356,
+              "dazePct": 254.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 377,
+              "dazePct": 263.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398,
+              "dazePct": 272.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 419,
+              "dazePct": 281.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 440,
+              "dazePct": 291,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461,
+              "dazePct": 300.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 482,
+              "dazePct": 309.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 503,
+              "dazePct": 318.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 524,
+              "dazePct": 327.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 545,
+              "dazePct": 336.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-armed-support",
+      "type": "assist",
+      "name": "Quick Assist: Armed Support",
+      "description": "When the on-field character is launched, press to activate:\nUnleash a quick downward slash on enemies in front, dealing Electric DMG.\nAfter the move, hold to chain into EX Special Attack: Thunder Shield Rush - High Voltage, enabling faster charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100,
+              "dazePct": 100,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.1,
+              "dazePct": 104.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.2,
+              "dazePct": 109.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.3,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.4,
+              "dazePct": 118.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145.5,
+              "dazePct": 123,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.6,
+              "dazePct": 127.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.7,
+              "dazePct": 132.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.8,
+              "dazePct": 136.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.9,
+              "dazePct": 141.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191,
+              "dazePct": 146,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 200.1,
+              "dazePct": 150.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209.2,
+              "dazePct": 155.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.3,
+              "dazePct": 159.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227.4,
+              "dazePct": 164.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 236.5,
+              "dazePct": 169,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-thundershield",
+      "type": "assist",
+      "name": "Defensive Assist: Thundershield",
+      "description": "When the character on field is about to be attacked, press to activate.\nParries the enemy's attack, dealing massive Daze.\nSeth gains 25% Resolve upon activating the skill.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-public-security-ruling",
+      "type": "assist",
+      "name": "Assist Follow-Up: Public Security Ruling",
+      "description": "Press after a Defensive Assist to activate:\nLaunch a forward thrust attack, followed by two horizontal slashes, dealing Electric DMG.\nWhen the skill hits an enemy, it triggers the Quick Assist of the squad member positioned before Seth.\nAfter activating the move, hold to transition to EX Special Attack: Thunder Shield Rush - High Voltage and charge faster.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 428.5,
+              "dazePct": 378,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 467.5,
+              "dazePct": 395.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 506.5,
+              "dazePct": 412.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 545.5,
+              "dazePct": 429.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.5,
+              "dazePct": 446.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 623.5,
+              "dazePct": 464,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 662.5,
+              "dazePct": 481.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 701.5,
+              "dazePct": 498.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 740.5,
+              "dazePct": 515.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 779.5,
+              "dazePct": 532.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 818.5,
+              "dazePct": 550,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 857.5,
+              "dazePct": 567.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 896.5,
+              "dazePct": 584.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 935.5,
+              "dazePct": 601.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 974.5,
+              "dazePct": 618.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1013.5,
+              "dazePct": 636,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-thunder-shield-rush",
+      "type": "special",
+      "name": "Special Attack: Thunder Shield Rush",
+      "description": "Press to activate:\nLaunch two shield attacks forward, dealing Electric DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.2,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75.5,
+              "dazePct": 72.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.8,
+              "dazePct": 75.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.1,
+              "dazePct": 78.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.4,
+              "dazePct": 82,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.7,
+              "dazePct": 85.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107,
+              "dazePct": 88.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.3,
+              "dazePct": 91.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.6,
+              "dazePct": 94.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.9,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.2,
+              "dazePct": 101.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 138.5,
+              "dazePct": 104.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.8,
+              "dazePct": 107.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.1,
+              "dazePct": 110.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.4,
+              "dazePct": 114,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.7,
+              "dazePct": 117.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-thunder-shield-rush-high-voltage",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Thunder Shield Rush - High Voltage",
+      "description": "With enough Energy, press to activate:\nUnleash a series of slashes in front, dealing massive Electric DMG.\nHold to charge the move, and Seth will dash forward, unleashing a series of powerful slashes, dealing massive Electric DMG.\nActivating the move accumulates 75% Resolve.\nAnti-Interrupt level is increased while charging this skill, and damage taken is reduced by 40%.\nSeth is invulnerable during the consecutive slashes.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 646,
+              "dazePct": 540.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 999.8,
+              "dazePct": 849,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 704.8,
+              "dazePct": 565,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1090.7,
+              "dazePct": 887.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 763.6,
+              "dazePct": 589.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1181.6,
+              "dazePct": 926.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 822.4,
+              "dazePct": 614.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1272.5,
+              "dazePct": 964.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 881.2,
+              "dazePct": 638.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1363.4,
+              "dazePct": 1003.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 940,
+              "dazePct": 663.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1454.3,
+              "dazePct": 1042,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 998.8,
+              "dazePct": 688,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1545.2,
+              "dazePct": 1080.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1057.6,
+              "dazePct": 712.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1636.1,
+              "dazePct": 1119.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1116.4,
+              "dazePct": 737.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1727,
+              "dazePct": 1157.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1175.2,
+              "dazePct": 761.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1817.9,
+              "dazePct": 1196.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1234,
+              "dazePct": 786.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1908.8,
+              "dazePct": 1235,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1292.8,
+              "dazePct": 811,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 1999.7,
+              "dazePct": 1273.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1351.6,
+              "dazePct": 835.6,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 2090.6,
+              "dazePct": 1312.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1410.4,
+              "dazePct": 860.2,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 2181.5,
+              "dazePct": 1350.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1469.2,
+              "dazePct": 884.8,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 2272.4,
+              "dazePct": 1389.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1528,
+              "dazePct": 909.4,
+              "scaling": "atk",
+              "element": "electric"
+            },
+            {
+              "label": "(Charged) (%)",
+              "dmgPct": 2363.3,
+              "dazePct": 1428,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-final-judgement",
+      "type": "chain",
+      "name": "Chain Attack: Final Judgement",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunch a series of slashes in front, dealing massive Electric DMG.\nActivating the move accumulates 75% Resolve.\nAfter the move, hold to chain into EX Special Attack: Thunder Shield Rush - High Voltage, enabling faster charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 704.1,
+              "dazePct": 305.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 768.2,
+              "dazePct": 319,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 832.3,
+              "dazePct": 332.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 896.4,
+              "dazePct": 346.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 960.5,
+              "dazePct": 360.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1024.6,
+              "dazePct": 374.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1088.7,
+              "dazePct": 388.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1152.8,
+              "dazePct": 402.4,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1216.9,
+              "dazePct": 416.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1281,
+              "dazePct": 430.2,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1345.1,
+              "dazePct": 444.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1409.2,
+              "dazePct": 458,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1473.3,
+              "dazePct": 471.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1537.4,
+              "dazePct": 485.8,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1601.5,
+              "dazePct": 499.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1665.6,
+              "dazePct": 513.6,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-justice-prevails",
+      "type": "ultimate",
+      "name": "Ultimate: Justice Prevails",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunch a series of upward attacks in front, followed by a Finishing Move, dealing massive Electric DMG.\nActivating the move accumulates 75% Resolve, and grants 3 additional Assist Points.\nAfter the move, hold to chain into EX Special Attack: Thunder Shield Rush - High Voltage, enabling faster charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2024.3,
+              "dazePct": 403.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2208.4,
+              "dazePct": 421.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2392.5,
+              "dazePct": 440.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2576.6,
+              "dazePct": 458.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2760.7,
+              "dazePct": 476.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2944.8,
+              "dazePct": 495.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3128.9,
+              "dazePct": 513.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3313,
+              "dazePct": 532.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3497.1,
+              "dazePct": 550.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3681.2,
+              "dazePct": 568.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3865.3,
+              "dazePct": 587.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4049.4,
+              "dazePct": 605.7,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4233.5,
+              "dazePct": 624.1,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4417.6,
+              "dazePct": 642.5,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4601.7,
+              "dazePct": 660.9,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4785.8,
+              "dazePct": 679.3,
+              "scaling": "atk",
+              "element": "electric"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 40% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 40% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 50.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 50,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 50.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 50% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 50% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 62.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 62,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 62.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 60% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 60% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 75.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 75,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 75.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 68% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 68% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 85.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 85,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 85.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 72% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 72% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 90.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 90,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 90.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 76% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 76% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 95.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 95,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 95.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When Seth uses EX Special Attack: Thunder Shield Rush - High Voltage, he gains a Shield of Firm Resolve equal to 80% of his initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. When Basic Attack: Lightning Strike - Electrified or Assist Follow-Up: Public Security Ruling triggers a Quick Assist or Chain Attack, causing another squad member to enter the field, that squad member gains a Shield of Firm Resolve equal to 80% of Seth's initial ATK, up to a max of 3,000 points, and lasting 25s. This effect can trigger once every 10s. Having a Shield of Firm Resolve increases Anomaly Proficiency by 100.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 100,
+            "condition": "Having a Shield of Firm Resolve increases Anomaly Proficiency by 100.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Protector",
+    "additionalAbility": {
+      "name": "Additional Ability: High Spirit",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nWhen Seth's Chain Attack: Final Judgement or Finishing Move during Basic Attack: Lightning Strike - Electrified hits an enemy, the target's Anomaly Buildup RES to all Attributes is reduced by 20%, lasting 20s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Heroism",
+      "description": "The shield value provided by Shield of Firm Resolve and its maximum limit is increased by 30%. When Shield of Firm Resolve ends, the Anomaly Proficiency increase provided by Core Passive: Protector lasts an additional 10s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Recklessness of Youth",
+      "description": "Upon entering battle, Seth immediately gains 75% Resolve. Hitting an enemy with Basic Attack: Lightning Strike - Electrified increases the move's accumulated Electric Anomaly Buildup by 35%.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Slow Reflexes",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Core Aspiration",
+      "description": "The Daze caused by Defensive Assist: Thundershield is increased by 25%.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Distant Admiration",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Idealist",
+      "description": "When Seth lands a finishing strike on an enemy with Basic Attack: Lightning Strike - Electrified, it deals additional damage equal to 500% of his ATK. The attack is guaranteed to trigger a CRIT, and CRIT DMG is increased by 60%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.6,
+          "condition": "The attack is guaranteed to trigger a CRIT, and CRIT DMG is increased by 60%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "seth",
+  "gameId": 1271,
+  "nameKo": "세스",
+  "nameEn": "Seth",
+  "rarity": "A",
+  "attribute": "electric",
+  "specialty": "defense",
+  "stats": {
+    "base": {
+      "hp": 699,
+      "atk": 93,
+      "impact": 94,
+      "def": 60,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 86
+    },
+    "growth": {
+      "hp": 94.9375,
+      "atk": 5.2593,
+      "def": 8.1379
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 480,
+        "atk": 33,
+        "def": 41
+      },
+      {
+        "hp": 960,
+        "atk": 66,
+        "def": 82
+      },
+      {
+        "hp": 1440,
+        "atk": 99,
+        "def": 123
+      },
+      {
+        "hp": 1920,
+        "atk": 132,
+        "def": 165
+      },
+      {
+        "hp": 2401,
+        "atk": 165,
+        "def": 206
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "energyRegen": 0
+      },
+      {
+        "atk": 0,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.36
+      },
+      {
+        "atk": 75,
+        "energyRegen": 0.36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle30.png"
+}

@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Ice DMG by 25%. Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 10% for 8s. When dealing Ice DMG with a Dash Attack, the equipper's CRIT Rate increases by an additional 10% for 15s. The duration of each effect is calculated separately.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.25,
+          "condition": "Increases Ice DMG by 25%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.1,
+          "condition": "Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 10% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Ice DMG by 31.5%. Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 12.5% for 8s. When dealing Ice DMG with a Dash Attack, the equipper's CRIT Rate increases by an additional 12.5% for 15s. The duration of each effect is calculated separately.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.315,
+          "condition": "Increases Ice DMG by 31.5%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.125,
+          "condition": "Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 12.5% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Ice DMG by 38%. Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 15% for 8s. When dealing Ice DMG with a Dash Attack, the equipper's CRIT Rate increases by an additional 15% for 15s. The duration of each effect is calculated separately.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.38,
+          "condition": "Increases Ice DMG by 38%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.15,
+          "condition": "Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 15% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Ice DMG by 44.5%. Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 17.5% for 8s. When dealing Ice DMG with a Dash Attack, the equipper's CRIT Rate increases by an additional 17.5% for 15s. The duration of each effect is calculated separately.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.445,
+          "condition": "Increases Ice DMG by 44.5%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.175,
+          "condition": "Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 17.5% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Ice DMG by 50%. Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 20% for 8s. When dealing Ice DMG with a Dash Attack, the equipper's CRIT Rate increases by an additional 20% for 15s. The duration of each effect is calculated separately.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.5,
+          "condition": "Increases Ice DMG by 50%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "Upon hitting an enemy with a Basic Attack, the equipper's CRIT Rate increases by 20% for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "deep-sea-visitor",
+  "gameId": 14119,
+  "nameKo": "심해 방문객",
+  "nameEn": "Deep Sea Visitor",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.096
+  },
+  "signatureFor": "ellen",
+  "icon": "/ui/zzz/Weapon_S_1191.png"
+}

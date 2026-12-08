@@ -1,0 +1,2936 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-glacial-judgment",
+      "type": "basic",
+      "name": "Basic Attack: Glacial Judgment",
+      "description": "Press to activate:\nLaunches up to five slashes forward, the first dealing Physical DMG, and the following four Ice DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 73.4,
+              "dazePct": 55.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 115.8,
+              "dazePct": 84.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 185.6,
+              "dazePct": 154.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 386.4,
+              "dazePct": 293.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80.1,
+              "dazePct": 57.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72,
+              "dazePct": 51.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126.4,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 202.5,
+              "dazePct": 161.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 421.6,
+              "dazePct": 306.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.8,
+              "dazePct": 60.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 78,
+              "dazePct": 53.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 137,
+              "dazePct": 92.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 219.4,
+              "dazePct": 168.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 456.8,
+              "dazePct": 319.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93.5,
+              "dazePct": 62.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84,
+              "dazePct": 56.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147.6,
+              "dazePct": 96.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 236.3,
+              "dazePct": 175.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 492,
+              "dazePct": 333.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100.2,
+              "dazePct": 65.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90,
+              "dazePct": 58.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 158.2,
+              "dazePct": 100,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 253.2,
+              "dazePct": 183,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 527.2,
+              "dazePct": 346.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 106.9,
+              "dazePct": 68.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96,
+              "dazePct": 60.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 168.8,
+              "dazePct": 103.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 270.1,
+              "dazePct": 190.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 562.4,
+              "dazePct": 360.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 113.6,
+              "dazePct": 70.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 102,
+              "dazePct": 63,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 179.4,
+              "dazePct": 107.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 287,
+              "dazePct": 197.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 597.6,
+              "dazePct": 373.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 120.3,
+              "dazePct": 73.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 108,
+              "dazePct": 65.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 190,
+              "dazePct": 111.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 303.9,
+              "dazePct": 204.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 632.8,
+              "dazePct": 386.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 127,
+              "dazePct": 75.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 114,
+              "dazePct": 67.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 200.6,
+              "dazePct": 115.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 320.8,
+              "dazePct": 211.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 668,
+              "dazePct": 400.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 133.7,
+              "dazePct": 78.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 120,
+              "dazePct": 69.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 211.2,
+              "dazePct": 119.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 337.7,
+              "dazePct": 218.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 703.2,
+              "dazePct": 413.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 140.4,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 126,
+              "dazePct": 72.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 221.8,
+              "dazePct": 123.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 354.6,
+              "dazePct": 225.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 738.4,
+              "dazePct": 427.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 147.1,
+              "dazePct": 83.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 132,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 232.4,
+              "dazePct": 127.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 371.5,
+              "dazePct": 232.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 773.6,
+              "dazePct": 440.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 153.8,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 138,
+              "dazePct": 76.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 243,
+              "dazePct": 131.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 388.4,
+              "dazePct": 239.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 808.8,
+              "dazePct": 453.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 160.5,
+              "dazePct": 88.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 144,
+              "dazePct": 79.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 253.6,
+              "dazePct": 135.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 405.3,
+              "dazePct": 246.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 844,
+              "dazePct": 467.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 167.2,
+              "dazePct": 91.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 150,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 264.2,
+              "dazePct": 139,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 422.2,
+              "dazePct": 254,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 879.2,
+              "dazePct": 480.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 173.9,
+              "dazePct": 94.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 156,
+              "dazePct": 83.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 274.8,
+              "dazePct": 142.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 439.1,
+              "dazePct": 261.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 914.4,
+              "dazePct": 494.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-final-verdict",
+      "type": "basic",
+      "name": "Basic Attack: Final Verdict",
+      "description": "Hold to activate:\nAfter getting ready, Zhao starts charging up, then launches a forward slash on release, dealing massive Ice DMG.\nWhile charging, Zhao accumulates up to 5s of charge time. When the Finishing Move of Basic Attack: Final Verdict, Chain Attack, or Assist Follow-Up hits, the stored charge time is consumed to deal additional DMG. For every 1 second of charge time, Zhao deals X% of Max HP as additional DMG.\nWhen Zhao is in any Ether Veil, if she gets switched out while charging, the charge can continue.\nIf Frostbite Points are maxed out when the skill activates, all Frostbite Points are consumed to trigger Ether Veil: Wellspring and a Quick Assist. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nDuring skill activation, Anti-Interrupt level increases, and DMG taken is reduced by 40%.\nWhile not the currently controlled character, the character is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.7,
+              "dazePct": 52.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.1,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.5,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.9,
+              "dazePct": 59.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.3,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.7,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.1,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.5,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120.9,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.3,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.7,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.1,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.5,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.9,
+              "dazePct": 83.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 159.3,
+              "dazePct": 85.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.7,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-bunny-hop",
+      "type": "dodge",
+      "name": "Dodge: Bunny Hop",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-bouncing-dash",
+      "type": "dodge",
+      "name": "Dash Attack: Bouncing Dash",
+      "description": "Press during a dodge to activate:\nSlashes forward, dealing Physical DMG and Ice DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.3,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.2,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.1,
+              "dazePct": 47.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.8,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.7,
+              "dazePct": 55.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.6,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.5,
+              "dazePct": 59.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.4,
+              "dazePct": 61.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.3,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.2,
+              "dazePct": 65.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.1,
+              "dazePct": 67.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196.9,
+              "dazePct": 71.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204.8,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-swift-blink",
+      "type": "dodge",
+      "name": "Dodge Counter: Swift Blink",
+      "description": "Press during a Perfect Dodge to activate:\nPerforms a falling slash ahead, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 338.8,
+              "dazePct": 286,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 369.6,
+              "dazePct": 299,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 400.4,
+              "dazePct": 312,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 431.2,
+              "dazePct": 325,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 462,
+              "dazePct": 338,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.8,
+              "dazePct": 351,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523.6,
+              "dazePct": 364,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 554.4,
+              "dazePct": 377,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 585.2,
+              "dazePct": 390,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 616,
+              "dazePct": 403,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 646.8,
+              "dazePct": 416,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 677.6,
+              "dazePct": 429,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 708.4,
+              "dazePct": 442,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 739.2,
+              "dazePct": 455,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 770,
+              "dazePct": 468,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 800.8,
+              "dazePct": 481,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entry-skill-burst-of-frost",
+      "type": "assist",
+      "name": "Entry Skill: Burst of Frost",
+      "description": "When Zhao has maximum Frostbite Points, and is in combat, press to activate:\nLaunches consecutive attacks forward, followed by a slash, dealing massive Ice DMG.\nUpon activating this skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nUpon activating this skill, a Quick Assist is triggered. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nActivating this skill is considered as activating a Quick Assist.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 680.3,
+              "dazePct": 230.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 742.2,
+              "dazePct": 240.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 804.1,
+              "dazePct": 251.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866,
+              "dazePct": 261.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 927.9,
+              "dazePct": 272.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 989.8,
+              "dazePct": 282.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1051.7,
+              "dazePct": 293.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1113.6,
+              "dazePct": 303.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1175.5,
+              "dazePct": 314.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1237.4,
+              "dazePct": 324.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1299.3,
+              "dazePct": 335.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1361.2,
+              "dazePct": 345.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1423.1,
+              "dazePct": 356.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1485,
+              "dazePct": 366.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1546.9,
+              "dazePct": 377.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1608.8,
+              "dazePct": 387.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-patch-the-gaps",
+      "type": "assist",
+      "name": "Quick Assist: Patch the Gaps",
+      "description": "When the active character is launched, press to activate:\nLaunches a falling slash in front, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 176,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 192,
+              "dazePct": 92,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208,
+              "dazePct": 96,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224,
+              "dazePct": 100,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 240,
+              "dazePct": 104,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 256,
+              "dazePct": 108,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 272,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 288,
+              "dazePct": 116,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 304,
+              "dazePct": 120,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 320,
+              "dazePct": 124,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 336,
+              "dazePct": 128,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 352,
+              "dazePct": 132,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 368,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 384,
+              "dazePct": 140,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 400,
+              "dazePct": 144,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 416,
+              "dazePct": 148,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-frostveil-suppression",
+      "type": "assist",
+      "name": "Defensive Assist: Frostveil Suppression",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nThis skill excels at parrying enemy attacks and reduces the consumption of Assist Points when the character is under intense attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-frostlight-reflection",
+      "type": "assist",
+      "name": "Assist Follow-Up: Frostlight Reflection",
+      "description": "Press after a Defensive Assist to activate:\nLaunch multiple slashes in front, dealing massive Ice DMG.\nUpon activating this skill, if Frostbite Points are maxed out, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nUpon activating this skill while in any Ether Veil, a Quick Assist is triggered. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 366.1,
+              "dazePct": 318.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 399.4,
+              "dazePct": 332.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 432.7,
+              "dazePct": 347.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 466,
+              "dazePct": 361.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 499.3,
+              "dazePct": 376.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532.6,
+              "dazePct": 390.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 565.9,
+              "dazePct": 405.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 599.2,
+              "dazePct": 419.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 632.5,
+              "dazePct": 434.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 665.8,
+              "dazePct": 448.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 699.1,
+              "dazePct": 463.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 732.4,
+              "dazePct": 477.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 765.7,
+              "dazePct": 492.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 799,
+              "dazePct": 506.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 832.3,
+              "dazePct": 521.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 865.6,
+              "dazePct": 535.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-shatterfrost-surge",
+      "type": "special",
+      "name": "Special Attack: Shatterfrost Surge",
+      "description": "Press to activate:\nLaunches a forward slash, dealing Ice DMG.\nUpon activating this skill, consumes 5% of current HP to grant all squad members HP regeneration equal to X% of Zhao's Max HP per second for 5s. The HP-consuming effects of Special Attack: Shatterfrost Surge and EX Special Attack: Frostflow Tundra can trigger at most once every 30s.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.9,
+              "dazePct": 56.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.1,
+              "dazePct": 59.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.3,
+              "dazePct": 62.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.5,
+              "dazePct": 64.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.7,
+              "dazePct": 67.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.9,
+              "dazePct": 69.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.1,
+              "dazePct": 72.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.3,
+              "dazePct": 75.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.5,
+              "dazePct": 77.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.7,
+              "dazePct": 80.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.9,
+              "dazePct": 82.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.1,
+              "dazePct": 85.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.3,
+              "dazePct": 88.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.5,
+              "dazePct": 90.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.7,
+              "dazePct": 93.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.9,
+              "dazePct": 95.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-frostflow-tundra",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Frostflow Tundra",
+      "description": "With enough energy, press to activate:\nLaunches multiple forward slashes, dealing massive Ice DMG.\nUpon activating this skill, consumes 5% of current HP to grant all squad members HP regeneration equal to X% of Zhao's Max HP per second for 5s. The HP-consuming effects of Special Attack: Shatterfrost Surge and EX Special Attack: Frostflow Tundra can trigger at most once every 30s.\nUpon activating this skill, gain 20 Frostbite Points. If Frostbite Points are maxed out, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nUpon activating this skill while in any Ether Veil, a Quick Assist is triggered. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1210.8,
+              "dazePct": 810,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1320.9,
+              "dazePct": 846.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1431,
+              "dazePct": 883.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1541.1,
+              "dazePct": 920.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1651.2,
+              "dazePct": 957.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1761.3,
+              "dazePct": 994.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1871.4,
+              "dazePct": 1031.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1981.5,
+              "dazePct": 1068.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2091.6,
+              "dazePct": 1105.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2201.7,
+              "dazePct": 1142.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2311.8,
+              "dazePct": 1179,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2421.9,
+              "dazePct": 1215.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2532,
+              "dazePct": 1252.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2642.1,
+              "dazePct": 1289.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2752.2,
+              "dazePct": 1326.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2862.3,
+              "dazePct": 1363.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-temporary-alliance",
+      "type": "chain",
+      "name": "Chain Attack: Temporary Alliance",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunches multiple slashes in front, dealing massive Ice DMG.\nAfter using this skill, gains 5 Frostbite Points. If Frostbite Points are maxed out, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nUpon activating this skill while in any Ether Veil, a Quick Assist is triggered. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 770.8,
+              "dazePct": 331.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 840.9,
+              "dazePct": 347,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 911,
+              "dazePct": 362.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 981.1,
+              "dazePct": 377.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1051.2,
+              "dazePct": 392.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1121.3,
+              "dazePct": 407.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1191.4,
+              "dazePct": 422.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1261.5,
+              "dazePct": 437.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1331.6,
+              "dazePct": 452.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1401.7,
+              "dazePct": 467.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1471.8,
+              "dazePct": 482.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1541.9,
+              "dazePct": 498,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1612,
+              "dazePct": 513.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1682.1,
+              "dazePct": 528.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1752.2,
+              "dazePct": 543.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1822.3,
+              "dazePct": 558.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-bunny-barrage",
+      "type": "ultimate",
+      "name": "Ultimate: Bunny Barrage",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunches consecutive attacks in front, followed by a falling slash, dealing massive Ice DMG.\nAfter using this skill, gains 20 Frostbite Points. If Frostbite Points are maxed out, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nUpon activating this skill while in any Ether Veil, a Quick Assist is triggered. If a squadmate is then switched in via Quick Assist, Zhao automatically follows up with Basic Attack: Final Verdict and begins charging.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2187.3,
+              "dazePct": 201.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2386.2,
+              "dazePct": 211,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2585.1,
+              "dazePct": 220.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2784,
+              "dazePct": 229.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2982.9,
+              "dazePct": 238.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3181.8,
+              "dazePct": 248.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3380.7,
+              "dazePct": 257.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3579.6,
+              "dazePct": 266.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3778.5,
+              "dazePct": 276.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3977.4,
+              "dazePct": 285.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4176.3,
+              "dazePct": 294.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4375.2,
+              "dazePct": 304,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4574.1,
+              "dazePct": 313.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4773,
+              "dazePct": 322.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4971.9,
+              "dazePct": 331.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5170.8,
+              "dazePct": 341.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 0.8% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 100 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.008,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 0.8% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 0.9% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 250 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.009000000000000001,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 0.9% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 400 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.01,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.1% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 550 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.011000000000000001,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.1% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.2% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 700 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.012,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.2% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.3% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 850 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.013000000000000001,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.3% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.4% CRIT Rate for every 1,000 initial Max HP.\nUpon entering the battlefield, Zhao gains 100 Frostbite Points. This effect can trigger once every 180s in Investigation Zone mode. The maximum amount of Frostbite Points is 100.\nWhen the currently active character's attacks hit an enemy, Zhao gains 6 Frostbite Points. This can be triggered once every 3s.\nWhen Frostbite Points are maxed out, switching Zhao to the field while in combat will activate her Entry Skill.\nWhen Zhao activates her Entry Skill, all Frostbite Points are consumed to activate Ether Veil: Wellspring.\nWhile Ether Veil: Wellspring is active, all squad members gain 5% Max HP for 40s. Re-activating Ether Veil: Wellspring ends the existing instance before applying a new Ether Veil: Wellspring.\nWhen Zhao activates Ether Veil: Wellspring, all squad members' ATK increase by 1,000 for 50s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.013999999999999999,
+            "condition": "Zhao gains bonus CRIT Rate based on her initial Max HP, gaining 1.4% CRIT Rate for every 1,000 initial Max HP.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Ideal Colleague",
+    "additionalAbility": {
+      "name": "Additional Ability: Crystallization",
+      "description": "When another character in your squad is an Attack, Anomaly, or Support character:\nWhen Zhao is within any Ether Veil, the whole squad's DMG increases by 10%. If Zhao's initial Max HP exceeds 15,000, every additional 400 initial Max HP increases this DMG bonus by an additional 1%, up to a total maximum increase of 40%. This bonus reaches its maximum when Zhao's initial Max HP reaches 27,000."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Righteous Verdict",
+      "description": "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute RES for 50s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Krampus Senior",
+      "description": "When Zhao recovers HP, her ATK increases by 20%, and other squad members' ATK increases by 15% for 50s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.2,
+          "condition": "When Zhao recovers HP, her ATK increases by 20%, and other squad members' ATK increases by 15% for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.15,
+          "condition": "When Zhao recovers HP, her ATK increases by 20%, and other squad members' ATK increases by 15% for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Frostveil Edge",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Featherlight Footsteps",
+      "description": "When Zhao activates an Ether Veil, she gains 250 Decibels.\nThe CRIT DMG of her Ultimate, Chain Attack, and Basic Attack: Final Verdict increase by 40%.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Fuzzy Listener",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "No Value Has Its Own Value",
+      "description": "The CRIT Rate buff from Core Passive: Ideal Colleague increases to 125% of the original value.\nThe extra DMG gained from charging during Basic Attack: Final Verdict increases to 140% of the original value, and accumulated charge time is no longer consumed when attacking.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "zhao",
+  "gameId": 1341,
+  "nameKo": "자오",
+  "nameEn": "Zhao",
+  "rarity": "S",
+  "attribute": "ice",
+  "specialty": "defense",
+  "stats": {
+    "base": {
+      "hp": 733,
+      "atk": 110,
+      "impact": 93,
+      "def": 56,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 96,
+      "anomalyMastery": 93
+    },
+    "growth": {
+      "hp": 99.4816,
+      "atk": 6.5027,
+      "def": 7.6592
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 503,
+        "atk": 39,
+        "def": 39
+      },
+      {
+        "hp": 1006,
+        "atk": 79,
+        "def": 77
+      },
+      {
+        "hp": 1509,
+        "atk": 118,
+        "def": 116
+      },
+      {
+        "hp": 2012,
+        "atk": 157,
+        "def": 155
+      },
+      {
+        "hp": 2515,
+        "atk": 197,
+        "def": 194
+      }
+    ],
+    "core": [
+      {
+        "hpPct": 0,
+        "atk": 0
+      },
+      {
+        "hpPct": 0.06,
+        "atk": 0
+      },
+      {
+        "hpPct": 0.06,
+        "atk": 25
+      },
+      {
+        "hpPct": 0.12,
+        "atk": 25
+      },
+      {
+        "hpPct": 0.12,
+        "atk": 50
+      },
+      {
+        "hpPct": 0.18,
+        "atk": 50
+      },
+      {
+        "hpPct": 0.18,
+        "atk": 75
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle56.png"
+}

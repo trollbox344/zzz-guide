@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases ATK by 12%.\nWhen using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 25 for 8s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.12,
+          "condition": "Increases ATK by 12%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 25,
+          "condition": "When using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 25 for 8s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases ATK by 15%.\nWhen using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 31 for 8s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.15,
+          "condition": "Increases ATK by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 31,
+          "condition": "When using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 31 for 8s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases ATK by 18%.\nWhen using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 37 for 8s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.18,
+          "condition": "Increases ATK by 18%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 37,
+          "condition": "When using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 37 for 8s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases ATK by 21%.\nWhen using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 43 for 8s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.21,
+          "condition": "Increases ATK by 21%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 43,
+          "condition": "When using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 43 for 8s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases ATK by 24%.\nWhen using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 50 for 8s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.24,
+          "condition": "Increases ATK by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 50,
+          "condition": "When using a Special Attack or EX Special Attack, the equipper's Anomaly Proficiency is increased by 50 for 8s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "fusion-compiler",
+  "gameId": 14118,
+  "nameKo": "감입 컴파일러",
+  "nameEn": "Fusion Compiler",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "penRatio",
+    "value": 0.096
+  },
+  "signatureFor": "grace",
+  "icon": "/ui/zzz/Weapon_S_1181.png"
+}

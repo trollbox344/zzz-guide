@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "While off-field, Energy Regen increases by 0.6/s. Attacks from the equipper increase all units' DMG against a struck target by 10% for 3 seconds. During this period, this effect is further increased by 1.7% every 0.5s, up to a maximum additional increase of 10.2%. Repeated triggers only refresh its duration without refreshing the DMG increase effect. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "Attacks from the equipper increase all units' DMG against a struck target by 10% for 3 seconds.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "While off-field, Energy Regen increases by 0.75/s. Attacks from the equipper increase all units' DMG against a struck target by 12.5% for 3 seconds. During this period, this effect is further increased by 2% every 0.5s, up to a maximum additional increase of 12%. Repeated triggers only refresh its duration without refreshing the DMG increase effect. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.125,
+          "condition": "Attacks from the equipper increase all units' DMG against a struck target by 12.5% for 3 seconds.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "While off-field, Energy Regen increases by 0.9/s. Attacks from the equipper increase all units' DMG against a struck target by 15% for 3 seconds. During this period, this effect is further increased by 2.5% every 0.5s, up to a maximum additional increase of 15%. Repeated triggers only refresh its duration without refreshing the DMG increase effect. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "Attacks from the equipper increase all units' DMG against a struck target by 15% for 3 seconds.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "While off-field, Energy Regen increases by 1.05/s. Attacks from the equipper increase all units' DMG against a struck target by 17.5% for 3 seconds. During this period, this effect is further increased by 3% every 0.5s, up to a maximum additional increase of 18%. Repeated triggers only refresh its duration without refreshing the DMG increase effect. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.175,
+          "condition": "Attacks from the equipper increase all units' DMG against a struck target by 17.5% for 3 seconds.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "While off-field, Energy Regen increases by 1.2/s. Attacks from the equipper increase all units' DMG against a struck target by 20% for 3 seconds. During this period, this effect is further increased by 3.3% every 0.5s, up to a maximum additional increase of 19.8%. Repeated triggers only refresh its duration without refreshing the DMG increase effect. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "Attacks from the equipper increase all units' DMG against a struck target by 20% for 3 seconds.",
+          "appliesTo": "all",
+          "scope": "enemy",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "weeping-cradle",
+  "gameId": 14121,
+  "nameKo": "흐느끼는 요람",
+  "nameEn": "Weeping Cradle",
+  "rarity": "S",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "penRatio",
+    "value": 0.096
+  },
+  "signatureFor": "rina",
+  "icon": "/ui/zzz/Weapon_S_1211.png"
+}

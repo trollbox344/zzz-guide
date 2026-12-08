@@ -1,0 +1,125 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 2.5% for 8s, stacking up to 4 times. The duration of each stack is calculated separately, and each friendly unit can provide 1 stack of the buff. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.025,
+          "condition": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 2.5% for 8s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 2.8% for 8s, stacking up to 4 times. The duration of each stack is calculated separately, and each friendly unit can provide 1 stack of the buff. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.027999999999999997,
+          "condition": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 2.8% for 8s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 3.2% for 8s, stacking up to 4 times. The duration of each stack is calculated separately, and each friendly unit can provide 1 stack of the buff. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.032,
+          "condition": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 3.2% for 8s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 3.6% for 8s, stacking up to 4 times. The duration of each stack is calculated separately, and each friendly unit can provide 1 stack of the buff. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.036000000000000004,
+          "condition": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 3.6% for 8s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 4% for 8s, stacking up to 4 times. The duration of each stack is calculated separately, and each friendly unit can provide 1 stack of the buff. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.04,
+          "condition": "When any friendly unit in the squad attacks and hits an enemy, all squad members' ATK increases by 4% for 8s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "kaboom-the-cannon",
+  "gameId": 13115,
+  "nameKo": "호전적인 꽝꽝이",
+  "nameEn": "Kaboom the Cannon",
+  "rarity": "A",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.2
+  },
+  "signatureFor": "lucy",
+  "icon": "/ui/zzz/Weapon_A_1151.png"
+}

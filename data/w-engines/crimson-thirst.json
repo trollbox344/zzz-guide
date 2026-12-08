@@ -1,0 +1,200 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's CRIT Rate increases by 25%, and Electric DMG increases by 15%. When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 10% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.25,
+          "condition": "The equipper's CRIT Rate increases by 25%, and Electric DMG increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "The equipper's CRIT Rate increases by 25%, and Electric DMG increases by 15%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 10% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's CRIT Rate increases by 27.5%, and Electric DMG increases by 17.5%. When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 11.5% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.275,
+          "condition": "The equipper's CRIT Rate increases by 27.5%, and Electric DMG increases by 17.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.175,
+          "condition": "The equipper's CRIT Rate increases by 27.5%, and Electric DMG increases by 17.5%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.115,
+          "condition": "When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 11.5% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's CRIT Rate increases by 30%, and Electric DMG increases by 20%. When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 13% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.3,
+          "condition": "The equipper's CRIT Rate increases by 30%, and Electric DMG increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "The equipper's CRIT Rate increases by 30%, and Electric DMG increases by 20%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.13,
+          "condition": "When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 13% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's CRIT Rate increases by 32.5%, and Electric DMG increases by 22.5%. When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 14.5% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.325,
+          "condition": "The equipper's CRIT Rate increases by 32.5%, and Electric DMG increases by 22.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.225,
+          "condition": "The equipper's CRIT Rate increases by 32.5%, and Electric DMG increases by 22.5%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.145,
+          "condition": "When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 14.5% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's CRIT Rate increases by 35%, and Electric DMG increases by 25%. When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 16% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.35,
+          "condition": "The equipper's CRIT Rate increases by 35%, and Electric DMG increases by 25%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.25,
+          "condition": "The equipper's CRIT Rate increases by 35%, and Electric DMG increases by 25%.",
+          "appliesTo": "all",
+          "element": "electric",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.16,
+          "condition": "When the equipper uses an EX Special Attack or triggers Maim, Electric Sharp DMG dealt increases by 16% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "crimson-thirst",
+  "gameId": 14161,
+  "nameKo": "핏빛 갈망",
+  "nameEn": "Crimson Thirst",
+  "rarity": "S",
+  "specialty": "armorer",
+  "mainStat": {
+    "stat": "def",
+    "value": 29
+  },
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.192
+  },
+  "signatureFor": "claret",
+  "icon": "/ui/zzz/Weapon_S_1611.png"
+}

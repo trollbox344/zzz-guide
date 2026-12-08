@@ -1,0 +1,109 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "cissia",
+        "seed",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0.47% · 평균 점수 30060 / 위험 강습 사용률 1.04% · 평균 점수 24103"
+    },
+    {
+      "members": [
+        "cissia",
+        "seed",
+        "trigger"
+      ],
+      "note": "시유 방어전 사용률 0.18% · 평균 점수 29752 / 위험 강습 사용률 0.3% · 평균 점수 23046"
+    },
+    {
+      "members": [
+        "seed",
+        "ye-shunguang",
+        "zhao"
+      ],
+      "note": "시유 방어전 사용률 0.07% · 평균 점수 28094"
+    },
+    {
+      "members": [
+        "cissia",
+        "seed",
+        "sunna"
+      ],
+      "note": "위험 강습 사용률 0.13% · 평균 점수 24850"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/seed"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "seed",
+  "discSets": [
+    {
+      "fourPc": "dawns-bloom",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "puffer-electro",
+        "thunder-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "branch-blade-song",
+        "puffer-electro",
+        "dawns-bloom",
+        "thunder-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "hormone-punk",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "dawns-bloom",
+        "puffer-electro",
+        "thunder-metal"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critDmg",
+      "critRate"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critDmg",
+    "critRate",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

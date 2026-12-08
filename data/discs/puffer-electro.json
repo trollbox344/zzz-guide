@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "puffer-electro",
+  "gameId": 31100,
+  "nameKo": "복어 일렉트로",
+  "nameEn": "Puffer Electro",
+  "twoPiece": [
+    {
+      "stat": "penRatio",
+      "value": 0.08,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Ultimate DMG increases by 20%. Launching an Ultimate increases the equipper's ATK by 15% for 12s.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "Ultimate DMG increases by 20%.",
+        "appliesTo": [
+          "ultimate"
+        ],
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "atkPct",
+        "value": 0.15,
+        "condition": "Launching an Ultimate increases the equipper's ATK by 15% for 12s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitPufferElectro.png"
+}

@@ -1,0 +1,120 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 12%",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.12,
+          "condition": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 12%",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 14%",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.14,
+          "condition": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 14%",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 16%",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.16,
+          "condition": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 16%",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 18%",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 18%",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 20%",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "Basic Attack, Dash Attack, and Dodge Counter DMG increases by 20%",
+          "appliesTo": [
+            "basic",
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lunar-pleniluna",
+  "gameId": 12001,
+  "nameKo": "「루나」-보름달",
+  "nameEn": "[Lunar] Pleniluna",
+  "rarity": "B",
+  "specialty": "attack",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.08
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_01.png"
+}

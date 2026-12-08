@@ -1,0 +1,87 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "alice",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 1.1% · 평균 점수 31206 / 위험 강습 사용률 0.14% · 평균 점수 23976"
+    },
+    {
+      "members": [
+        "remielle",
+        "alice",
+        "phoenix"
+      ],
+      "note": "시유 방어전 사용률 0.2% · 평균 점수 30753 / 위험 강습 사용률 0.03% · 평균 점수 23654"
+    },
+    {
+      "members": [
+        "remielle",
+        "alice",
+        "burnice"
+      ],
+      "note": "시유 방어전 사용률 0.18% · 평균 점수 28018 / 위험 강습 사용률 0.02% · 평균 점수 21560"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/alice"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "alice",
+  "discSets": [
+    {
+      "fourPc": "fanged-metal",
+      "twoPc": [
+        "phaethons-melody",
+        "puffer-electro",
+        "freedom-blues",
+        "chaos-jazz",
+        "astral-voice"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "hormone-punk",
+      "twoPc": [
+        "phaethons-melody",
+        "puffer-electro",
+        "freedom-blues",
+        "chaos-jazz",
+        "fanged-metal",
+        "astral-voice"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency",
+      "atkPct"
+    ],
+    "slot5": [
+      "penRatio",
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

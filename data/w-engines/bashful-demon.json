@@ -1,0 +1,175 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Ice DMG by 15%. When launching an EX Special Attack, all squad members' ATK increases by 2% for 12s, stacking up to 4 times. Retriggering refreshes duration. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.15,
+          "condition": "Increases Ice DMG by 15%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.02,
+          "condition": "When launching an EX Special Attack, all squad members' ATK increases by 2% for 12s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Ice DMG by 17.5%. When launching an EX Special Attack, all squad members' ATK increases by 2.3% for 12s, stacking up to 4 times. Retriggering refreshes duration. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.175,
+          "condition": "Increases Ice DMG by 17.5%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.023,
+          "condition": "When launching an EX Special Attack, all squad members' ATK increases by 2.3% for 12s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Ice DMG by 20%. When launching an EX Special Attack, all squad members' ATK increases by 2.6% for 12s, stacking up to 4 times. Retriggering refreshes duration. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "Increases Ice DMG by 20%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.026000000000000002,
+          "condition": "When launching an EX Special Attack, all squad members' ATK increases by 2.6% for 12s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Ice DMG by 22%. When launching an EX Special Attack, all squad members' ATK increases by 2.9% for 12s, stacking up to 4 times. Retriggering refreshes duration. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.22,
+          "condition": "Increases Ice DMG by 22%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.028999999999999998,
+          "condition": "When launching an EX Special Attack, all squad members' ATK increases by 2.9% for 12s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Ice DMG by 24%. When launching an EX Special Attack, all squad members' ATK increases by 3.2% for 12s, stacking up to 4 times. Retriggering refreshes duration. Passive effects of the same name do not stack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.24,
+          "condition": "Increases Ice DMG by 24%.",
+          "appliesTo": "all",
+          "element": "ice",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.032,
+          "condition": "When launching an EX Special Attack, all squad members' ATK increases by 3.2% for 12s, stacking up to 4 times.",
+          "stacks": {
+            "max": 4,
+            "default": 4
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "bashful-demon",
+  "gameId": 13113,
+  "nameKo": "수줍은 악마",
+  "nameEn": "Bashful Demon",
+  "rarity": "A",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "signatureFor": "soukaku",
+  "icon": "/ui/zzz/Weapon_A_1131.png"
+}

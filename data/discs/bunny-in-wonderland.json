@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "bunny-in-wonderland",
+  "gameId": 33700,
+  "nameKo": "이상한 나라의 눈토끼",
+  "nameEn": "Bunny in Wonderland",
+  "twoPiece": [
+    {
+      "stat": "hpPct",
+      "value": 0.1,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper is a Defense character: When the equipper launches an EX Special Attack or any squad member triggers a Defensive Assist or Evasive Assist, all squad members' DMG increases by 6%, stacking up to 3 times, lasting 25s. Stacks decay one at a time, and duration refreshes when gained or decayed. Passive effects of the same name do not stack.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.06,
+        "condition": "When the equipper is a Defense character: When the equipper launches an EX Special Attack or any squad member triggers a Defensive Assist or Evasive Assist, all squad members' DMG increases by 6%, stacking up to 3 times, lasting 25s.",
+        "stacks": {
+          "max": 3,
+          "default": 3
+        },
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitBunnyinWonderland.png"
+}

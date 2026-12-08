@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "thorned-rose",
+  "gameId": 34200,
+  "nameKo": "가시 돋친 장미",
+  "nameEn": "Thorned Rose",
+  "twoPiece": [
+    {
+      "stat": "defPct",
+      "value": 0.16,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "The equipper's DMG increases by 15%. When the equipper's initial DEF is at least 1,000/1,800, CRIT Rate increases by 8/16%.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.15,
+        "condition": "The equipper's DMG increases by 15%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "critRate",
+        "value": 0.08,
+        "condition": "When the equipper's initial DEF is at least 1,000/1,800, CRIT Rate increases by 8%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitThornedRose.png"
+}

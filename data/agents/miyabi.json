@@ -1,0 +1,3039 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-kazahana",
+      "type": "basic",
+      "name": "Basic Attack: Kazahana",
+      "description": "Press to activate:\nUnleashes up to five slashes ahead, the first two deal Physical DMG, and the last three deal Frost DMG.\nBlock enemy attacks during the 5th hit of the Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 26.9,
+              "dazePct": 13.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 29.6,
+              "dazePct": 26.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 62.8,
+              "dazePct": 46.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 96.5,
+              "dazePct": 82.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 129,
+              "dazePct": 131,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 29.4,
+              "dazePct": 14.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 32.3,
+              "dazePct": 28.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 68.6,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 105.3,
+              "dazePct": 85.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 140.8,
+              "dazePct": 137,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 31.9,
+              "dazePct": 14.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 35,
+              "dazePct": 29.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 74.4,
+              "dazePct": 50.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 114.1,
+              "dazePct": 89.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 152.6,
+              "dazePct": 143,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 34.4,
+              "dazePct": 15.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 37.7,
+              "dazePct": 30.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 80.2,
+              "dazePct": 53,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 122.9,
+              "dazePct": 93.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 164.4,
+              "dazePct": 149,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 36.9,
+              "dazePct": 16.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 40.4,
+              "dazePct": 32.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 86,
+              "dazePct": 55.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 131.7,
+              "dazePct": 97.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 176.2,
+              "dazePct": 155,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 39.4,
+              "dazePct": 17,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 43.1,
+              "dazePct": 33.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 91.8,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 140.5,
+              "dazePct": 101.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 188,
+              "dazePct": 161,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 41.9,
+              "dazePct": 17.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 45.8,
+              "dazePct": 34.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 97.6,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 149.3,
+              "dazePct": 104.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 199.8,
+              "dazePct": 167,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44.4,
+              "dazePct": 18.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48.5,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 103.4,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 158.1,
+              "dazePct": 108.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 211.6,
+              "dazePct": 173,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.9,
+              "dazePct": 19.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 51.2,
+              "dazePct": 37.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 109.2,
+              "dazePct": 64,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 166.9,
+              "dazePct": 112.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 223.4,
+              "dazePct": 179,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 49.4,
+              "dazePct": 19.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 53.9,
+              "dazePct": 38.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 115,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 175.7,
+              "dazePct": 116.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 235.2,
+              "dazePct": 185,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.9,
+              "dazePct": 20.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 56.6,
+              "dazePct": 39.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 120.8,
+              "dazePct": 68.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 184.5,
+              "dazePct": 120.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 247,
+              "dazePct": 191,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 54.4,
+              "dazePct": 21.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 59.3,
+              "dazePct": 41.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126.6,
+              "dazePct": 70.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 193.3,
+              "dazePct": 123.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 258.8,
+              "dazePct": 197,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.9,
+              "dazePct": 21.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 62,
+              "dazePct": 42.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 132.4,
+              "dazePct": 72.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 202.1,
+              "dazePct": 127.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 270.6,
+              "dazePct": 203,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.4,
+              "dazePct": 22.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64.7,
+              "dazePct": 43.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 138.2,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 210.9,
+              "dazePct": 131.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 282.4,
+              "dazePct": 209,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.9,
+              "dazePct": 23.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 67.4,
+              "dazePct": 45.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 144,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 219.7,
+              "dazePct": 135.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 294.2,
+              "dazePct": 215,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 64.4,
+              "dazePct": 24,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70.1,
+              "dazePct": 46.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 149.8,
+              "dazePct": 79.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 228.5,
+              "dazePct": 139.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 306,
+              "dazePct": 221,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-shimotsuki",
+      "type": "basic",
+      "name": "Basic Attack: Shimotsuki",
+      "description": "With at least 2 points of Fallen Frost, hold to activate:\nHoshimi Miyabi sheaths her blade, enters Shimotsuki Stance and starts to charge up. Every level of charge will consume 2 points of Fallen Frost, up to a maximum of three levels of charge.\nWhen releasing , or when Fallen Frost is completely depleted, Hoshimi Miyabi will draw her blade and unleash a powerful slash ahead based on the current charge level, dealing massive Frost DMG. She then exits Shimotsuki Stance.\nCharacter is invulnerable during Shimotsuki Stance.\nHoshimi Miyabi can have up to 6 points of Fallen Frost. Upon entering the battlefield, Hoshimi Miyabi immediately obtains 3 points of Fallen Frost.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 454.7,
+              "dazePct": 44,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 858.1,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 2141.1,
+              "dazePct": 377.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 496.1,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 936.2,
+              "dazePct": 65.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 2335.8,
+              "dazePct": 395,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 537.5,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1014.3,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 2530.5,
+              "dazePct": 412.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 578.9,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1092.4,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 2725.2,
+              "dazePct": 429.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 620.3,
+              "dazePct": 52,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1170.5,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 2919.9,
+              "dazePct": 446.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 661.7,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1248.6,
+              "dazePct": 76.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 3114.6,
+              "dazePct": 463.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 703.1,
+              "dazePct": 56,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1326.7,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 3309.3,
+              "dazePct": 481,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 744.5,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1404.8,
+              "dazePct": 82.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 3504,
+              "dazePct": 498.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 785.9,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1482.9,
+              "dazePct": 85.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 3698.7,
+              "dazePct": 515.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 827.3,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1561,
+              "dazePct": 88.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 3893.4,
+              "dazePct": 532.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 868.7,
+              "dazePct": 64,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1639.1,
+              "dazePct": 91.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 4088.1,
+              "dazePct": 549.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 910.1,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1717.2,
+              "dazePct": 94.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 4282.8,
+              "dazePct": 567,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 951.5,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1795.3,
+              "dazePct": 97.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 4477.5,
+              "dazePct": 584.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 992.9,
+              "dazePct": 70,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1873.4,
+              "dazePct": 100.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 4672.2,
+              "dazePct": 601.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 1034.3,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 1951.5,
+              "dazePct": 103,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 4866.9,
+              "dazePct": 618.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Charge Level One Slash",
+              "dmgPct": 1075.7,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Two Slash",
+              "dmgPct": 2029.6,
+              "dazePct": 105.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charge Level Three Slash",
+              "dmgPct": 5061.6,
+              "dazePct": 635.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-mizutori",
+      "type": "dodge",
+      "name": "Dodge: Mizutori",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.\nWhile dodging, repeatedly press or hold to activate:\nA dash dodge that covers a lot of ground.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-fuyubachi",
+      "type": "dodge",
+      "name": "Dash Attack: Fuyubachi",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 25.8,
+              "dazePct": 12.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 28.2,
+              "dazePct": 13.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 30.6,
+              "dazePct": 14.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 33,
+              "dazePct": 14.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 35.4,
+              "dazePct": 15.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 37.8,
+              "dazePct": 15.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 40.2,
+              "dazePct": 16.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 42.6,
+              "dazePct": 17.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45,
+              "dazePct": 17.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.4,
+              "dazePct": 18.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49.8,
+              "dazePct": 18.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.2,
+              "dazePct": 19.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.6,
+              "dazePct": 20.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57,
+              "dazePct": 20.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.4,
+              "dazePct": 21.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.8,
+              "dazePct": 21.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-kan-suzume",
+      "type": "dodge",
+      "name": "Dodge Counter: Kan Suzume",
+      "description": "Press during a Perfect Dodge to activate:\nSlashes enemies in front, dealing Frost DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 245.9,
+              "dazePct": 214.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268.3,
+              "dazePct": 224.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 290.7,
+              "dazePct": 234.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 313.1,
+              "dazePct": 243.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.5,
+              "dazePct": 253.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357.9,
+              "dazePct": 263.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 380.3,
+              "dazePct": 273.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 402.7,
+              "dazePct": 283.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 425.1,
+              "dazePct": 292.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 447.5,
+              "dazePct": 302.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.9,
+              "dazePct": 312.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.3,
+              "dazePct": 322.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.7,
+              "dazePct": 332.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 537.1,
+              "dazePct": 341.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 559.5,
+              "dazePct": 351.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 581.9,
+              "dazePct": 361.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-dancing-petals",
+      "type": "assist",
+      "name": "Quick Assist: Dancing Petals",
+      "description": "When the on-field character is launched, press to activate:\nSlashes enemies in front, dealing Frost DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.5,
+              "dazePct": 104.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114,
+              "dazePct": 109.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.5,
+              "dazePct": 114.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133,
+              "dazePct": 118.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.5,
+              "dazePct": 123.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152,
+              "dazePct": 128.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.5,
+              "dazePct": 133.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171,
+              "dazePct": 138.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180.5,
+              "dazePct": 142.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190,
+              "dazePct": 147.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.5,
+              "dazePct": 152.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209,
+              "dazePct": 157.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.5,
+              "dazePct": 162.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228,
+              "dazePct": 166.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 237.5,
+              "dazePct": 171.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 247,
+              "dazePct": 176.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-drifting-petals",
+      "type": "assist",
+      "name": "Defensive Assist: Drifting Petals",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-falling-petals",
+      "type": "assist",
+      "name": "Assist Follow-Up: Falling Petals",
+      "description": "Press after a Defensive Assist to activate:\nCharges and slashes enemies in front, dealing Frost DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 337.8,
+              "dazePct": 291.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 368.6,
+              "dazePct": 305.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 399.4,
+              "dazePct": 318.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 430.2,
+              "dazePct": 331.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461,
+              "dazePct": 345.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 491.8,
+              "dazePct": 358.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 522.6,
+              "dazePct": 371.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 553.4,
+              "dazePct": 385,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.2,
+              "dazePct": 398.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 615,
+              "dazePct": 411.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 645.8,
+              "dazePct": 424.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 676.6,
+              "dazePct": 438.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 707.4,
+              "dazePct": 451.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 738.2,
+              "dazePct": 464.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 769,
+              "dazePct": 478.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 799.8,
+              "dazePct": 491.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-miyuki",
+      "type": "special",
+      "name": "Special Attack: Miyuki",
+      "description": "Press to activate:\nQuickly draws her blade and slashes ahead, dealing Frost DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 35.8,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 39.1,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 42.4,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 45.7,
+              "dazePct": 40.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49,
+              "dazePct": 42.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.3,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55.6,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.9,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.2,
+              "dazePct": 49.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.5,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.8,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.1,
+              "dazePct": 54.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75.4,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.7,
+              "dazePct": 57.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.3,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-hisetsu",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Hisetsu",
+      "description": "With enough Energy, press to activate:\nRush forward, unleashing powerful slashes against enemies along the way, dealing massive Frost DMG.\nUpon activating this skill, gain 2 points of Fallen Frost.\nCharacter is invulnerable while using this skill.\nAfter using this skill, with enough Energy, press again to activate:\nConsume extra Energy and unleash a powerful follow-up attack against enemies in front, dealing massive Frost DMG.\nUpon activating this skill, gain 2 points of Fallen Frost.\nCharacter is invulnerable while using this skill",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 393.4,
+              "dazePct": 321.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 483.2,
+              "dazePct": 405,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 429.3,
+              "dazePct": 336.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 527.2,
+              "dazePct": 423.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 465.2,
+              "dazePct": 351.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 571.2,
+              "dazePct": 442,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 501.1,
+              "dazePct": 365.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 615.2,
+              "dazePct": 460.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 537,
+              "dazePct": 380.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 659.2,
+              "dazePct": 479,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 572.9,
+              "dazePct": 395.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 703.2,
+              "dazePct": 497.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 608.8,
+              "dazePct": 409.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 747.2,
+              "dazePct": 516,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 644.7,
+              "dazePct": 424.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 791.2,
+              "dazePct": 534.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 680.6,
+              "dazePct": 439.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 835.2,
+              "dazePct": 553,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 716.5,
+              "dazePct": 454,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 879.2,
+              "dazePct": 571.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 752.4,
+              "dazePct": 468.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 923.2,
+              "dazePct": 590,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 788.3,
+              "dazePct": 483.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 967.2,
+              "dazePct": 608.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 824.2,
+              "dazePct": 498.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 1011.2,
+              "dazePct": 627,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 860.1,
+              "dazePct": 512.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 1055.2,
+              "dazePct": 645.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 896,
+              "dazePct": 527.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 1099.2,
+              "dazePct": 664,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 931.9,
+              "dazePct": 542.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 1143.2,
+              "dazePct": 682.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-springs-call",
+      "type": "chain",
+      "name": "Chain Attack: Spring's Call",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful slash at enemies in front in a large area, dealing massive Frost DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 628,
+              "dazePct": 189,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 685.3,
+              "dazePct": 197.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 742.6,
+              "dazePct": 206.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 799.9,
+              "dazePct": 215.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 857.2,
+              "dazePct": 223.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 914.5,
+              "dazePct": 232.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 971.8,
+              "dazePct": 241.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1029.1,
+              "dazePct": 249.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1086.4,
+              "dazePct": 258.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1143.7,
+              "dazePct": 267.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1201,
+              "dazePct": 276,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1258.3,
+              "dazePct": 284.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1315.6,
+              "dazePct": 293.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1372.9,
+              "dazePct": 302.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1430.2,
+              "dazePct": 310.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1487.5,
+              "dazePct": 319.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-lingering-snow",
+      "type": "ultimate",
+      "name": "Ultimate: Lingering Snow",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes powerful slashes at enemies ahead in a large area then pauses, before unleashing a Finishing Move, dealing massive Frost DMG.\nUpon activating this skill, gain 3 points of Fallen Frost and increase Ice DMG by 30% for 12s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2388,
+              "dazePct": 370.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2605.1,
+              "dazePct": 387.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2822.2,
+              "dazePct": 404.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3039.3,
+              "dazePct": 421.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3256.4,
+              "dazePct": 438,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3473.5,
+              "dazePct": 454.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3690.6,
+              "dazePct": 471.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3907.7,
+              "dazePct": 488.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4124.8,
+              "dazePct": 505.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4341.9,
+              "dazePct": 522.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4559,
+              "dazePct": 539.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4776.1,
+              "dazePct": 556.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4993.2,
+              "dazePct": 573.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5210.3,
+              "dazePct": 590.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5427.4,
+              "dazePct": 607,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5644.5,
+              "dazePct": 623.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 750% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 14% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 875% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 15% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 1,000% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 16% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 1,125% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 17% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 1,250% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 18% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 1,375% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 19% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "When Hoshimi Miyabi deals Frost DMG, she applies Icefire to the target, lasting 30s. When accumulating Frost Anomaly Buildup against targets with Icefire, increases Frost Anomaly Buildup Rate by 100% of Hoshimi Miyabi's CRIT Rate, up to a maximum increase of 80%. As Hoshimi Miyabi accumulates Frost Anomaly Buildup, it has its own independent Attribute Anomaly Buildup gauge and triggers Freeze, Shatter, and Frostbite that can react with other Attribute Anomalies, including Ice Attribute Anomaly, to trigger Disorder.\nWhen Hoshimi Miyabi applies Frostbite to enemies with Icefire, it will consume the Icefire to trigger Frostburn - Break, dealing Frost DMG equal to 1,500% of Hoshimi Miyabi's ATK and causing the target to enter the Frostburn state. All units accumulate 20% more Anomaly Buildup against enemies under the Frostburn state, but Hoshimi Miyabi cannot reapply Icefire to these enemies. The Frostburn state ends when Frostbite expires. While this state remains active, triggering another Attribute Anomaly will overwrite Frostbite and remove Frostburn.\nUpon triggering Frostburn - Break, Hoshimi Miyabi obtains 1 point of Fallen Frost. This effect can trigger once every 10s.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Searing Cold",
+    "additionalAbility": {
+      "name": "Additional Ability: Bask in Frost",
+      "description": "When another character in your squad is a Support or Anomaly character, or shares the same Faction:\nBasic Attack: Shimotsuki DMG increases by 60%. When any squad member triggers Disorder, Hoshimi Miyabi obtains 2 points of Fallen Frost and Basic Attack: Shimotsuki during the next Shimotsuki Stance will ignore 30% of the target's Ice RES."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Frost Atop the Snow",
+      "description": "While in Shimotsuki Stance, every 1 point of Fallen Frost consumed will allow Basic Attack: Shimotsuki to ignore 6% of DEF, stacking up to 6 times and lasting until Shimotsuki Stance ends.\nWhen a charge-level three slash of Basic Attack: Shimotsuki hits an enemy suffering Frostburn, it will immediately remove the Frostburn state and increase all squad members' Anomaly Buildup Rate by 20% for 10s.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.06,
+          "condition": "While in Shimotsuki Stance, every 1 point of Fallen Frost consumed will allow Basic Attack: Shimotsuki to ignore 6% of DEF, stacking up to 6 times and lasting until Shimotsuki Stance ends.",
+          "stacks": {
+            "max": 6,
+            "default": 6
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Breath Technique",
+      "description": "Basic Attack: Kazahana and Dodge Counter DMG increases by 30%.\nHoshimi Miyabi gains 1 point of Fallen Frost when the final move of the 5th hit of Basic Attack: Kazahana hits an enemy.\nUpon entering the battlefield, Hoshimi Miyabi immediately obtains 6 points of Fallen Frost and her CRIT Rate increases by 15%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "Basic Attack: Kazahana and Dodge Counter DMG increases by 30%.",
+          "appliesTo": [
+            "dodge"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.15,
+          "condition": "Upon entering the battlefield, Hoshimi Miyabi immediately obtains 6 points of Fallen Frost and her CRIT Rate increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Martial Discipline",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Rupture",
+      "description": "Frostburn - Break DMG increases by 30%. Upon triggering Frostburn - Break, Hoshimi Miyabi generates 250 more Decibels.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "Frostburn - Break DMG increases by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Anniversary",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Prodigious Talent",
+      "description": "During Shimotsuki Stance, Hoshimi Miyabi obtains Polar, which increases Basic Attack: Shimotsuki DMG by 30%. After obtaining Polar, Hoshimi Miyabi will automatically draw her blade and unleash powerful slashes based on the current charge level upon consuming Fallen Frost. Before Fallen Frost is completely depleted, the draw and slashes will not interrupt charging under Shimotsuki Stance. Each occurrence of Shimotsuki Stance can perform up to 3 draws and slashes.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "During Shimotsuki Stance, Hoshimi Miyabi obtains Polar, which increases Basic Attack: Shimotsuki DMG by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "miyabi",
+  "gameId": 1091,
+  "nameKo": "미야비",
+  "nameEn": "Miyabi",
+  "rarity": "S",
+  "attribute": "ice",
+  "attributeVariant": "frost",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 127,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 148,
+      "anomalyMastery": 116
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 7.6728,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 45,
+        "def": 33
+      },
+      {
+        "hp": 847,
+        "atk": 90,
+        "def": 67
+      },
+      {
+        "hp": 1270,
+        "atk": 136,
+        "def": 100
+      },
+      {
+        "hp": 1694,
+        "atk": 181,
+        "def": 134
+      },
+      {
+        "hp": 2117,
+        "atk": 226,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyProficiency": 0
+      },
+      {
+        "atk": 0,
+        "anomalyProficiency": 30
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 30
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 60
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 60
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 90
+      },
+      {
+        "atk": 75,
+        "anomalyProficiency": 90
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle13.png"
+}

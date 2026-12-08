@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "astral-voice",
+  "gameId": 32800,
+  "nameKo": "고요 속의 별",
+  "nameEn": "Astral Voice",
+  "twoPiece": [
+    {
+      "stat": "atkPct",
+      "value": 0.1,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Whenever any squad member enters the field using a Quick Assist, all squad members gain 1 stack of Astral, up to a maximum of 3 stacks, and lasting 15s. Repeated triggers reset the duration. Each stack of Astral increases the DMG dealt by the character entering the field using a Quick Assist by 8%. Only one instance of this effect can exist in the same squad.",
+    "effects": []
+  },
+  "icon": "/ui/zzz/SuitAstralVoice.png"
+}

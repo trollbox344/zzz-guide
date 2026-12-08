@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "the-sky-ablaze",
+  "gameId": 34000,
+  "nameKo": "새벽녘 여행기",
+  "nameEn": "The Sky Ablaze",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "ether",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper is an Ether attribute Agent, their CRIT DMG increases by 30%. When the equipper uses an EX Special Attack or Ultimate, their ATK increases by 10% for 30s. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "critDmg",
+        "value": 0.3,
+        "condition": "When the equipper is an Ether attribute Agent, their CRIT DMG increases by 30%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "atkPct",
+        "value": 0.1,
+        "condition": "When the equipper uses an EX Special Attack or Ultimate, their ATK increases by 10% for 30s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitTheSkyAblaze.png"
+}

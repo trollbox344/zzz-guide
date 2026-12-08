@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "shockstar-disco",
+  "gameId": 31200,
+  "nameKo": "쇼크스타 디스코",
+  "nameEn": "Shockstar Disco",
+  "twoPiece": [
+    {
+      "stat": "impactPct",
+      "value": 0.06,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Basic Attacks, Dash Attacks, and Dodge Counters inflict 20% more Daze to the main target.",
+    "effects": []
+  },
+  "icon": "/ui/zzz/SuitShockstarDisco.png"
+}

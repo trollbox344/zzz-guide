@@ -1,0 +1,84 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "phoenix",
+        "vivian"
+      ],
+      "note": "시유 방어전 사용률 0.24% · 평균 점수 28708 / 위험 강습 사용률 0.28% · 평균 점수 25725"
+    },
+    {
+      "members": [
+        "promeia",
+        "vivian",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.17% · 평균 점수 26747 / 위험 강습 사용률 0.24% · 평균 점수 23824"
+    },
+    {
+      "members": [
+        "miyabi",
+        "vivian",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.08% · 평균 점수 26655"
+    },
+    {
+      "members": [
+        "remielle",
+        "promeia",
+        "vivian"
+      ],
+      "note": "위험 강습 사용률 0.26% · 평균 점수 26823"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/vivian"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "vivian",
+  "discSets": [
+    {
+      "fourPc": "phaethons-melody",
+      "twoPc": [
+        "chaos-jazz",
+        "freedom-blues",
+        "feathered-fate",
+        "chaotic-metal",
+        "shining-aria",
+        "astral-voice",
+        "hormone-punk",
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "penRatio",
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

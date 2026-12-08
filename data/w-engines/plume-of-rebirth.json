@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Anomaly Proficiency increases by 90. When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 40% for 20s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 90,
+          "condition": "The equipper's Anomaly Proficiency increases by 90.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.4,
+          "condition": "When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 40% for 20s.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Anomaly Proficiency increases by 99. When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 44% for 20s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 99,
+          "condition": "The equipper's Anomaly Proficiency increases by 99.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.44,
+          "condition": "When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 44% for 20s.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Anomaly Proficiency increases by 108. When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 48% for 20s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 108,
+          "condition": "The equipper's Anomaly Proficiency increases by 108.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.48,
+          "condition": "When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 48% for 20s.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Anomaly Proficiency increases by 117. When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 52% for 20s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 117,
+          "condition": "The equipper's Anomaly Proficiency increases by 117.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.52,
+          "condition": "When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 52% for 20s.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Anomaly Proficiency increases by 126. When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 56% for 20s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 126,
+          "condition": "The equipper's Anomaly Proficiency increases by 126.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.56,
+          "condition": "When Anomaly DMG dealt by any squad member to an enemy triggers a critical hit, the equipper's Fire DMG increases by 56% for 20s.",
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "plume-of-rebirth",
+  "gameId": 14164,
+  "nameKo": "열반의 첫 깃",
+  "nameEn": "Plume of Rebirth",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "anomalyMasteryPct",
+    "value": 0.12
+  },
+  "signatureFor": "phoenix",
+  "icon": "/ui/zzz/Weapon_S_1641.png"
+}

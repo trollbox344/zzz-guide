@@ -1,0 +1,200 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's CRIT Rate increases by 24%. DMG dealt ignores 15% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.24,
+          "condition": "The equipper's CRIT Rate increases by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.15,
+          "condition": "DMG dealt ignores 15% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's CRIT Rate increases by 26%. DMG dealt ignores 17.3% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 18.4%, and DMG dealt by all other squad members increases by 23%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "The equipper's CRIT Rate increases by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.17300000000000001,
+          "condition": "DMG dealt ignores 17.3% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.23,
+          "condition": "When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 18.4%, and DMG dealt by all other squad members increases by 23%, for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's CRIT Rate increases by 28%. DMG dealt ignores 19.5% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 20.8%, and DMG dealt by all other squad members increases by 26%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.28,
+          "condition": "The equipper's CRIT Rate increases by 28%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.195,
+          "condition": "DMG dealt ignores 19.5% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.26,
+          "condition": "When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 20.8%, and DMG dealt by all other squad members increases by 26%, for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's CRIT Rate increases by 30%. DMG dealt ignores 21.8% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 23.2%, and DMG dealt by all other squad members increases by 29%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.3,
+          "condition": "The equipper's CRIT Rate increases by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.218,
+          "condition": "DMG dealt ignores 21.8% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.29,
+          "condition": "When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 23.2%, and DMG dealt by all other squad members increases by 29%, for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's CRIT Rate increases by 32%. DMG dealt ignores 24% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 25.6%, and DMG dealt by all other squad members increases by 32%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "The equipper's CRIT Rate increases by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.24,
+          "condition": "DMG dealt ignores 24% of the target's Wind RES.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.32,
+          "condition": "When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 25.6%, and DMG dealt by all other squad members increases by 32%, for 50s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "crimson-moon-casket",
+  "gameId": 14162,
+  "nameKo": "진홍달의 은관",
+  "nameEn": "Crimson Moon Casket",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.24
+  },
+  "signatureFor": "roxy",
+  "icon": "/ui/zzz/Weapon_S_1621.png"
+}

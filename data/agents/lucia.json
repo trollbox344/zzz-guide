@@ -1,0 +1,3481 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-orbital-combo",
+      "type": "basic",
+      "name": "Basic Attack: Orbital Combo",
+      "description": "Press to activate:\nPerform up to five forward strikes, dealing Ether DMG.\nThe fifth attack is a Whim, conjuring an Ethereal figure that inflicts Ether DMG on enemies in a circular area ahead.\nWhen in combat and not in the Dream state, Lucia gains 40 Dream Points upon using this Whim.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 40.9,
+              "dazePct": 66.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 27.8,
+              "dazePct": 36.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 83.5,
+              "dazePct": 107.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 80.1,
+              "dazePct": 111.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 172.9,
+              "dazePct": 207.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 412.5,
+              "dazePct": 207.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 550,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 44.7,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 30.4,
+              "dazePct": 38.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 91.1,
+              "dazePct": 112.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 87.4,
+              "dazePct": 117,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 188.7,
+              "dazePct": 217.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 450,
+              "dazePct": 217.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 600,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 48.5,
+              "dazePct": 72.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 33,
+              "dazePct": 40.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 98.7,
+              "dazePct": 117.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 94.7,
+              "dazePct": 122.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 204.5,
+              "dazePct": 226.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 487.5,
+              "dazePct": 226.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 650,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.3,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 35.6,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 106.3,
+              "dazePct": 122.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 102,
+              "dazePct": 127.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 220.3,
+              "dazePct": 236.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 525,
+              "dazePct": 236.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 700,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.1,
+              "dazePct": 78.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 38.2,
+              "dazePct": 43.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 113.9,
+              "dazePct": 127.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 109.3,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 236.1,
+              "dazePct": 245.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 562.5,
+              "dazePct": 245.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 750,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.9,
+              "dazePct": 81.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 40.8,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 121.5,
+              "dazePct": 132.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 116.6,
+              "dazePct": 137.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 251.9,
+              "dazePct": 255.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 600,
+              "dazePct": 255.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 800,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.7,
+              "dazePct": 84.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 43.4,
+              "dazePct": 46.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 129.1,
+              "dazePct": 137.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 123.9,
+              "dazePct": 142.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 267.7,
+              "dazePct": 264.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 637.5,
+              "dazePct": 264.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 850,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67.5,
+              "dazePct": 87.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 46,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 136.7,
+              "dazePct": 142,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 131.2,
+              "dazePct": 147.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 283.5,
+              "dazePct": 274.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 675,
+              "dazePct": 274.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 900,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 71.3,
+              "dazePct": 90.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48.6,
+              "dazePct": 50.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 144.3,
+              "dazePct": 146.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 138.5,
+              "dazePct": 152.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 299.3,
+              "dazePct": 283.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 712.5,
+              "dazePct": 283.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 950,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.1,
+              "dazePct": 94,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 51.2,
+              "dazePct": 52,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 151.9,
+              "dazePct": 151.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 145.8,
+              "dazePct": 157.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 315.1,
+              "dazePct": 293.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 750,
+              "dazePct": 293.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1000,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 78.9,
+              "dazePct": 97.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 53.8,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 159.5,
+              "dazePct": 156.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 153.1,
+              "dazePct": 162.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 330.9,
+              "dazePct": 302.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 787.5,
+              "dazePct": 302.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1050,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.7,
+              "dazePct": 100.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 56.4,
+              "dazePct": 55.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 167.1,
+              "dazePct": 161.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 160.4,
+              "dazePct": 168,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 346.7,
+              "dazePct": 312.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 825,
+              "dazePct": 312.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1100,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.5,
+              "dazePct": 103.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 59,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 174.7,
+              "dazePct": 166.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 167.7,
+              "dazePct": 173.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 362.5,
+              "dazePct": 321.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 862.5,
+              "dazePct": 321.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1150,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90.3,
+              "dazePct": 106.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 61.6,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 182.3,
+              "dazePct": 171.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 175,
+              "dazePct": 178.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 378.3,
+              "dazePct": 331.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 900,
+              "dazePct": 331.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1200,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 94.1,
+              "dazePct": 109.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64.2,
+              "dazePct": 60.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 189.9,
+              "dazePct": 176.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 182.3,
+              "dazePct": 183.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 394.1,
+              "dazePct": 340.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 937.5,
+              "dazePct": 340.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1250,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 97.9,
+              "dazePct": 112.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66.8,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 197.5,
+              "dazePct": 181.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 189.6,
+              "dazePct": 188.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Whim",
+              "dmgPct": 409.9,
+              "dazePct": 350.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 975,
+              "dazePct": 350.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1300,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-fading-silhouette",
+      "type": "dodge",
+      "name": "Dodge: Fading Silhouette",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-refraction",
+      "type": "dodge",
+      "name": "Dash Attack: Refraction",
+      "description": "Press during a dodge to activate:\nDeliver a quick strike forward, dealing Ether DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.3,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.2,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.1,
+              "dazePct": 47.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.8,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.7,
+              "dazePct": 55.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.6,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.5,
+              "dazePct": 59.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.4,
+              "dazePct": 61.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.3,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.2,
+              "dazePct": 65.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.1,
+              "dazePct": 67.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196.9,
+              "dazePct": 71.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204.8,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-stardust-echo",
+      "type": "dodge",
+      "name": "Dodge Counter: Stardust Echo",
+      "description": "Press during a Perfect Dodge to activate:\nThis Dodge Counter is a Whim. When activated, summons an Ethereal figure that delivers a downward attack in a circular area ahead, dealing Ether DMG.\nIf not in the Dream state, Lucia gains 20 Dream Points upon using this Whim. This effect can trigger once every 5s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 248.3,
+              "dazePct": 216.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 385.8,
+              "dazePct": 216.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 270.9,
+              "dazePct": 226.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 420.9,
+              "dazePct": 226.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 293.5,
+              "dazePct": 236.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 456,
+              "dazePct": 236.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 316.1,
+              "dazePct": 246.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 491.1,
+              "dazePct": 246.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 338.7,
+              "dazePct": 256,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 526.2,
+              "dazePct": 256,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 361.3,
+              "dazePct": 265.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 561.3,
+              "dazePct": 265.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 383.9,
+              "dazePct": 275.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 596.4,
+              "dazePct": 275.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 406.5,
+              "dazePct": 285.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 631.5,
+              "dazePct": 285.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 429.1,
+              "dazePct": 295.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 666.6,
+              "dazePct": 295.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 451.7,
+              "dazePct": 305.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 701.7,
+              "dazePct": 305.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 474.3,
+              "dazePct": 315.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 736.8,
+              "dazePct": 315.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 496.9,
+              "dazePct": 325.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 771.9,
+              "dazePct": 325.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 519.5,
+              "dazePct": 335.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 807,
+              "dazePct": 335.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 542.1,
+              "dazePct": 345.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 842.1,
+              "dazePct": 345.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 564.7,
+              "dazePct": 355,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 877.2,
+              "dazePct": 355,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 587.3,
+              "dazePct": 364.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 912.3,
+              "dazePct": 364.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-crushing-mist",
+      "type": "assist",
+      "name": "Quick Assist: Crushing Mist",
+      "description": "When the active character is launched, press to activate:\nThis Quick Assist is a Whim. When activated, it summons an Ethereal figure that delivers a downward attack in a circular area ahead, dealing Ether DMG.\nIf not in the Dream state, Lucia gains 20 Dream Points upon using this Whim. This effect can trigger once every 5s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 106.4,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 243.9,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 550,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 116.1,
+              "dazePct": 55.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 266.1,
+              "dazePct": 55.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 600,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 125.8,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 288.3,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 650,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 135.5,
+              "dazePct": 60.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 310.5,
+              "dazePct": 60.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 700,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 145.2,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 332.7,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 750,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 154.9,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 354.9,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 800,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 164.6,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 377.1,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 850,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 174.3,
+              "dazePct": 70.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 399.3,
+              "dazePct": 70.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 900,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 184,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 421.5,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 950,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 193.7,
+              "dazePct": 75.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 443.7,
+              "dazePct": 75.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1000,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 203.4,
+              "dazePct": 78.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 465.9,
+              "dazePct": 78.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1050,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 213.1,
+              "dazePct": 80.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 488.1,
+              "dazePct": 80.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1100,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 222.8,
+              "dazePct": 83.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 510.3,
+              "dazePct": 83.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1150,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 232.5,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 532.5,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1200,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 242.2,
+              "dazePct": 88.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 554.7,
+              "dazePct": 88.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1250,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 251.9,
+              "dazePct": 90.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 576.9,
+              "dazePct": 90.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1300,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-voice-of-illusory-dreams",
+      "type": "assist",
+      "name": "Defensive Assist: Voice of Illusory Dreams",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-harmony-of-painted-dreams",
+      "type": "assist",
+      "name": "Assist Follow-Up: Harmony of Painted Dreams",
+      "description": "Press after a Defensive Assist to activate:\nThis Assist Follow-Up is a Harmony. When activated, it summons an Ethereal figure that delivers a downward attack in a circular area ahead, dealing Ether DMG.\nIf not in the Dream state, Lucia gains 40 Dream Points upon using this Harmony.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 327.7,
+              "dazePct": 282.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357.5,
+              "dazePct": 295.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 387.3,
+              "dazePct": 308.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.1,
+              "dazePct": 321.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 446.9,
+              "dazePct": 334,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476.7,
+              "dazePct": 346.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 506.5,
+              "dazePct": 359.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 536.3,
+              "dazePct": 372.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 566.1,
+              "dazePct": 385.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 595.9,
+              "dazePct": 398.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 625.7,
+              "dazePct": 411.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655.5,
+              "dazePct": 424.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 685.3,
+              "dazePct": 437.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 715.1,
+              "dazePct": 450.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 744.9,
+              "dazePct": 463,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 774.7,
+              "dazePct": 475.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-symphony-of-the-reaper-storm",
+      "type": "special",
+      "name": "Special Attack: Symphony of the Reaper - Storm",
+      "description": "Press to activate:\nThis Special Attack is a Whim. When activated, it recreates an Ethereal figure that slashes forward in a line, dealing Ether DMG.\nWhen in combat and not in the Dream state, Lucia gains 20 Dream Points upon using this Whim. This effect can trigger once every 5s.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 45.9,
+              "dazePct": 45.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 183.4,
+              "dazePct": 45.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 550,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 50.1,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 200.1,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 600,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 54.3,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 216.8,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 650,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 58.5,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 233.5,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 700,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 62.7,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 250.2,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 750,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 66.9,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 266.9,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 800,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 71.1,
+              "dazePct": 58.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 283.6,
+              "dazePct": 58.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 850,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 75.3,
+              "dazePct": 60.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 300.3,
+              "dazePct": 60.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 900,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 79.5,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 317,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 950,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 83.7,
+              "dazePct": 64.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 333.7,
+              "dazePct": 64.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1000,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 87.9,
+              "dazePct": 66.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 350.4,
+              "dazePct": 66.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1050,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 92.1,
+              "dazePct": 69,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 367.1,
+              "dazePct": 69,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1100,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 96.3,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 383.8,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1150,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 100.5,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 400.5,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1200,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 104.7,
+              "dazePct": 75.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 417.2,
+              "dazePct": 75.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1250,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Whim",
+              "dmgPct": 108.9,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony",
+              "dmgPct": 433.9,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Aftershock",
+              "dmgPct": 1300,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-symphony-of-the-reaper-daybreak",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Symphony of the Reaper - Daybreak",
+      "description": "With enough Energy, press to activate:\nThis EX Special Attack is a Harmony. When activated, it summons an Ethereal figure that delivers a powerful forward slash in a line, dealing Ether DMG.\nWhen Lucia uses any Harmony, all squad members gain the Darkbreaker state. While in Darkbreaker state, Sheer Force increases by 12. Every 200 points of Lucia's initial Max HP grants an additional X Sheer Force. The Darkbreaker state can increase Sheer Force by up to a maximum of Y, lasting 20s and repeated triggers reset the duration. When Lucia's initial Max HP reaches 24,000, the above bonus effect reaches its maximum value.\nWhen any Harmony deals DMG, Lucia increases the final attack's DMG by an additional Z of her Max HP.\nIf she activates this EX Special Attack while in the Dream state and under the effect of Ether Veil: Wellspring, Ether Veil: Wellspring duration is extended by 16s.\nAfter activating her EX Special Attack, Lucia can immediately follow up with the 5th hit of her Basic Attack.\nIf not in the Dream state, Lucia gains 60 Dream Points upon using this Harmony.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 638.1,
+              "dazePct": 441.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 37,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.2,
+              "dazePct": 462,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 40,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 754.3,
+              "dazePct": 482.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 43,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 812.4,
+              "dazePct": 502.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 46,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 870.5,
+              "dazePct": 522.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 49,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 928.6,
+              "dazePct": 542.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 52,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 986.7,
+              "dazePct": 562.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 55,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1044.8,
+              "dazePct": 582.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 58,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1102.9,
+              "dazePct": 602.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 61,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1161,
+              "dazePct": 622.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 64,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1219.1,
+              "dazePct": 642.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1277.2,
+              "dazePct": 663,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 70,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1335.3,
+              "dazePct": 683.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 73,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1393.4,
+              "dazePct": 703.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 76,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1451.5,
+              "dazePct": 723.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 79,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1509.6,
+              "dazePct": 743.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Harmony Additional",
+              "dmgPct": 82,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-stage-of-brilliance",
+      "type": "chain",
+      "name": "Chain Attack: Stage of Brilliance",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nThis Chain Attack is a Harmony. When activated, it summons an Ethereal figure that pulls in enemies in a circular area ahead and deals Ether DMG.\nIf not in the Dream state, Lucia gains 40 Dream Points upon using this Harmony.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 616.7,
+              "dazePct": 177.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672.8,
+              "dazePct": 185.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 728.9,
+              "dazePct": 194,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 785,
+              "dazePct": 202.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 841.1,
+              "dazePct": 210.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 897.2,
+              "dazePct": 218.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 953.3,
+              "dazePct": 226.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1009.4,
+              "dazePct": 234.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1065.5,
+              "dazePct": 242.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1121.6,
+              "dazePct": 250.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1177.7,
+              "dazePct": 258.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1233.8,
+              "dazePct": 266.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1289.9,
+              "dazePct": 275,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1346,
+              "dazePct": 283.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1402.1,
+              "dazePct": 291.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1458.2,
+              "dazePct": 299.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-charge-great-armor",
+      "type": "ultimate",
+      "name": "Ultimate: Charge, Great Armor!",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nThis Ultimate is a Harmony. When activated, Lucia summons an Ethereal figure and rides it forward in a charge. Holding a directional button allows her to steer and extend the charge, up to 3s. During the charge, Anti-Interrupt Level is increased, DMG taken is reduced by 40%, and when Lucia takes fatal DMG, she remains in battle with HP not dropping below 1.\nWhen the charge ends, Lucia unleashes a powerful strike in a large area around her, dealing Ether DMG. A Quick Assist is triggered when this skill hits an enemy, and after the skill is used, it leaves behind a Starlight Convergence. Starlight Convergence lasts 8s. While inside Starlight Convergence, the currently active character gains HP regeneration equal to X% of Lucia's Max HP per second. This effect ends 4s after leaving the Starlight Convergence or immediately when switching out.\nAfter activation, if Lucia is in the Dream state and Ether Veil: Wellspring is active, Ether Veil: Wellspring duration is extended by 32s.\nIf not in the Dream state, Lucia gains 100 Dream Points upon using this Harmony. If she is in the Dream state when activating this Harmony, she will gain 100 Dream Points and re-enter Dream state the next time she exits it. This effect cannot be stacked.\nCharacter is invulnerable while performing the powerful strike.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 93,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 1902.7,
+              "dazePct": 194.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 101.5,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2075.7,
+              "dazePct": 203.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 110,
+              "dazePct": 78.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2248.7,
+              "dazePct": 212.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 118.5,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2421.7,
+              "dazePct": 221.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 127,
+              "dazePct": 84.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2594.7,
+              "dazePct": 230,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 135.5,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2767.7,
+              "dazePct": 238.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 144,
+              "dazePct": 91.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 2940.7,
+              "dazePct": 247.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 152.5,
+              "dazePct": 94.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3113.7,
+              "dazePct": 256.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 161,
+              "dazePct": 97.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3286.7,
+              "dazePct": 265.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 169.5,
+              "dazePct": 101.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3459.7,
+              "dazePct": 274.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 178,
+              "dazePct": 104.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3632.7,
+              "dazePct": 283.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 186.5,
+              "dazePct": 107.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3805.7,
+              "dazePct": 292.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 195,
+              "dazePct": 111.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 3978.7,
+              "dazePct": 301.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 203.5,
+              "dazePct": 114.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 4151.7,
+              "dazePct": 310.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 212,
+              "dazePct": 117.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 4324.7,
+              "dazePct": 319,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Charge Single-Hit",
+              "dmgPct": 220.5,
+              "dazePct": 121,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Ultimate",
+              "dmgPct": 4497.7,
+              "dazePct": 327.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 10% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.1,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 10% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 11.7% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.11699999999999999,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 11.7% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 13.3% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.133,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 13.3% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 15% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.15,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 15% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 16.7% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.16699999999999998,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 16.7% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 18.3% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.183,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 18.3% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When entering the battlefield, Lucia immediately gains 60 Dream Points. If her Dream Points reaches 100 upon activating a Whim or Harmony, she enters the Dream state.\nWhen entering the Dream state, it triggers a Quick Assist and simultaneously activates Ether Veil: Wellspring. While Ether Veil: Wellspring is active, all squad members' Max HP increase by 5%, lasting 40s. Repeated triggers extend the duration, up to a max of 300s.\nWhile Lucia is in the Dream state, using any Whim consumes 25 Dream Points and upgrades it to Harmony. Whenever another active character's attack hits an enemy, Lucia consumes 25 Dream Points to unleash an Aftershock. This Aftershock is a Harmony. After Lucia triggers a skill upgrade or Aftershock, Aftershock cannot be triggered for 8s.\nWhen Lucia triggers a skill upgrade or an Aftershock, all squad members gain the Dreamer's Nursery Rhyme state. While in Dreamer's Nursery Rhyme state, DMG dealt increases by 20% for 12s. Repeated triggers reset the duration.\nIf Lucia runs out of Dream Points or she leaves the Ether Veil, she exits the Dream state.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "While in Dreamer's Nursery Rhyme state, DMG dealt increases by 20% for 12s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Lost Nocturne",
+    "additionalAbility": {
+      "name": "Additional Ability: Ballad of the Long Night",
+      "description": "When another character in your squad is a Rupture or Stun character:\nWhen applying Darkbreaker, additionally applies a 30% CRIT DMG increase effect."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Secret Friend",
+      "description": "When Dreamer's Nursery Rhyme deals additional DMG, ignore 18% of enemy All-Attribute RES and have 5% increased Decibel Generation Rate.\nEach time Lucia performs a skill upgrade, she gains 1 stack of Echo, stacking up to 4 times. When Dreamer's Nursery Rhyme ends, if Lucia has any Echo stacks, 1 stack is consumed to reapply Dreamer's Nursery Rhyme to all squad members.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Great Magician",
+      "description": "While Lucia is inside Ether Veil: Wellspring, Harmony deals 15% more DMG.\nAgents in the Darkbreaker state gain an additional 15% Sheer DMG increase while in Ether Veil: Wellspring.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "While Lucia is inside Ether Veil: Wellspring, Harmony deals 15% more DMG.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "The Best Partner",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Late-Night Hours",
+      "description": "When Ether Veil is activated or extended on the field, Lucia grants all squad members 100 Decibels. This effect can trigger once every 15s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Dream Watcher",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "The Never-Ending Journey",
+      "description": "When Lucia is inside any Ether Veil, her ATK increases by 2% of her initial Max HP, and Harmony always triggers a CRIT with Harmony CRIT DMG increased by 30%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.02,
+          "condition": "When Lucia is inside any Ether Veil, her ATK increases by 2% of her initial Max HP, and Harmony always triggers a CRIT with Harmony CRIT DMG increased by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lucia",
+  "gameId": 1451,
+  "nameKo": "루시아",
+  "nameEn": "Lucia",
+  "rarity": "S",
+  "attribute": "ether",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 681,
+      "atk": 109,
+      "impact": 83,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 95,
+      "anomalyMastery": 96
+    },
+    "growth": {
+      "hp": 92.4944,
+      "atk": 6.4272,
+      "def": 6.4845
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 468,
+        "atk": 39,
+        "def": 33
+      },
+      {
+        "hp": 936,
+        "atk": 78,
+        "def": 66
+      },
+      {
+        "hp": 1403,
+        "atk": 117,
+        "def": 98
+      },
+      {
+        "hp": 1871,
+        "atk": 156,
+        "def": 131
+      },
+      {
+        "hp": 2339,
+        "atk": 195,
+        "def": 164
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "energyRegen": 0
+      },
+      {
+        "atk": 0,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.36
+      },
+      {
+        "atk": 75,
+        "energyRegen": 0.36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle50.png"
+}

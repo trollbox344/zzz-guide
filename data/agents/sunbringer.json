@@ -1,0 +1,6499 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-thornbreak",
+      "type": "basic",
+      "name": "Basic Attack: Thornbreak",
+      "description": "Press to activate:\nLindverne launches up to 4 attacks forward, dealing Genesis Flare DMG.\nDuring the 4th attack, repeatedly press to continue slashing the enemy.\nWhen the finishing heavy attack of the 4th attack hits an enemy with , if has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable for a brief period upon performing the 4th attack.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased, and DMG taken is reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80.5,
+              "dazePct": 56.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 95,
+              "dazePct": 64.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 170.2,
+              "dazePct": 115.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 310.6,
+              "dazePct": 210.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 80.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.9,
+              "dazePct": 59,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 103.7,
+              "dazePct": 67.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 185.7,
+              "dazePct": 120.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 338.9,
+              "dazePct": 220.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 87.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.3,
+              "dazePct": 61.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 112.4,
+              "dazePct": 70.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 201.2,
+              "dazePct": 126.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 367.2,
+              "dazePct": 230,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 95.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 102.7,
+              "dazePct": 64.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 121.1,
+              "dazePct": 73.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 216.7,
+              "dazePct": 131.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 395.5,
+              "dazePct": 239.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 102.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 110.1,
+              "dazePct": 66.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 129.8,
+              "dazePct": 76.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 232.2,
+              "dazePct": 136.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 423.8,
+              "dazePct": 249.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 110.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 117.5,
+              "dazePct": 69.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 138.5,
+              "dazePct": 79.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 247.7,
+              "dazePct": 142,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 452.1,
+              "dazePct": 258.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 117.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 124.9,
+              "dazePct": 72,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 147.2,
+              "dazePct": 82.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 263.2,
+              "dazePct": 147.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 480.4,
+              "dazePct": 268.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 124.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 132.3,
+              "dazePct": 74.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 155.9,
+              "dazePct": 85.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 278.7,
+              "dazePct": 152.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 508.7,
+              "dazePct": 278,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 132.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 139.7,
+              "dazePct": 77.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 164.6,
+              "dazePct": 88.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 294.2,
+              "dazePct": 157.9,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 537,
+              "dazePct": 287.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 139.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 147.1,
+              "dazePct": 79.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 173.3,
+              "dazePct": 91.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 309.7,
+              "dazePct": 163.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 565.3,
+              "dazePct": 297.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 147.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 154.5,
+              "dazePct": 82.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 182,
+              "dazePct": 94.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 325.2,
+              "dazePct": 168.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 593.6,
+              "dazePct": 306.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 154.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 161.9,
+              "dazePct": 85,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 190.7,
+              "dazePct": 97.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 340.7,
+              "dazePct": 173.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 621.9,
+              "dazePct": 316.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 161.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 169.3,
+              "dazePct": 87.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 199.4,
+              "dazePct": 100.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 356.2,
+              "dazePct": 179.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 650.2,
+              "dazePct": 326,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 169.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 176.7,
+              "dazePct": 90.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 208.1,
+              "dazePct": 103.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 371.7,
+              "dazePct": 184.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 678.5,
+              "dazePct": 335.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 176.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 184.1,
+              "dazePct": 92.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 216.8,
+              "dazePct": 106.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 387.2,
+              "dazePct": 189.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 706.8,
+              "dazePct": 345.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 184.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 191.5,
+              "dazePct": 95.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 225.5,
+              "dazePct": 109.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 402.7,
+              "dazePct": 195,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 735.1,
+              "dazePct": 354.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 191.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-flagbearer",
+      "type": "basic",
+      "name": "Basic Attack: Flagbearer",
+      "description": "Press to activate:\nEldreda launches up to 4 attacks forward, dealing Genesis Flare DMG.\nWhen the finishing heavy attack of the 4th attack hits an enemy with , if has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable for a brief period upon performing the 4th attack.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased and DMG taken is reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 53.5,
+              "dazePct": 36.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 97,
+              "dazePct": 65.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 124.7,
+              "dazePct": 84.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 162.3,
+              "dazePct": 110.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 80.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 58.4,
+              "dazePct": 38,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 105.9,
+              "dazePct": 68.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 136.1,
+              "dazePct": 88.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 177.1,
+              "dazePct": 115.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 87.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.3,
+              "dazePct": 39.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 114.8,
+              "dazePct": 71.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147.5,
+              "dazePct": 92.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 191.9,
+              "dazePct": 120.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 95.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68.2,
+              "dazePct": 41.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 123.7,
+              "dazePct": 74.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 158.9,
+              "dazePct": 96.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 206.7,
+              "dazePct": 125.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 102.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 73.1,
+              "dazePct": 43.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 132.6,
+              "dazePct": 77.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 170.3,
+              "dazePct": 100.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 221.5,
+              "dazePct": 130.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 110.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 78,
+              "dazePct": 44.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 141.5,
+              "dazePct": 80.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 181.7,
+              "dazePct": 104.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 236.3,
+              "dazePct": 135.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 117.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.9,
+              "dazePct": 46.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 150.4,
+              "dazePct": 83.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 193.1,
+              "dazePct": 108,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 251.1,
+              "dazePct": 140.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 124.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.8,
+              "dazePct": 48.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 159.3,
+              "dazePct": 86.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 204.5,
+              "dazePct": 111.9,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 265.9,
+              "dazePct": 145.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 132.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 92.7,
+              "dazePct": 49.9,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 168.2,
+              "dazePct": 89.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 215.9,
+              "dazePct": 115.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 280.7,
+              "dazePct": 150.9,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 139.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 97.6,
+              "dazePct": 51.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 177.1,
+              "dazePct": 92.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 227.3,
+              "dazePct": 119.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 295.5,
+              "dazePct": 156,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 147.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 102.5,
+              "dazePct": 53.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 186,
+              "dazePct": 95.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 238.7,
+              "dazePct": 123.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 310.3,
+              "dazePct": 161.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 154.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 107.4,
+              "dazePct": 55,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 194.9,
+              "dazePct": 98.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 250.1,
+              "dazePct": 127.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 325.1,
+              "dazePct": 166.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 161.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 112.3,
+              "dazePct": 56.7,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 203.8,
+              "dazePct": 101.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 261.5,
+              "dazePct": 131.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 339.9,
+              "dazePct": 171.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 169.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 117.2,
+              "dazePct": 58.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 212.7,
+              "dazePct": 104.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 272.9,
+              "dazePct": 135.3,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 354.7,
+              "dazePct": 176.4,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 176.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 122.1,
+              "dazePct": 60.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 221.6,
+              "dazePct": 107.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 284.3,
+              "dazePct": 139.2,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 369.5,
+              "dazePct": 181.5,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 184.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 127,
+              "dazePct": 61.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 230.5,
+              "dazePct": 110.8,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 295.7,
+              "dazePct": 143.1,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 384.3,
+              "dazePct": 186.6,
+              "scaling": "def",
+              "element": "fire"
+            },
+            {
+              "label": "Maim",
+              "dmgPct": 191.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-flagbearer-gathering-blades",
+      "type": "basic",
+      "name": "Basic Attack: Flagbearer - Gathering Blades",
+      "description": "With enough and no , , or , hold to activate:\nSwitch to Eldreda and launch an attack, dealing Genesis Flare DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, gain Chain Teeth and Flag Order.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 980.6,
+              "dazePct": 381.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1069.8,
+              "dazePct": 398.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1159,
+              "dazePct": 416.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1248.2,
+              "dazePct": 433.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1337.4,
+              "dazePct": 451,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1426.6,
+              "dazePct": 468.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1515.8,
+              "dazePct": 485.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1605,
+              "dazePct": 503.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1694.2,
+              "dazePct": 520.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1783.4,
+              "dazePct": 538,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1872.6,
+              "dazePct": 555.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1961.8,
+              "dazePct": 572.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2051,
+              "dazePct": 590.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2140.2,
+              "dazePct": 607.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2229.4,
+              "dazePct": 625,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2318.6,
+              "dazePct": 642.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-hurled-light",
+      "type": "basic",
+      "name": "Basic Attack: Hurled Light",
+      "description": "Press to activate:\nDracaene hurls her shield forward to attack, dealing Genesis Flare DMG.\nAfter using this skill, for a brief window, if hit by an enemy attack, she will automatically block and throw her shield.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.5,
+              "dazePct": 78.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90,
+              "dazePct": 82.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97.5,
+              "dazePct": 86.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105,
+              "dazePct": 89.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.5,
+              "dazePct": 93.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120,
+              "dazePct": 96.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.5,
+              "dazePct": 100.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135,
+              "dazePct": 104.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.5,
+              "dazePct": 107.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150,
+              "dazePct": 111.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.5,
+              "dazePct": 114.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165,
+              "dazePct": 118.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.5,
+              "dazePct": 122.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180,
+              "dazePct": 125.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 187.5,
+              "dazePct": 129.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195,
+              "dazePct": 132.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-phase-collapse",
+      "type": "dodge",
+      "name": "Dodge: Phase Collapse",
+      "description": "Press to activate:\nLindverne performs a quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-void-cleave",
+      "type": "dodge",
+      "name": "Dash Attack: Void Cleave",
+      "description": "Press during a dodge to activate:\nLindverne slashes enemies in front, dealing Genesis Flare DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 34.5,
+              "dazePct": 33,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 37.7,
+              "dazePct": 34.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 40.9,
+              "dazePct": 36,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 44.1,
+              "dazePct": 37.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.3,
+              "dazePct": 39,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.5,
+              "dazePct": 40.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.7,
+              "dazePct": 42,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.9,
+              "dazePct": 43.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.1,
+              "dazePct": 45,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.3,
+              "dazePct": 46.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.5,
+              "dazePct": 48,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.7,
+              "dazePct": 49.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.9,
+              "dazePct": 51,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.1,
+              "dazePct": 52.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.3,
+              "dazePct": 54,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.5,
+              "dazePct": 55.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-rising-embers",
+      "type": "dodge",
+      "name": "Dodge Counter: Rising Embers",
+      "description": "When triggering a Perfect Dodge, press to activate:\nLindverne launches a series of attacks forward, dealing Genesis Flare DMG.\nAfter using this skill, press to quickly chain directly into the 3rd attack of Basic Attack: Thornbreak.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.7,
+              "dazePct": 298.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 405.5,
+              "dazePct": 312.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 439.3,
+              "dazePct": 326.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 473.1,
+              "dazePct": 339.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 506.9,
+              "dazePct": 353.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 540.7,
+              "dazePct": 366.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 574.5,
+              "dazePct": 380.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 608.3,
+              "dazePct": 394.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 642.1,
+              "dazePct": 407.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 675.9,
+              "dazePct": 421.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 709.7,
+              "dazePct": 434.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 743.5,
+              "dazePct": 448.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 777.3,
+              "dazePct": 462.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 811.1,
+              "dazePct": 475.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 844.9,
+              "dazePct": 489.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 878.7,
+              "dazePct": 502.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-spatial-reconstruction",
+      "type": "dodge",
+      "name": "Dodge: Spatial Reconstruction",
+      "description": "Press to activate:\nEldreda performs a quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-reality-reversal",
+      "type": "dodge",
+      "name": "Dash Attack: Reality Reversal",
+      "description": "Press during a dodge to activate:\nEldreda performs a forward thrust, dealing Genesis Flare DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 36.5,
+              "dazePct": 34.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 39.9,
+              "dazePct": 36.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 43.3,
+              "dazePct": 38.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 46.7,
+              "dazePct": 39.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.1,
+              "dazePct": 41.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.5,
+              "dazePct": 42.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.9,
+              "dazePct": 44.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.3,
+              "dazePct": 46.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.7,
+              "dazePct": 47.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.1,
+              "dazePct": 49.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.5,
+              "dazePct": 50.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.9,
+              "dazePct": 52.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.3,
+              "dazePct": 54.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.7,
+              "dazePct": 55.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.1,
+              "dazePct": 57.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.5,
+              "dazePct": 58.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-expedition",
+      "type": "dodge",
+      "name": "Dodge: Expedition",
+      "description": "While moving the stick/joystick, hold to activate:\nSwitch to Eldreda and enter the Night Glide state, allowing her to move at high speed.\nWhile in the Night Glide state, use the stick/joystick to control her direction. Release the stick/joystick to stop.\nCharacter is invulnerable at the moment this skill activates.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-expedition-shadowrealm-assault",
+      "type": "dodge",
+      "name": "Dash Attack: Expedition - Shadowrealm Assault",
+      "description": "While in the Night Glide state, press to activate:\nEldreda performs a swift sweeping attack, dealing Genesis Flare DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.3,
+              "dazePct": 124.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.2,
+              "dazePct": 130.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.1,
+              "dazePct": 136.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166,
+              "dazePct": 141.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 177.9,
+              "dazePct": 147.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189.8,
+              "dazePct": 153.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201.7,
+              "dazePct": 158.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 213.6,
+              "dazePct": 164.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 225.5,
+              "dazePct": 170.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 237.4,
+              "dazePct": 176,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249.3,
+              "dazePct": 181.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 261.2,
+              "dazePct": 187.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 273.1,
+              "dazePct": 193.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285,
+              "dazePct": 198.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 296.9,
+              "dazePct": 204.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 308.8,
+              "dazePct": 210.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-frostflame-edge",
+      "type": "dodge",
+      "name": "Dodge Counter: Frostflame Edge",
+      "description": "When triggering a Perfect Dodge, press to activate:\nEldreda launches a series of attacks forward, dealing Genesis Flare DMG.\nAfter using this skill, press to chain directly into the 4th attack of Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 339.3,
+              "dazePct": 275,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.2,
+              "dazePct": 287.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 401.1,
+              "dazePct": 300,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 432,
+              "dazePct": 312.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 462.9,
+              "dazePct": 325,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 493.8,
+              "dazePct": 337.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 524.7,
+              "dazePct": 350,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 555.6,
+              "dazePct": 362.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 586.5,
+              "dazePct": 375,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 617.4,
+              "dazePct": 387.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 648.3,
+              "dazePct": 400,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 679.2,
+              "dazePct": 412.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 710.1,
+              "dazePct": 425,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 741,
+              "dazePct": 437.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 771.9,
+              "dazePct": 450,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 802.8,
+              "dazePct": 462.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "switch-control-united-as-one",
+      "type": "dodge",
+      "name": "Switch Control: United as One",
+      "description": "Hold to activate:\nWhen controlling Eldreda, switch Lindverne into battle.\nWhen controlling Lindverne, switch Dracaene into battle.\nWhen controlling Dracaene, switch Eldreda into battle.\nWhile controlling Dracaene, DMG received is reduced by 40%. If Dracaene is attacked or uses a Special Attack or Ultimate during this time, switch back to Eldreda or Lindverne.",
+      "levels": []
+    },
+    {
+      "id": "quick-assist-fearless-aid",
+      "type": "assist",
+      "name": "Quick Assist: Fearless Aid",
+      "description": "When the active character is launched, press to activate:\nLindverne launches a series of attacks forward, dealing Genesis Flare DMG.\nAfter using this skill, press to quickly chain directly into the 3rd attack of Basic Attack: Thornbreak.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.8,
+              "dazePct": 94.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.8,
+              "dazePct": 98.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.8,
+              "dazePct": 103.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.8,
+              "dazePct": 107.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.8,
+              "dazePct": 111.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.8,
+              "dazePct": 116,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152.8,
+              "dazePct": 120.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.8,
+              "dazePct": 124.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 170.8,
+              "dazePct": 128.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.8,
+              "dazePct": 133.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 188.8,
+              "dazePct": 137.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 197.8,
+              "dazePct": 141.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.8,
+              "dazePct": 146.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.8,
+              "dazePct": 150.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224.8,
+              "dazePct": 154.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 233.8,
+              "dazePct": 159,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-unfaltering-zeal",
+      "type": "assist",
+      "name": "Assist Follow-Up: Unfaltering Zeal",
+      "description": "Press after Dracaene uses a Defensive Assist to activate:\nLindverne performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press to quickly chain directly into the 4th attack of Basic Attack: Thornbreak.\nDuring the skill, repeatedly press to continue slashing enemies.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 527.6,
+              "dazePct": 446.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 575.6,
+              "dazePct": 467.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 623.6,
+              "dazePct": 487.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 671.6,
+              "dazePct": 508,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 719.6,
+              "dazePct": 528.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 767.6,
+              "dazePct": 548.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 815.6,
+              "dazePct": 569.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 863.6,
+              "dazePct": 589.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 911.6,
+              "dazePct": 610,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 959.6,
+              "dazePct": 630.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1007.6,
+              "dazePct": 650.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1055.6,
+              "dazePct": 671.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1103.6,
+              "dazePct": 691.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1151.6,
+              "dazePct": 712,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1199.6,
+              "dazePct": 732.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1247.6,
+              "dazePct": 752.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-blades-path",
+      "type": "assist",
+      "name": "Quick Assist: Blade's Path",
+      "description": "When the active character is launched, press to activate:\nEldreda launches a series of attacks forward, dealing Genesis Flare DMG.\nAfter using this skill, press to chain directly into the 4th attack of Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.3,
+              "dazePct": 82.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.2,
+              "dazePct": 86.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.1,
+              "dazePct": 90.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110,
+              "dazePct": 93.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 97.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.8,
+              "dazePct": 101.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.7,
+              "dazePct": 105.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 141.6,
+              "dazePct": 109.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.5,
+              "dazePct": 112.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.4,
+              "dazePct": 116.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.3,
+              "dazePct": 120.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.2,
+              "dazePct": 124.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.1,
+              "dazePct": 128.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189,
+              "dazePct": 131.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 196.9,
+              "dazePct": 135.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204.8,
+              "dazePct": 139.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-unwavering-devotion",
+      "type": "assist",
+      "name": "Assist Follow-Up: Unwavering Devotion",
+      "description": "Press after Dracaene uses a Defensive Assist to activate:\nEldreda performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press to chain directly into the 4th attack of Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 482,
+              "dazePct": 406.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 525.9,
+              "dazePct": 424.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 569.8,
+              "dazePct": 443.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 613.7,
+              "dazePct": 461.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 657.6,
+              "dazePct": 480.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 701.5,
+              "dazePct": 498.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 745.4,
+              "dazePct": 517.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 789.3,
+              "dazePct": 535.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 833.2,
+              "dazePct": 554.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 877.1,
+              "dazePct": 572.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 921,
+              "dazePct": 591.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 964.9,
+              "dazePct": 609.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1008.8,
+              "dazePct": 628.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1052.7,
+              "dazePct": 646.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1096.6,
+              "dazePct": 665.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1140.5,
+              "dazePct": 683.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-vow-of-protection",
+      "type": "assist",
+      "name": "Defensive Assist: Vow of Protection",
+      "description": "When the on-field character is about to be attacked, press to activate:\nDracaene parries enemy attacks, accumulating a large amount of Daze.\nWhen Lindverne or Eldreda is on the field, this skill can also be activated by switching to the next character.\nWhen Sunbringer is in the squad, squad members are given higher priority for triggering Defensive Assists. When is pressed to switch to the next character just before the on-field character is attacked, Dracaene's Defensive Assist priority is further increased.\nThis skill has excellent parry capabilities, reducing the consumption of Assist Points when blocking powerful attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "counter-assist-bastion-of-hope",
+      "type": "assist",
+      "name": "Counter Assist: Bastion of Hope",
+      "description": "When Sunbringer or the on-field character is about to be hit by certain enemies' Control Skills, press to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal Genesis Flare DMG.\nWhen pressing to switch to the next character, Dracaene's priority for triggering a Counter Assist is further increased.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 842.1,
+              "dazePct": 612.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 918.7,
+              "dazePct": 640.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 995.3,
+              "dazePct": 668.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1071.9,
+              "dazePct": 696.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1148.5,
+              "dazePct": 724,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1225.1,
+              "dazePct": 751.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1301.7,
+              "dazePct": 779.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1378.3,
+              "dazePct": 807.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1454.9,
+              "dazePct": 835.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1531.5,
+              "dazePct": 863.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1608.1,
+              "dazePct": 891.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1684.7,
+              "dazePct": 919.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1761.3,
+              "dazePct": 947.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1837.9,
+              "dazePct": 975.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1914.5,
+              "dazePct": 1003,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1991.1,
+              "dazePct": 1030.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-lighthouse-in-the-sky",
+      "type": "assist",
+      "name": "Assist Follow-Up: Lighthouse in the Sky",
+      "description": "After performing a Counter Assist, press to activate:\nDracaene deals massive Genesis Flare DMG, directly applying 1 stack of to enemies hit.\nAfter using this skill, automatically follow up with Eldreda's or Lindverne's Assist Follow-Up. When a heavy attack from this automatic Assist Follow-Up hits an enemy with Gash, if Sunbringer is the active Agent and does not have max , consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 169,
+              "dazePct": 124.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.4,
+              "dazePct": 130,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.8,
+              "dazePct": 135.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.2,
+              "dazePct": 141.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230.6,
+              "dazePct": 147.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 246,
+              "dazePct": 152.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 261.4,
+              "dazePct": 158.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 276.8,
+              "dazePct": 164.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 292.2,
+              "dazePct": 169.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.6,
+              "dazePct": 175.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 323,
+              "dazePct": 181.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 338.4,
+              "dazePct": 187,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 353.8,
+              "dazePct": 192.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 369.2,
+              "dazePct": 198.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 384.6,
+              "dazePct": 204.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 400,
+              "dazePct": 209.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-nightburn",
+      "type": "special",
+      "name": "Special Attack: Nightburn",
+      "description": "Press to activate:\nSwitch to Lindverne and launch an attack, dealing Genesis Flare DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.7,
+              "dazePct": 52.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.7,
+              "dazePct": 54.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.7,
+              "dazePct": 57.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.7,
+              "dazePct": 59.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.7,
+              "dazePct": 61.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.7,
+              "dazePct": 64.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.7,
+              "dazePct": 66.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.7,
+              "dazePct": 69.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.7,
+              "dazePct": 71.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.7,
+              "dazePct": 73.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.7,
+              "dazePct": 76.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.7,
+              "dazePct": 78.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.7,
+              "dazePct": 81.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.7,
+              "dazePct": 83.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.7,
+              "dazePct": 85.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.7,
+              "dazePct": 88.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-nightburn-dawnrise",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Nightburn - Dawnrise",
+      "description": "With enough Sharpness, press to activate:\nSwitch to Lindverne and launch a coordinated attack with Eldreda, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with while Sunbringer is the active Agent and has not reached its maximum, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 701.9,
+              "dazePct": 431.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 765.8,
+              "dazePct": 450.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 829.7,
+              "dazePct": 470.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 893.6,
+              "dazePct": 489.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 957.5,
+              "dazePct": 509.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1021.4,
+              "dazePct": 529.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1085.3,
+              "dazePct": 548.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1149.2,
+              "dazePct": 568.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1213.1,
+              "dazePct": 587.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1277,
+              "dazePct": 607.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1340.9,
+              "dazePct": 627.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1404.8,
+              "dazePct": 646.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1468.7,
+              "dazePct": 666.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1532.6,
+              "dazePct": 685.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1596.5,
+              "dazePct": 705.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1660.4,
+              "dazePct": 725.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-nightburn-dawnrise-modified",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Nightburn - Dawnrise (Modified)",
+      "description": "With enough Sharpness, after the final attack of Basic Attack: Flagbearer, or after Dodge Counter: Frostflame Edge, Assist Follow-Up: Unwavering Devotion, Ultimate: \"This Wish, Shall Reshape the World\", Chain Attack: \"In the Name of Sunbringer\", or EX Special Attack: Kindled Light - Fading Darkness (Modified), press to activate:\nSwitch Lindverne onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with , if has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 762.3,
+              "dazePct": 455.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 831.6,
+              "dazePct": 476,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 900.9,
+              "dazePct": 496.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 970.2,
+              "dazePct": 517.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1039.5,
+              "dazePct": 538.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1108.8,
+              "dazePct": 558.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1178.1,
+              "dazePct": 579.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1247.4,
+              "dazePct": 600.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1316.7,
+              "dazePct": 620.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1386,
+              "dazePct": 641.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1455.3,
+              "dazePct": 662.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1524.6,
+              "dazePct": 683,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1593.9,
+              "dazePct": 703.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1663.2,
+              "dazePct": 724.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1732.5,
+              "dazePct": 745.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1801.8,
+              "dazePct": 765.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-nightburn-eternal-darknesss-demise",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Nightburn - Eternal Darkness's Demise",
+      "description": "With Chain Teeth, press Template:EXSB to activate:\nConsume Chain Teeth to switch in Lindverne and launch a powerful coordinated attack involving all three Sunbringers, dealing massive Genesis Flare DMG.\nAfter using this skill, press to quickly chain into the 4th attack of Basic Attack: Thornbreak.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 961.5,
+              "dazePct": 638.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1049,
+              "dazePct": 667.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1136.5,
+              "dazePct": 696.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1224,
+              "dazePct": 725.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1311.5,
+              "dazePct": 754.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1399,
+              "dazePct": 783.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1486.5,
+              "dazePct": 812.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1574,
+              "dazePct": 841.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1661.5,
+              "dazePct": 870.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1749,
+              "dazePct": 900,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1836.5,
+              "dazePct": 929.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1924,
+              "dazePct": 958.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2011.5,
+              "dazePct": 987.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2099,
+              "dazePct": 1016.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2186.5,
+              "dazePct": 1045.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2274,
+              "dazePct": 1074.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-kindled-light",
+      "type": "special",
+      "name": "Special Attack: Kindled Light",
+      "description": "Press to activate:\nSwitch to Eldreda and launch an attack, dealing Genesis Flare DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55.6,
+              "dazePct": 53.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.7,
+              "dazePct": 55.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.8,
+              "dazePct": 58.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.9,
+              "dazePct": 60.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76,
+              "dazePct": 63.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.1,
+              "dazePct": 65.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.2,
+              "dazePct": 68.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.3,
+              "dazePct": 70.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.4,
+              "dazePct": 73.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.5,
+              "dazePct": 75.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.6,
+              "dazePct": 78.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.7,
+              "dazePct": 80.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.8,
+              "dazePct": 83.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121.9,
+              "dazePct": 85.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127,
+              "dazePct": 88.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.1,
+              "dazePct": 90.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-kindled-light-fading-darkness",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Kindled Light - Fading Darkness",
+      "description": "With enough Sharpness, press to activate:\nSwitch to Eldreda and launch a coordinated attack with Lindverne, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with while Sunbringer is the active Agent and Wishfire has not reached its maximum, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of Maim on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 691.1,
+              "dazePct": 402.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 754,
+              "dazePct": 420.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 816.9,
+              "dazePct": 439.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 879.8,
+              "dazePct": 457.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 942.7,
+              "dazePct": 475.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1005.6,
+              "dazePct": 494.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1068.5,
+              "dazePct": 512.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1131.4,
+              "dazePct": 530.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1194.3,
+              "dazePct": 549,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1257.2,
+              "dazePct": 567.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1320.1,
+              "dazePct": 585.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1383,
+              "dazePct": 603.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1445.9,
+              "dazePct": 622.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1508.8,
+              "dazePct": 640.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1571.7,
+              "dazePct": 658.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1634.6,
+              "dazePct": 677.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-kindled-light-fading-darkness-modified",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Kindled Light - Fading Darkness (Modified)",
+      "description": "With enough Sharpness, after the final attack of Basic Attack: Thornbreak, or after Dodge Counter: Rising Embers, Assist Follow-Up: Unfaltering Zeal, Ultimate: \"Face the Road Ahead, Together\", Chain Attack: \"A Dream for All\", or EX Special Attack: Nightburn - Dawnrise (Modified), press to activate:\nSwitch Eldreda onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with Gash, if Wishfire has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of Maim on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 711.6,
+              "dazePct": 410.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 776.3,
+              "dazePct": 428.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 841,
+              "dazePct": 447.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 905.7,
+              "dazePct": 466.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 970.4,
+              "dazePct": 485,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1035.1,
+              "dazePct": 503.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1099.8,
+              "dazePct": 522.4,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1164.5,
+              "dazePct": 541.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1229.2,
+              "dazePct": 559.8,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1293.9,
+              "dazePct": 578.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1358.6,
+              "dazePct": 597.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1423.3,
+              "dazePct": 615.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1488,
+              "dazePct": 634.6,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1552.7,
+              "dazePct": 653.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1617.4,
+              "dazePct": 672,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1682.1,
+              "dazePct": 690.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-a-dream-for-all",
+      "type": "chain",
+      "name": "Chain Attack: \"A Dream for All\"",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLindverne launches an attack, assisted by Eldreda, dealing Genesis Flare DMG. Lindverne remains on the field afterward.\nWhen the heavy attack hits an enemy with , if has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.\nWhen Lindverne triggers a Stun Chain Attack window, Lindverne can be selected to activate this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 895.5,
+              "dazePct": 271.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977,
+              "dazePct": 283.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1058.5,
+              "dazePct": 296.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1140,
+              "dazePct": 308.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1221.5,
+              "dazePct": 320.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1303,
+              "dazePct": 333.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1384.5,
+              "dazePct": 345.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1466,
+              "dazePct": 358.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1547.5,
+              "dazePct": 370.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1629,
+              "dazePct": 382.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1710.5,
+              "dazePct": 395.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1792,
+              "dazePct": 407.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1873.5,
+              "dazePct": 420.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1955,
+              "dazePct": 432.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2036.5,
+              "dazePct": 444.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2118,
+              "dazePct": 457.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-face-the-road-ahead-together",
+      "type": "ultimate",
+      "name": "Ultimate: \"Face the Road Ahead, Together\"",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLindverne launches a Coordinated Attack with Eldreda and Dracaene, dealing massive Genesis Flare DMG, with Lindverne remaining on-field.\nAfter using this skill, if Sunbringer already has , Flag Order is converted into . If Sunbringer has no Flag Order and the skill hits a Stunned enemy, Sunbringer gains the effect: The next time Sunbringer gains Flag Order, the Preparations effect is consumed, converting Flag Order into Wishcore. This effect does not stack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1417.4,
+              "dazePct": 317.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1546.3,
+              "dazePct": 331.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1675.2,
+              "dazePct": 346.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1804.1,
+              "dazePct": 360.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1933,
+              "dazePct": 375.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2061.9,
+              "dazePct": 389.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2190.8,
+              "dazePct": 404.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2319.7,
+              "dazePct": 418.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2448.6,
+              "dazePct": 433.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2577.5,
+              "dazePct": 447.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2706.4,
+              "dazePct": 462.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2835.3,
+              "dazePct": 476.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2964.2,
+              "dazePct": 491.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3093.1,
+              "dazePct": 505.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3222,
+              "dazePct": 520.2,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3350.9,
+              "dazePct": 534.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-in-the-name-of-sunbringer",
+      "type": "chain",
+      "name": "Chain Attack: \"In the Name of Sunbringer\"",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nEldreda launches an attack, assisted by Lindverne, dealing Genesis Flare DMG. Eldreda remains on the field afterward.\nAfter using this skill, press to chain directly into the 4th attack of Basic Attack: Flagbearer.\nWhen the heavy attack hits an enemy with while Sunbringer is the active Agent, and is not at maximum, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill.\nWhen Eldreda triggers a Stun Chain Attack window, Eldreda can be selected to activate this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 895.5,
+              "dazePct": 271.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977,
+              "dazePct": 283.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1058.5,
+              "dazePct": 296.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1140,
+              "dazePct": 308.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1221.5,
+              "dazePct": 320.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1303,
+              "dazePct": 333.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1384.5,
+              "dazePct": 345.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1466,
+              "dazePct": 358.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1547.5,
+              "dazePct": 370.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1629,
+              "dazePct": 382.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1710.5,
+              "dazePct": 395.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1792,
+              "dazePct": 407.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1873.5,
+              "dazePct": 420.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1955,
+              "dazePct": 432.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2036.5,
+              "dazePct": 444.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2118,
+              "dazePct": 457.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-this-wish-shall-reshape-the-world",
+      "type": "ultimate",
+      "name": "Ultimate: \"This Wish, Shall Reshape the World\"",
+      "description": "With , press Template:UltSB to activate:\nEldreda attacks using spatial distortion, then delivers a finishing move, dealing Genesis Flare DMG and removing all from enemies to trigger 1 instance of .\nUpon activating this skill, increase the Stun duration of all Stunned enemies by 1s. This effect can only trigger once per Stun and does not stack with similar effects.\nWhen both Wishcore and Decibels are sufficient, this skill takes priority.\nThis skill is not counted as a heavy attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1153.7,
+              "dazePct": 663.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1258.6,
+              "dazePct": 693.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1363.5,
+              "dazePct": 724.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1468.4,
+              "dazePct": 754.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1573.3,
+              "dazePct": 784.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1678.2,
+              "dazePct": 814.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1783.1,
+              "dazePct": 844.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1888,
+              "dazePct": 875.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1992.9,
+              "dazePct": 905.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2097.8,
+              "dazePct": 935.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2202.7,
+              "dazePct": 965.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2307.6,
+              "dazePct": 995.9,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2412.5,
+              "dazePct": 1026.1,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2517.4,
+              "dazePct": 1056.3,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2622.3,
+              "dazePct": 1086.5,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2727.2,
+              "dazePct": 1116.7,
+              "scaling": "def",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 22% and ignoring 11% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.22,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 22% and ignoring 11% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 25% and ignoring 12.5% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.25,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 25% and ignoring 12.5% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 28% and ignoring 14% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.28,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 28% and ignoring 14% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 31% and ignoring 15.5% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.31,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 31% and ignoring 15.5% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 34% and ignoring 17% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.34,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 34% and ignoring 17% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 37% and ignoring 18.5% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.37,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 37% and ignoring 18.5% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 40% and ignoring 20% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no , , or , 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates , with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of , directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.0034999999999999996,
+            "condition": "For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critRate",
+            "value": 0.4,
+            "condition": "Upon entering combat, Sunbringer gains the effect, increasing CRIT Rate by 40% and ignoring 20% of the target's DEF when dealing DMG.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.2,
+            "condition": "Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Dream Manifestation = Genesis Reconstruction"
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "The Reclusive Void Hunter",
+      "description": "Upon entering the battlefield, Sunbringer immediately gains 120 Wishfire. This effect can trigger once every 180s in Investigation Zone mode.\nWhen an enemy is defeated, Sunbringer gains 80 Wishfire. This effect can trigger once every 60s.\nSunbringer's Gash Buildup Rate increases by 10%, and DMG dealt by skills ignores 15% of the enemy's Fire DMG RES.",
+      "effects": [
+        {
+          "stat": "resIgnore",
+          "value": 0.15,
+          "condition": "Sunbringer's Gash Buildup Rate increases by 10%, and DMG dealt by skills ignores 15% of the enemy's Fire DMG RES.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Heir's Rebel Flag",
+      "description": "When Sunbringer hits enemies with other skills and deals Sharp DMG,\nthe target also accumulates Embermark equal to 30% of the actual DMG dealt.\nWhen any Agent in the squad deals Maim DMG or Sunbringer causes enemies to accumulate Embermark, the amount of Embermark additionally accumulated increases by 35%.\nAfter performing Basic Attack: Flagbearer - Gathering Blades, Sunbringer recovers an additional 200 Decibels.\nSunbringer's maximum Decibels increase by 1,000.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Three Glimmers of Hope",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "The Devotee's Phantom",
+      "description": "DMG dealt by Sunbringer increases by 10%.\nUpon entering the battlefield, Sunbringer immediately gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone mode.\nAfter Sunbringer performs Basic Attack: Flagbearer - Gathering Blades for the first time, the next time EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" causes the target to accumulate Embermark, the bonus to Embermark accumulation from this skill increases by an additional 65%.\nThis effect can instead trigger once every 180s thereafter in Investigation Zone mode.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "DMG dealt by Sunbringer increases by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Where We Belong",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "The Hope of Day Break",
+      "description": "DMG dealt by Sunbringer's skills ignores 15% of the target's DEF.\nUpon entering the battlefield, Sunbringer gains 1 additional instance of the Preparation effect. This effect can instead trigger once every 180s in Investigation Zone mode.\nAfter Sunbringer uses Ultimate: \"This Wish, Shall Reshape the World\" to trigger Emberburst, a special EX Special Attack: Kindled Light - Torch of Eternal Day quickly follows without consuming Flag Order.\nThis EX Special Attack: Kindled Light - Torch of Eternal Day deals no actual DMG but directly applies Embermark to the target equal to 80% of the Embermark accumulated on the target from the current Ultimate: \"This Wish, Shall Reshape the World\". All Embermark on the target is then removed, triggering Emberburst once.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.15,
+          "condition": "DMG dealt by Sunbringer's skills ignores 15% of the target's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "sunbringer",
+  "gameId": 1601,
+  "nameKo": "태양을 가져온 자",
+  "nameEn": "Sunbringer",
+  "icon": "/ui/zzz/IconRoleCircle1601.png",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "armorer",
+  "stats": {
+    "base": {
+      "hp": 461,
+      "atk": 101,
+      "impact": 93,
+      "def": 35,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 0,
+      "anomalyProficiency": 77,
+      "anomalyMastery": 78
+    },
+    "growth": {
+      "hp": 62.5913,
+      "atk": 5.8479,
+      "def": 4.8155
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 317,
+        "atk": 36,
+        "def": 24
+      },
+      {
+        "hp": 633,
+        "atk": 72,
+        "def": 49
+      },
+      {
+        "hp": 950,
+        "atk": 108,
+        "def": 73
+      },
+      {
+        "hp": 1266,
+        "atk": 144,
+        "def": 97
+      },
+      {
+        "hp": 1583,
+        "atk": 180,
+        "def": 122
+      }
+    ],
+    "core": [
+      {
+        "critRate": 0
+      },
+      {
+        "critRate": 0.048
+      },
+      {
+        "critRate": 0.096
+      },
+      {
+        "critRate": 0.144
+      },
+      {
+        "critRate": 0.192
+      },
+      {
+        "critRate": 0.24
+      },
+      {
+        "critRate": 0.288
+      }
+    ]
+  }
+}

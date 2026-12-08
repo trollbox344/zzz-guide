@@ -1,0 +1,3477 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-sweeping-edge",
+      "type": "basic",
+      "name": "Basic Attack: Sweeping Edge",
+      "description": "Press to activate:\nPerforms up to five attacks against enemies ahead, dealing Ice DMG.\nAfter landing the fifth hit's downward attack, and with sufficient Trial by Cold, keep holding or to chain into EX Special Attack: Execution - Merciless Judgment.\nEnters the Bound Absolution state after throwing the cape during the fourth hit.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 49.8,
+              "dazePct": 33.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 103.2,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 190.9,
+              "dazePct": 124.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 204.7,
+              "dazePct": 136.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 241.5,
+              "dazePct": 160.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 54.4,
+              "dazePct": 35.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 112.6,
+              "dazePct": 72.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 208.3,
+              "dazePct": 130.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 223.4,
+              "dazePct": 142.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 263.5,
+              "dazePct": 167.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59,
+              "dazePct": 37,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 122,
+              "dazePct": 75.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 225.7,
+              "dazePct": 136.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 242.1,
+              "dazePct": 148.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 285.5,
+              "dazePct": 175,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.6,
+              "dazePct": 38.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 131.4,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 243.1,
+              "dazePct": 142,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 260.8,
+              "dazePct": 154.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 307.5,
+              "dazePct": 182.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68.2,
+              "dazePct": 40.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 140.8,
+              "dazePct": 81.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 260.5,
+              "dazePct": 147.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 279.5,
+              "dazePct": 161.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 329.5,
+              "dazePct": 189.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.8,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 150.2,
+              "dazePct": 85.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 277.9,
+              "dazePct": 153.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 298.2,
+              "dazePct": 167.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 351.5,
+              "dazePct": 196.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 77.4,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 159.6,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 295.3,
+              "dazePct": 159.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 316.9,
+              "dazePct": 173.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 373.5,
+              "dazePct": 204.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 169,
+              "dazePct": 91.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 312.7,
+              "dazePct": 164.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 335.6,
+              "dazePct": 179.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 395.5,
+              "dazePct": 211.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.6,
+              "dazePct": 46.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 178.4,
+              "dazePct": 94.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 330.1,
+              "dazePct": 170.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 354.3,
+              "dazePct": 185.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 417.5,
+              "dazePct": 218.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 91.2,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 187.8,
+              "dazePct": 97.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 347.5,
+              "dazePct": 176.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 373,
+              "dazePct": 192.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 439.5,
+              "dazePct": 226.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.8,
+              "dazePct": 49.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 197.2,
+              "dazePct": 101.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 364.9,
+              "dazePct": 181.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 391.7,
+              "dazePct": 198.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 461.5,
+              "dazePct": 233.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100.4,
+              "dazePct": 51.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 206.6,
+              "dazePct": 104.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 382.3,
+              "dazePct": 187.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 410.4,
+              "dazePct": 204.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 483.5,
+              "dazePct": 240.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 105,
+              "dazePct": 53,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 216,
+              "dazePct": 107.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 399.7,
+              "dazePct": 193.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 429.1,
+              "dazePct": 210.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 505.5,
+              "dazePct": 248,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 109.6,
+              "dazePct": 54.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 225.4,
+              "dazePct": 110.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 417.1,
+              "dazePct": 199,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 447.8,
+              "dazePct": 216.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 527.5,
+              "dazePct": 255.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 114.2,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 234.8,
+              "dazePct": 113.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 434.5,
+              "dazePct": 204.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 466.5,
+              "dazePct": 223.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 549.5,
+              "dazePct": 262.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 118.8,
+              "dazePct": 57.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 244.2,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 451.9,
+              "dazePct": 210.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 485.2,
+              "dazePct": 229.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 571.5,
+              "dazePct": 269.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-whirling-blade",
+      "type": "basic",
+      "name": "Basic Attack: Whirling Blade",
+      "description": "Hold to activate:\nPromeia leaps into the air and attacks, throwing her cape beside the enemy and entering the Bound Absolution state, dealing Ice DMG.\nHitting enemies does not accumulate Corrosive Chill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 175.5,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 191.5,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 207.5,
+              "dazePct": 90.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 223.5,
+              "dazePct": 93.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 239.5,
+              "dazePct": 97.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 255.5,
+              "dazePct": 101.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 271.5,
+              "dazePct": 105.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 287.5,
+              "dazePct": 109.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 303.5,
+              "dazePct": 112.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 319.5,
+              "dazePct": 116.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 335.5,
+              "dazePct": 120.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 351.5,
+              "dazePct": 124.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 367.5,
+              "dazePct": 128.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 383.5,
+              "dazePct": 131.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 399.5,
+              "dazePct": 135.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 415.5,
+              "dazePct": 139.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bound-absolution",
+      "type": "basic",
+      "name": "Bound Absolution",
+      "description": "When using certain skills, Promeia throws her cape to continuously slice enemies, dealing Ice DMG. Does not accumulate Corrosive Chill upon hit.\nWhile the cape remains out, Promeia can walk slowly.\nPress or during this period to immediately follow up with the 5th hit of Basic Attack: Sweeping Edge.\nIf attacked during this period, Promeia triggers a Perfect Dodge automatically. The dodge can trigger once every 20s.",
+      "levels": []
+    },
+    {
+      "id": "dodge-veiled-step",
+      "type": "dodge",
+      "name": "Dodge: Veiled Step",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-grim-reap",
+      "type": "dodge",
+      "name": "Dash Attack: Grim Reap",
+      "description": "Press during a dodge to activate:\nDelivers a quick attack forward, dealing Ice DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.3,
+              "dazePct": 23.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.5,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.7,
+              "dazePct": 26.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.9,
+              "dazePct": 27.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.1,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.3,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.5,
+              "dazePct": 30.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.7,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97.9,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.1,
+              "dazePct": 33.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.3,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.5,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.7,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.9,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.1,
+              "dazePct": 39.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.3,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-soaring-bat",
+      "type": "dodge",
+      "name": "Dodge Counter: Soaring Bat",
+      "description": "Press during a Perfect Dodge to activate:\nUnleashes consecutive attacks against the target, dealing Ice DMG.\nAfter using this skill, it can be immediately followed up with the 5th hit of Basic Attack: Sweeping Edge.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.7,
+              "dazePct": 243.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 366.3,
+              "dazePct": 255,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 396.9,
+              "dazePct": 266.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 427.5,
+              "dazePct": 277.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 458.1,
+              "dazePct": 288.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 488.7,
+              "dazePct": 299.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 519.3,
+              "dazePct": 310.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 549.9,
+              "dazePct": 321.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 580.5,
+              "dazePct": 332.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 611.1,
+              "dazePct": 343.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 641.7,
+              "dazePct": 354.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672.3,
+              "dazePct": 366,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 702.9,
+              "dazePct": 377.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 733.5,
+              "dazePct": 388.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 764.1,
+              "dazePct": 399.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 794.7,
+              "dazePct": 410.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-ambushing-strike",
+      "type": "assist",
+      "name": "Quick Assist: Ambushing Strike",
+      "description": "When the active character is launched, press to activate:\nUnleashes consecutive attacks against the target, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.1,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.3,
+              "dazePct": 70.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.5,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.7,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.9,
+              "dazePct": 79.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115.1,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.3,
+              "dazePct": 85.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.5,
+              "dazePct": 88.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.7,
+              "dazePct": 91.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.9,
+              "dazePct": 94.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.1,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 158.3,
+              "dazePct": 101.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165.5,
+              "dazePct": 104.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.7,
+              "dazePct": 107.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.9,
+              "dazePct": 110.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 187.1,
+              "dazePct": 113.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-injunction",
+      "type": "assist",
+      "name": "Defensive Assist: Injunction",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-intercepting-strike",
+      "type": "assist",
+      "name": "Assist Follow-Up: Intercepting Strike",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes consecutive attacks against the target, dealing Ice DMG.\nAfter using this skill, it can be immediately followed up with the 5th hit of Basic Attack: Sweeping Edge.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469,
+              "dazePct": 346.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 511.7,
+              "dazePct": 362.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 554.4,
+              "dazePct": 378.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 597.1,
+              "dazePct": 394.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 639.8,
+              "dazePct": 409.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 682.5,
+              "dazePct": 425.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 725.2,
+              "dazePct": 441.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 767.9,
+              "dazePct": 457.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 810.6,
+              "dazePct": 473.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 853.3,
+              "dazePct": 488.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 896,
+              "dazePct": 504.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 938.7,
+              "dazePct": 520.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 981.4,
+              "dazePct": 536.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1024.1,
+              "dazePct": 552.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1066.8,
+              "dazePct": 567.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1109.5,
+              "dazePct": 583.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-execution-cold-flash",
+      "type": "special",
+      "name": "Special Attack: Execution - Cold Flash",
+      "description": "Press to activate:\nLaunches a flying blade attack, dealing Ice DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.8,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.5,
+              "dazePct": 56.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.2,
+              "dazePct": 59.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.9,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 174.6,
+              "dazePct": 64.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.3,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 198,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209.7,
+              "dazePct": 71.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221.4,
+              "dazePct": 74.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 233.1,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 244.8,
+              "dazePct": 79.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 256.5,
+              "dazePct": 81.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268.2,
+              "dazePct": 84.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 279.9,
+              "dazePct": 86.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 291.6,
+              "dazePct": 89.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 303.3,
+              "dazePct": 91.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-execution-glacial-death",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Execution - Glacial Death",
+      "description": "With enough Energy, press to activate:\nPerforms a flying blade attack, throwing her cape beside the enemy and entering the Bound Absolution state, dealing Ice DMG.\nIf attacked by an enemy shortly after using the move, automatically chains into EX Special Attack: Execution - Shrouded in Shadow.\nUpon use, Promeia gains the Absolute Order effect.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 79.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 86.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 93.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 101.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 108.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 115.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 123.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 130.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 137.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 145,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 152.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 159.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 166.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 174.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 181.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Blade Throw Total",
+              "dmgPct": 188.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-execution-descending-frost",
+      "type": "special",
+      "name": "Special Attack: Execution - Descending Frost",
+      "description": "While under the Absolute Order effect, press or while in the Bound Absolution state to activate:\nLeaps toward the enemy, retrieving the cape while performing a descending attack that deals Ice DMG.\nAfter landing, if Promeia possesses Trial by Cold, keep holding or to chain into EX Special Attack: Execution - Merciless Judgment.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 383.8,
+              "dazePct": 274.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 418.7,
+              "dazePct": 286.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.6,
+              "dazePct": 299.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 488.5,
+              "dazePct": 311.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 523.4,
+              "dazePct": 324.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 558.3,
+              "dazePct": 336.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 593.2,
+              "dazePct": 349.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 628.1,
+              "dazePct": 361.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663,
+              "dazePct": 374.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 697.9,
+              "dazePct": 386.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 732.8,
+              "dazePct": 399.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 767.7,
+              "dazePct": 411.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 802.6,
+              "dazePct": 424.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 837.5,
+              "dazePct": 436.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 872.4,
+              "dazePct": 449.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 907.3,
+              "dazePct": 461.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-execution-layered-frost",
+      "type": "special",
+      "name": "Special Attack: Execution - Layered Frost",
+      "description": "After triggering EX Special Attack: Execution - Shrouded in Shadow, press or to activate:\nQuickly launches a flurry of attacks, then leaps toward the enemy, retrieving the cape while performing a more powerful downward attack that deals Ice DMG.\nAfter landing, if Promeia possesses Trial by Cold, keep holding or to chain into EX Special Attack: Execution - Merciless Judgment.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 608.2,
+              "dazePct": 450.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 12.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663.5,
+              "dazePct": 471.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 13.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 718.8,
+              "dazePct": 491.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 14.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 774.1,
+              "dazePct": 512.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 15.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 829.4,
+              "dazePct": 532.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 16.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 884.7,
+              "dazePct": 553.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 17.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 940,
+              "dazePct": 573.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 18.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 995.3,
+              "dazePct": 594.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 19.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1050.6,
+              "dazePct": 614.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 20.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1105.9,
+              "dazePct": 635.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 22,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1161.2,
+              "dazePct": 655.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 23.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1216.5,
+              "dazePct": 676.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 24.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1271.8,
+              "dazePct": 696.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 25.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1327.1,
+              "dazePct": 717.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 26.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1382.4,
+              "dazePct": 737.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 27.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1437.7,
+              "dazePct": 758.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Blade Slash Total",
+              "dmgPct": 28.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-execution-merciless-judgment",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Execution - Merciless Judgment",
+      "description": "With enough Trial by Cold and after performing the final hit of Basic Attack: Sweeping Edge, Special Attack: Execution - Descending Frost, or Special Attack: Execution - Layered Frost, keep holding or after landing to activate:\nQuickly leaps back while unleashing a more powerful finishing move, dealing Ice DMG.\nHitting enemies does not accumulate Corrosive Chill.\nAfter using this skill, hold or , or press to immediately follow up with the 5th hit of Basic Attack: Sweeping Edge.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 512.3,
+              "dazePct": 121.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 558.9,
+              "dazePct": 127.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 605.5,
+              "dazePct": 132.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 652.1,
+              "dazePct": 138.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 698.7,
+              "dazePct": 144,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 745.3,
+              "dazePct": 149.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 791.9,
+              "dazePct": 155.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 838.5,
+              "dazePct": 160.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 885.1,
+              "dazePct": 166.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 931.7,
+              "dazePct": 172,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 978.3,
+              "dazePct": 177.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1024.9,
+              "dazePct": 183.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1071.5,
+              "dazePct": 188.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1118.1,
+              "dazePct": 194.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1164.7,
+              "dazePct": 200,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1211.3,
+              "dazePct": 205.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-hanging-judgment",
+      "type": "chain",
+      "name": "Chain Attack: Hanging Judgment",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nThrows flying blades and hangs upside down above the enemy, unleashing a flurry of attacks and ending with a finishing move, dealing massive Ice DMG.\nWhen the heavy attack hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 100% Attribute Anomaly DMG of the corresponding attribute.\nAfter using this skill, it can be immediately followed up with the 5th hit of Basic Attack: Sweeping Edge.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 830.8,
+              "dazePct": 264.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 906.4,
+              "dazePct": 276.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 982,
+              "dazePct": 288.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1057.6,
+              "dazePct": 300.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1133.2,
+              "dazePct": 312.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1208.8,
+              "dazePct": 324.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1284.4,
+              "dazePct": 336.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1360,
+              "dazePct": 348.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1435.6,
+              "dazePct": 360.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1511.2,
+              "dazePct": 373,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1586.8,
+              "dazePct": 385.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1662.4,
+              "dazePct": 397.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1738,
+              "dazePct": 409.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1813.6,
+              "dazePct": 421.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1889.2,
+              "dazePct": 433.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1964.8,
+              "dazePct": 445.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-glaciating-impalement",
+      "type": "ultimate",
+      "name": "Ultimate: Glaciating Impalement",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunches a series of forward attacks, dealing massive Ice DMG.\nWhen the heavy attack hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 250% Attribute Anomaly DMG of the corresponding attribute.\nAfter using this skill, it can be immediately followed up with the 5th hit of Basic Attack: Sweeping Edge.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1538.4,
+              "dazePct": 249.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1678.3,
+              "dazePct": 260.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1818.2,
+              "dazePct": 272.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1958.1,
+              "dazePct": 283.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2098,
+              "dazePct": 295,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2237.9,
+              "dazePct": 306.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2377.8,
+              "dazePct": 317.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2517.7,
+              "dazePct": 329.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2657.6,
+              "dazePct": 340.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2797.5,
+              "dazePct": 352,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2937.4,
+              "dazePct": 363.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3077.3,
+              "dazePct": 374.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3217.2,
+              "dazePct": 386.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3357.1,
+              "dazePct": 397.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3497,
+              "dazePct": 409,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3636.9,
+              "dazePct": 420.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 330% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 385% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 435% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 485% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 535% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 585% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.\nPromeia gains a set amount of Corrosive Chill when her attacks hit enemies. When squad members trigger Freeze/Disorder, when the enemy is inflicted with Vortex, or when Promeia triggers EX Special Attack: Execution - Shrouded in Shadow, she gains an additional 5/5/5/10 Corrosive Chill, up to a maximum of 100 Corrosive Chill.\nWhen a squad member triggers and hits an enemy with Abloom, Promeia gains an additional 15 Corrosive Chill.\nWhen Corrosive Chill reaches at least 50, 50 Corrosive Chill is consumed and converted into 1 point of Trial by Cold, up to a maximum of 2 points of Trial by Cold.\nUpon entering the battlefield, Promeia gains 2 points of Trial by Cold.\nWhen the finishing move of EX Special Attack: Execution - Merciless Judgment hits an enemy afflicted with Ice Anomaly, Ether Anomaly, Electric Anomaly, Fire Anomaly, Physical Anomaly, or Wind Anomaly, it triggers Abloom once, dealing 635% Attribute Anomaly DMG of the corresponding attribute. The skill consumes 1 Trial by Cold upon activation.\nWhen Promeia triggers and hits an enemy with Abloom, she gains an additional 100 Decibels. This effect can trigger once every 0.5s. Using Ultimate: Glaciating Impalement grants Frost Oath. With Frost Oath, after using EX Special Attack: Execution - Merciless Judgment, Chain Attack: Hanging Judgment, or Ultimate: Glaciating Impalement, press or hold to consume Frost Oath and immediately follow up with Special Attack: Execution - Layered Frost. Only 1 stack of Frost Oath can be held.",
+        "effects": [
+          {
+            "stat": "anomalyProficiency",
+            "value": 1.5,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "dmgBonus",
+            "value": 0.0034999999999999996,
+            "condition": "If Promeia's initial Anomaly Mastery exceeds 150, each additional point increases her Anomaly Proficiency by 1.5 and increases the whole squad's Abloom DMG by 0.35%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Thief of Flames",
+    "additionalAbility": {
+      "name": "Additional Ability: Vessel of Ice",
+      "description": "When another character in your squad is an Anomaly or Support character:\nWhen using an EX Special Attack, Promeia's Ice Anomaly Buildup Rate increases by 30% for 30s. Repeated triggers refresh the duration.\nWhen any squad member applies the Frostbite effect to an enemy, its duration is increased by 3s.\nWhen Promeia's EX Special Attack hits an enemy, it inflicts Presumption of Guilt. When any squad member triggers Abloom on a target with Presumption of Guilt, it ignores 40% of the target's DEF. Presumption of Guilt lasts 30s, and repeated triggers refresh the duration."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Innocent Idealism",
+      "description": "When Promeia uses Ultimate: Glaciating Impalement, she gains an additional effect: if Trial by Cold points are not at maximum, gain 1 point of Trial by Cold. This effect can trigger once after using Ultimate: Glaciating Impalement.\nWhen any squad member triggers Abloom on enemies with Presumption of Guilt, it ignores an additional 20% DEF.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Faltering Conviction",
+      "description": "Promeia's Anomaly Proficiency increases by 40.\nThe multiplier of Abloom triggered by consuming Trial by Cold increases by 120%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 40,
+          "condition": "Promeia's Anomaly Proficiency increases by 40.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Cruel Moonlight",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Ruthless Accusation",
+      "description": "When Promeia triggers Abloom, she restores 5 Corrosive Chill. This effect can trigger once every 0.5s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "The Dying Moth",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "To Be Continued",
+      "description": "When Promeia consumes Trial by Cold to trigger Abloom, it triggers an additional special Abloom effect, dealing Attribute Anomaly DMG of the corresponding attribute at a fixed 200% multiplier. 5 Corrosive Chill and 100 Decibels are also restored. This effect can trigger at most once every 15s.\nIn addition, Attribute Anomaly DMG and Disorder DMG dealt by Promeia ignore 15% of enemies' All-Attribute RES.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "promeia",
+  "gameId": 1541,
+  "nameKo": "프로미아",
+  "nameEn": "Promeia",
+  "rarity": "S",
+  "attribute": "ice",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 626,
+      "atk": 126,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 114,
+      "anomalyMastery": 112
+    },
+    "growth": {
+      "hp": 84.9779,
+      "atk": 7.586,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 45,
+        "def": 34
+      },
+      {
+        "hp": 859,
+        "atk": 90,
+        "def": 68
+      },
+      {
+        "hp": 1289,
+        "atk": 134,
+        "def": 101
+      },
+      {
+        "hp": 1719,
+        "atk": 179,
+        "def": 135
+      },
+      {
+        "hp": 2149,
+        "atk": 224,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyMastery": 0
+      },
+      {
+        "atk": 0,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 36
+      },
+      {
+        "atk": 75,
+        "anomalyMastery": 36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle61.png"
+}

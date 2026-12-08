@@ -1,0 +1,3740 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-engineering-insurance",
+      "type": "basic",
+      "name": "Basic Attack: Engineering Insurance",
+      "description": "Press to activate:\nPerforms up to four attacks forward, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 26.1,
+              "dazePct": 15.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 37.8,
+              "dazePct": 20.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 73.3,
+              "dazePct": 37.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 140.9,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 28.5,
+              "dazePct": 16.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 41.3,
+              "dazePct": 21.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 80,
+              "dazePct": 39.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 153.8,
+              "dazePct": 92.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 30.9,
+              "dazePct": 17.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 44.8,
+              "dazePct": 22.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 86.7,
+              "dazePct": 41.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 166.7,
+              "dazePct": 96.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 33.3,
+              "dazePct": 18,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48.3,
+              "dazePct": 23.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 93.4,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 179.6,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 35.7,
+              "dazePct": 18.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 51.8,
+              "dazePct": 24.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 100.1,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 192.5,
+              "dazePct": 104.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 38.1,
+              "dazePct": 19.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 55.3,
+              "dazePct": 25.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 106.8,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 205.4,
+              "dazePct": 108.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 40.5,
+              "dazePct": 20.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 58.8,
+              "dazePct": 26.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 113.5,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 218.3,
+              "dazePct": 112.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 42.9,
+              "dazePct": 21.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 62.3,
+              "dazePct": 27.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 120.2,
+              "dazePct": 50.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 231.2,
+              "dazePct": 117,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 45.3,
+              "dazePct": 22,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 65.8,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126.9,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 244.1,
+              "dazePct": 121.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 47.7,
+              "dazePct": 22.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 69.3,
+              "dazePct": 29.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 133.6,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 257,
+              "dazePct": 125.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50.1,
+              "dazePct": 23.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72.8,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 140.3,
+              "dazePct": 55.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 269.9,
+              "dazePct": 129.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.5,
+              "dazePct": 24.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 76.3,
+              "dazePct": 31.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147,
+              "dazePct": 57.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 282.8,
+              "dazePct": 133.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 54.9,
+              "dazePct": 25.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 79.8,
+              "dazePct": 32.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 153.7,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 295.7,
+              "dazePct": 137.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 57.3,
+              "dazePct": 26,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 83.3,
+              "dazePct": 33.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 160.4,
+              "dazePct": 61.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 308.6,
+              "dazePct": 141.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.7,
+              "dazePct": 26.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 86.8,
+              "dazePct": 34.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 167.1,
+              "dazePct": 63,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 321.5,
+              "dazePct": 145.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.1,
+              "dazePct": 27.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90.3,
+              "dazePct": 35.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 173.8,
+              "dazePct": 64.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 334.4,
+              "dazePct": 149.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-hat-trick",
+      "type": "basic",
+      "name": "Basic Attack: Hat Trick",
+      "description": "When Norma is the active character and is in combat, she gains 1.5% Preheated Chamber per second.\nWhen Top Hat Companion is on her head, hold to activate:\nAfter firing, Norma throws out Top Hat Companion, ordering it to unleash a round of aerial fire, dealing Fire DMG and storing the current Preheated Chamber.\nWhen the skill hits an enemy, it triggers the previous character's Quick Assist. This effect can trigger once every 5s.\nOnce Top Hat Companion has been thrown out, it will accumulate and retain Preheated Chamber at the same speed on behalf of Norma. Norma does not need to stay on the field during this period.\nAfter Norma retrieves the Top Hat Companion, she immediately gains the stored Preheated Chamber.\nWhen holding , the Top Hat Companion will accelerate toward Norma.\nIf retrieving the Top Hat Companion would raise Preheated Chamber to 80% or higher, the Top Hat Companion will automatically accelerate toward Norma.\nWhen Norma switches from on field to off field while in combat, if Preheated Chamber is not full, Top Hat Companion automatically enters the battlefield.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.9,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.1,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.3,
+              "dazePct": 37.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.5,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.7,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.9,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 88.1,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.3,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.5,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.7,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.9,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.1,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.3,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.5,
+              "dazePct": 54.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.7,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.9,
+              "dazePct": 58,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-development-protocols",
+      "type": "dodge",
+      "name": "Dodge: Development Protocols",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-deadline-rush",
+      "type": "dodge",
+      "name": "Dash Attack: Deadline Rush",
+      "description": "Press during a dodge to activate:\nSpins while firing at nearby enemies, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.3,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.8,
+              "dazePct": 36.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97.3,
+              "dazePct": 38.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.8,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.3,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.8,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.3,
+              "dazePct": 44.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.8,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.3,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.8,
+              "dazePct": 49.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.3,
+              "dazePct": 50.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.8,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.3,
+              "dazePct": 54.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.8,
+              "dazePct": 55.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 187.3,
+              "dazePct": 57.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 194.8,
+              "dazePct": 58.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-compliance-testing",
+      "type": "dodge",
+      "name": "Dodge Counter: Compliance Testing",
+      "description": "Press during a Perfect Dodge to activate:\nCommands the Rumble Drill to continuously drill the target, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 313.1,
+              "dazePct": 229.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 341.6,
+              "dazePct": 239.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.1,
+              "dazePct": 250.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398.6,
+              "dazePct": 260.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 427.1,
+              "dazePct": 271.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 455.6,
+              "dazePct": 281.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 484.1,
+              "dazePct": 292.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 512.6,
+              "dazePct": 302.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 541.1,
+              "dazePct": 313.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 569.6,
+              "dazePct": 323.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 598.1,
+              "dazePct": 334.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 626.6,
+              "dazePct": 344.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655.1,
+              "dazePct": 355.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 683.6,
+              "dazePct": 365.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 712.1,
+              "dazePct": 376.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 740.6,
+              "dazePct": 386.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-roaring-backup",
+      "type": "assist",
+      "name": "Quick Assist: Roaring Backup",
+      "description": "When the active character is launched, press to activate:\nCommands the Rumble Drill to continuously attack the target, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 70.5,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83.5,
+              "dazePct": 65.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.5,
+              "dazePct": 70.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103,
+              "dazePct": 73.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.5,
+              "dazePct": 76.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.5,
+              "dazePct": 82,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129,
+              "dazePct": 84.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 135.5,
+              "dazePct": 87.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142,
+              "dazePct": 90.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 148.5,
+              "dazePct": 93.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 155,
+              "dazePct": 96,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.5,
+              "dazePct": 98.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 168,
+              "dazePct": 101.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-technological-bastion",
+      "type": "assist",
+      "name": "Defensive Assist: Technological Bastion",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nThis skill excels at parrying enemy attacks and reduces the consumption of Assist Points when the character is under intense attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-technological-suppression",
+      "type": "assist",
+      "name": "Assist Follow-Up: Technological Suppression",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes a series of attacks, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 450.8,
+              "dazePct": 332.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 491.8,
+              "dazePct": 347.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532.8,
+              "dazePct": 362.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 573.8,
+              "dazePct": 378,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 614.8,
+              "dazePct": 393.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655.8,
+              "dazePct": 408.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.8,
+              "dazePct": 423.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 737.8,
+              "dazePct": 438.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 778.8,
+              "dazePct": 454,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 819.8,
+              "dazePct": 469.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 860.8,
+              "dazePct": 484.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 901.8,
+              "dazePct": 499.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 942.8,
+              "dazePct": 514.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 983.8,
+              "dazePct": 530,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1024.8,
+              "dazePct": 545.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1065.8,
+              "dazePct": 560.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-thermal-shutdown",
+      "type": "special",
+      "name": "Special Attack: Thermal Shutdown",
+      "description": "Press to activate:\nBombards enemies, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 15,
+              "dazePct": 16.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 16.4,
+              "dazePct": 17.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 17.8,
+              "dazePct": 18.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 19.2,
+              "dazePct": 19.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 20.6,
+              "dazePct": 20.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 22,
+              "dazePct": 20.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 23.4,
+              "dazePct": 21.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 24.8,
+              "dazePct": 22.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 26.2,
+              "dazePct": 23.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 27.6,
+              "dazePct": 24.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 29,
+              "dazePct": 24.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 30.4,
+              "dazePct": 25.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 31.8,
+              "dazePct": 26.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 33.2,
+              "dazePct": 27.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 34.6,
+              "dazePct": 28.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 36,
+              "dazePct": 28.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-en-nah-barrage",
+      "type": "exSpecial",
+      "name": "EX Special Attack: En-Nah Barrage",
+      "description": "With enough Energy, press to activate:\nOperates the turret to fire continuously and launch different types of missiles based on the target's state:\nWhen the primary target is not Stunned, launches an Armor-Piercing Warhead, dealing Fire DMG and inflicting a large amount of Daze.\nWhen the primary target is Stunned, launches a High-Explosive Warhead, dealing greater Fire DMG.\nAfter using this skill, Norma gains 16% and enters the En-Nah Barrage state for 32s. While En-Nah Barrage is active, Norma deploys two En-Nah Turrets to join the battle.\nContinuing to hold extends the firing time by up to 2s, continuously consuming energy. For each 1 point of energy consumed while holding, Norma gains an additional 0.4% Preheated Chamber, and this round of En-Nah Barrage lasts 0.8s longer, up to a maximum additional duration of {CAL:2*20*0.8,1,2}s.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 205.4,
+              "dazePct": 143.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 308,
+              "dazePct": 215.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 341.4,
+              "dazePct": 172.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 130.6,
+              "dazePct": 93.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 195.9,
+              "dazePct": 140.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 216.7,
+              "dazePct": 112.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 224.1,
+              "dazePct": 150.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 336,
+              "dazePct": 225.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 372.5,
+              "dazePct": 180.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 142.5,
+              "dazePct": 98.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 213.8,
+              "dazePct": 147.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 236.4,
+              "dazePct": 117.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 242.8,
+              "dazePct": 157.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 364,
+              "dazePct": 235.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 403.6,
+              "dazePct": 188.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 154.4,
+              "dazePct": 102.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 231.7,
+              "dazePct": 153.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 256.1,
+              "dazePct": 123.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 261.5,
+              "dazePct": 163.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 392,
+              "dazePct": 245.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 434.7,
+              "dazePct": 196.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 166.3,
+              "dazePct": 106.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 249.6,
+              "dazePct": 160.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 275.8,
+              "dazePct": 128.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 280.2,
+              "dazePct": 170.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 420,
+              "dazePct": 255.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 465.8,
+              "dazePct": 204.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 178.2,
+              "dazePct": 111.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 267.5,
+              "dazePct": 166.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 295.5,
+              "dazePct": 133.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 298.9,
+              "dazePct": 176.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 448,
+              "dazePct": 265.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 496.9,
+              "dazePct": 212.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 190.1,
+              "dazePct": 115.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 285.4,
+              "dazePct": 173.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 315.2,
+              "dazePct": 138.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 317.6,
+              "dazePct": 183.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 476,
+              "dazePct": 275.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 528,
+              "dazePct": 220.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 202,
+              "dazePct": 119.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 303.3,
+              "dazePct": 179.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 334.9,
+              "dazePct": 143.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 336.3,
+              "dazePct": 190.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 504,
+              "dazePct": 285.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 559.1,
+              "dazePct": 228,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 213.9,
+              "dazePct": 124,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 321.2,
+              "dazePct": 186.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 354.6,
+              "dazePct": 149.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 355,
+              "dazePct": 196.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 532,
+              "dazePct": 295,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 590.2,
+              "dazePct": 235.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 225.8,
+              "dazePct": 128.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 339.1,
+              "dazePct": 192.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 374.3,
+              "dazePct": 154.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 373.7,
+              "dazePct": 203.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 560,
+              "dazePct": 304.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 621.3,
+              "dazePct": 243.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 237.7,
+              "dazePct": 132.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 357,
+              "dazePct": 199.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 394,
+              "dazePct": 159.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 392.4,
+              "dazePct": 209.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 588,
+              "dazePct": 314.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 652.4,
+              "dazePct": 251.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 249.6,
+              "dazePct": 136.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 374.9,
+              "dazePct": 205.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 413.7,
+              "dazePct": 164.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 411.1,
+              "dazePct": 216.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 616,
+              "dazePct": 324.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 683.5,
+              "dazePct": 259.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 261.5,
+              "dazePct": 141.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 392.8,
+              "dazePct": 212.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 433.4,
+              "dazePct": 169.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 429.8,
+              "dazePct": 223.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 644,
+              "dazePct": 334.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 714.6,
+              "dazePct": 267.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 273.4,
+              "dazePct": 145.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 410.7,
+              "dazePct": 218.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 453.1,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 448.5,
+              "dazePct": 229.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 672,
+              "dazePct": 344.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 745.7,
+              "dazePct": 275.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 285.3,
+              "dazePct": 149.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 428.6,
+              "dazePct": 225.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 472.8,
+              "dazePct": 180.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 467.2,
+              "dazePct": 236.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 700,
+              "dazePct": 354.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 776.8,
+              "dazePct": 283.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 297.2,
+              "dazePct": 154.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 446.5,
+              "dazePct": 231.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 492.5,
+              "dazePct": 185.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Shot",
+              "dmgPct": 485.9,
+              "dazePct": 242.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Armor-Piercing Warhead",
+              "dmgPct": 728,
+              "dazePct": 364.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "High-Explosive Warhead",
+              "dmgPct": 807.9,
+              "dazePct": 291.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Per Sec",
+              "dmgPct": 309.1,
+              "dazePct": 158.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot Armor-Piercing Warhead Per Sec",
+              "dmgPct": 464.4,
+              "dazePct": 238.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Extended Shot High-Explosive Warhead Per Sec",
+              "dmgPct": 512.2,
+              "dazePct": 190.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-target-practice",
+      "type": "special",
+      "name": "Special Attack: Target Practice",
+      "description": "During battle, automatically attacks enemies, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195,
+              "dazePct": 151.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.8,
+              "dazePct": 158.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230.6,
+              "dazePct": 165.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.4,
+              "dazePct": 172,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266.2,
+              "dazePct": 178.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284,
+              "dazePct": 185.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 301.8,
+              "dazePct": 192.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 319.6,
+              "dazePct": 199.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 337.4,
+              "dazePct": 206.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 355.2,
+              "dazePct": 213.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373,
+              "dazePct": 220.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 390.8,
+              "dazePct": 227.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 408.6,
+              "dazePct": 234.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 426.4,
+              "dazePct": 241,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.2,
+              "dazePct": 247.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 462,
+              "dazePct": 254.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-explosive-experiment",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Explosive Experiment",
+      "description": "When any squad member Stuns an enemy, or when Norma consumes to trigger a Chain Attack, deploys its missile bay for 8s. Repeated triggers reset the duration.\nDuring this time, En-Nah Turrets automatically attack more frequently. When performing automatic attacks, they launch different missiles based on the enemy's state:\nWhen the primary target is not Stunned, launch an Armor-Piercing Warhead, dealing Fire DMG and inflicting a large amount of Daze.\nWhen the primary target is Stunned, launch a High-Explosive Warhead, dealing greater Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 82.8,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 92.3,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 90.4,
+              "dazePct": 36.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 100.7,
+              "dazePct": 29.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 98,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 109.1,
+              "dazePct": 30.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 105.6,
+              "dazePct": 39.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 117.5,
+              "dazePct": 31.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 113.2,
+              "dazePct": 41.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 125.9,
+              "dazePct": 33.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 120.8,
+              "dazePct": 43,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 134.3,
+              "dazePct": 34.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 128.4,
+              "dazePct": 44.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 142.7,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 136,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 151.1,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 143.6,
+              "dazePct": 47.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 159.5,
+              "dazePct": 38.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 151.2,
+              "dazePct": 49.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 167.9,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 158.8,
+              "dazePct": 51,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 176.3,
+              "dazePct": 41,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 166.4,
+              "dazePct": 52.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 184.7,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 174,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 193.1,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 181.6,
+              "dazePct": 55.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 201.5,
+              "dazePct": 44.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 189.2,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 209.9,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Additional Armor-Piercing Warhead",
+              "dmgPct": 196.8,
+              "dazePct": 59,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Additional High-Explosive Warhead",
+              "dmgPct": 218.3,
+              "dazePct": 47.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-impact-drill",
+      "type": "chain",
+      "name": "Chain Attack: Impact Drill",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nCommands a swarm of Rumble Drills to deal multiple hits, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 752.7,
+              "dazePct": 198,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 821.2,
+              "dazePct": 207,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 889.7,
+              "dazePct": 216,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 958.2,
+              "dazePct": 225,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1026.7,
+              "dazePct": 234,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1095.2,
+              "dazePct": 243,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1163.7,
+              "dazePct": 252,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1232.2,
+              "dazePct": 261,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1300.7,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1369.2,
+              "dazePct": 279,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1437.7,
+              "dazePct": 288,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1506.2,
+              "dazePct": 297,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1574.7,
+              "dazePct": 306,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1643.2,
+              "dazePct": 315,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1711.7,
+              "dazePct": 324,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1780.2,
+              "dazePct": 333,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-doctrine-of-superior-firepower",
+      "type": "ultimate",
+      "name": "Ultimate: Doctrine of Superior Firepower",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nCalls in tactical artillery to bombard enemies ahead, dealing massive Fire DMG.\nUpon activation, immediately gains 30% .\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1936.5,
+              "dazePct": 792.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2112.6,
+              "dazePct": 828.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2288.7,
+              "dazePct": 864.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2464.8,
+              "dazePct": 900.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2640.9,
+              "dazePct": 936.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2817,
+              "dazePct": 973,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2993.1,
+              "dazePct": 1009.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3169.2,
+              "dazePct": 1045.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3345.3,
+              "dazePct": 1081.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3521.4,
+              "dazePct": 1117.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3697.5,
+              "dazePct": 1153.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3873.6,
+              "dazePct": 1189.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4049.7,
+              "dazePct": 1225.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4225.8,
+              "dazePct": 1261.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4401.9,
+              "dazePct": 1297.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4578,
+              "dazePct": 1334,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 0.86%, up to a maximum increase of 0.86-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 43% when they hit an enemy, up to a maximum increase of 43-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.0086,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 0.86%, up to a maximum increase of 0.86-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1%, up to a maximum increase of 1-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 50% when they hit an enemy, up to a maximum increase of 50-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.01,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1%, up to a maximum increase of 1-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.14%, up to a maximum increase of 1.14-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 57% when they hit an enemy, up to a maximum increase of 57-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.011399999999999999,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.14%, up to a maximum increase of 1.14-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.28%, up to a maximum increase of 1.28-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 64% when they hit an enemy, up to a maximum increase of 64-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.0128,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.28%, up to a maximum increase of 1.28-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.42%, up to a maximum increase of 1.42-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 71% when they hit an enemy, up to a maximum increase of 71-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.014199999999999999,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.42%, up to a maximum increase of 1.42-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.56%, up to a maximum increase of 1.56-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 78% when they hit an enemy, up to a maximum increase of 78-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.015600000000000001,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.56%, up to a maximum increase of 1.56-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.7%, up to a maximum increase of 1.7-MAX%.\nWhen initial CRIT Rate exceeds 50%, every additional 1% increases the Daze dealt by her EX Special Attack, Special Attack, and Ultimate by 85% when they hit an enemy, up to a maximum increase of 85-MAX%.\nNorma gains additional ATK based on her Sheer Force. Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.\nUpon entering the battlefield, Norma immediately gains 60% . In Investigation Zone Mode, this effect can trigger once every 180s.\nWhen Preheated Chamber is at least 80%, the next Basic Attack: Hat Trick can trigger a Quick Assist regardless of cooldown, and consumes 80% Preheated Chamber to replace the Quick Assist with a Chain Attack.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 0.017,
+            "condition": "When initial CRIT Rate exceeds 50%, every additional 1% increases her CRIT DMG by 1.7%, up to a maximum increase of 1.7-MAX%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 1.25,
+            "condition": "Every 1 point of Sheer Force increases her ATK by 1.25, up to a maximum increase of 1,200 ATK.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Precise Guidance",
+    "additionalAbility": {
+      "name": "Additional Ability: Advantage in Numbers",
+      "description": "When another character in your squad is an Attack or Rupture character, or shares the same Faction:\nWhen Norma, her creations, or Combat Bangboo hit an enemy, they apply 1 stack of Tech Divide. Each stack of Tech Divide increases the target's Stun DMG Multiplier by 3%, stacking up to 10 times. This effect can stack once every 0.5s.\nEnemies with Tech Divide stacks have their Stun duration increased by 2s upon becoming Stunned. This Stun duration increase cannot stack with similar effects. When an enemy affected by Tech Divide recovers from Stun, the Tech Divide effect ends.\nWhile is active, Norma's ATK increases by 44. This effect scales with character level, increasing by 14 per level, up to a maximum increase of 870.\nWhile En-Nah Barrage is active, DMG dealt by all squad members increases by 20%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Visionary Extremism",
+      "description": "The duration of the En-Nah Turret's missile bay deployed by EX Special Attack: Explosive Experiment increases to 12s.\nWhen an Armor-Piercing Warhead or High-Explosive Warhead from any skill hits an enemy, the target's All-Attribute RES is reduced by 15% for 15s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Axiom of Universal Unity",
+      "description": "The Stun DMG Multiplier granted by each stack of Tech Divide in Norma's Additional Ability: Advantage in Numbers is increased to 6%.\nWhen Norma uses Basic Attack: Hat Trick while in combat, she gains 25 Energy. This effect can trigger once every 20s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Natural-Born Villain Paradox",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Bangboo Superiority Theory",
+      "description": "When Norma consumes Preheated Chamber to trigger a Chain Attack, both Norma and the corresponding Agent gain 200 Decibels.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "En-Nah Big Bang",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "The Primary Cause of Genius",
+      "description": "After any squad member Stuns an enemy, Norma will continuously summon missiles to bombard random enemies on the field for 6s. A missile is launched every 0.75s, dealing Fire DMG equal to 200% of Norma's ATK to enemies within the area. This DMG is considered Ultimate DMG. Repeated triggers reset the duration. This effect can trigger once every 30s.\nThe Daze inflicted by Armor-Piercing Warhead increases by 30%, and the DMG dealt by High-Explosive Warhead increases by 30%.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "norma",
+  "gameId": 1571,
+  "nameKo": "노르마",
+  "nameEn": "Norma",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "stun",
+  "stats": {
+    "base": {
+      "hp": 627,
+      "atk": 110,
+      "impact": 106,
+      "def": 47,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 98,
+      "anomalyMastery": 99
+    },
+    "growth": {
+      "hp": 85.1001,
+      "atk": 6.4646,
+      "def": 6.3487
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 39,
+        "def": 32
+      },
+      {
+        "hp": 861,
+        "atk": 78,
+        "def": 64
+      },
+      {
+        "hp": 1291,
+        "atk": 117,
+        "def": 96
+      },
+      {
+        "hp": 1721,
+        "atk": 156,
+        "def": 128
+      },
+      {
+        "hp": 2152,
+        "atk": 196,
+        "def": 161
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle65.png"
+}

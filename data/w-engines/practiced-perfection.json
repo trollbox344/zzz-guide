@@ -1,0 +1,175 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Anomaly Mastery increases by 60. When inflicting Assault, the equipper's Physical DMG increases by 20% for 20s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper enters combat, immediately gain 2 stacks.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 60,
+          "condition": "The equipper's Anomaly Mastery increases by 60.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "When inflicting Assault, the equipper's Physical DMG increases by 20% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Anomaly Mastery increases by 69. When inflicting Assault, the equipper's Physical DMG increases by 23% for 20s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper enters combat, immediately gain 2 stacks.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 69,
+          "condition": "The equipper's Anomaly Mastery increases by 69.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.23,
+          "condition": "When inflicting Assault, the equipper's Physical DMG increases by 23% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Anomaly Mastery increases by 78. When inflicting Assault, the equipper's Physical DMG increases by 26% for 20s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper enters combat, immediately gain 2 stacks.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 78,
+          "condition": "The equipper's Anomaly Mastery increases by 78.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.26,
+          "condition": "When inflicting Assault, the equipper's Physical DMG increases by 26% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Anomaly Mastery increases by 87. When inflicting Assault, the equipper's Physical DMG increases by 29% for 20s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper enters combat, immediately gain 2 stacks.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 87,
+          "condition": "The equipper's Anomaly Mastery increases by 87.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.29,
+          "condition": "When inflicting Assault, the equipper's Physical DMG increases by 29% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Anomaly Mastery increases by 96. When inflicting Assault, the equipper's Physical DMG increases by 32% for 20s, stacking up to 2 times. Repeated triggers reset the duration. When the equipper enters combat, immediately gain 2 stacks.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 96,
+          "condition": "The equipper's Anomaly Mastery increases by 96.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.32,
+          "condition": "When inflicting Assault, the equipper's Physical DMG increases by 32% for 20s, stacking up to 2 times.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "practiced-perfection",
+  "gameId": 14140,
+  "nameKo": "완벽하게 단조된 별",
+  "nameEn": "Practiced Perfection",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.12
+  },
+  "signatureFor": "alice",
+  "icon": "/ui/zzz/Weapon_S_1401.png"
+}

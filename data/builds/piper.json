@@ -1,0 +1,82 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "piper",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 0.25% · 평균 점수 29024 / 위험 강습 사용률 0.04% · 평균 점수 23404"
+    },
+    {
+      "members": [
+        "piper",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.02% · 평균 점수 28568"
+    },
+    {
+      "members": [
+        "remielle",
+        "phoenix",
+        "piper"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 26211 / 위험 강습 사용률 0.01% · 평균 점수 20470"
+    },
+    {
+      "members": [
+        "remielle",
+        "miyabi",
+        "piper"
+      ],
+      "note": "위험 강습 사용률 0% · 평균 점수 -"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/piper"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "piper",
+  "discSets": [
+    {
+      "fourPc": "fanged-metal",
+      "twoPc": [
+        "phaethons-melody",
+        "puffer-electro",
+        "chaos-jazz",
+        "freedom-blues",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

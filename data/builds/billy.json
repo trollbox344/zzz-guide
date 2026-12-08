@@ -1,0 +1,95 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "billy",
+        "roxy",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 28727"
+    },
+    {
+      "members": [
+        "billy",
+        "sunna",
+        "astra-yao"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 -"
+    },
+    {
+      "members": [
+        "billy",
+        "norma",
+        "sunna"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 20519"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/billy-kid"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "billy",
+  "discSets": [
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "branch-blade-song",
+        "hormone-punk",
+        "astral-voice",
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "shadow-harmony",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "puffer-electro"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "hormone-punk",
+        "astral-voice"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "critDmg"
+    ],
+    "slot5": [
+      "penRatio",
+      "atkPct",
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

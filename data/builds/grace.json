@@ -1,0 +1,94 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "remielle",
+        "grace",
+        "velina"
+      ],
+      "note": "시유 방어전 사용률 0.1% · 평균 점수 30316 / 위험 강습 사용률 0.22% · 평균 점수 24317"
+    },
+    {
+      "members": [
+        "grace",
+        "velina",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 32572 / 위험 강습 사용률 0.01% · 평균 점수 27815"
+    },
+    {
+      "members": [
+        "remielle",
+        "jane",
+        "grace"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 25620"
+    },
+    {
+      "members": [
+        "grace",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "위험 강습 사용률 0.04% · 평균 점수 23291"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/grace-howard"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "grace",
+  "discSets": [
+    {
+      "fourPc": "thunder-metal",
+      "twoPc": [
+        "puffer-electro",
+        "phaethons-melody",
+        "freedom-blues",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "chaos-jazz",
+      "twoPc": [
+        "puffer-electro",
+        "phaethons-melody",
+        "freedom-blues",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency",
+      "atkPct"
+    ],
+    "slot5": [
+      "penRatio",
+      "elementDmgBonus",
+      "atkPct"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

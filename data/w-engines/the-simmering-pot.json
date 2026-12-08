@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 7.2%, and DMG dealt increases by 7.2% for 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.07200000000000001,
+          "condition": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 7.2%, and DMG dealt increases by 7.2% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 8.2%, and DMG dealt increases by 8.2% for 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.08199999999999999,
+          "condition": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 8.2%, and DMG dealt increases by 8.2% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 9.2%, and DMG dealt increases by 9.2% for 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.092,
+          "condition": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 9.2%, and DMG dealt increases by 9.2% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 10.2%, and DMG dealt increases by 10.2% for 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.102,
+          "condition": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 10.2%, and DMG dealt increases by 10.2% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 11.5%, and DMG dealt increases by 11.5% for 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.115,
+          "condition": "When activating an Assist Follow-Up, the equipper's Daze inflicted on the target increases by 11.5%, and DMG dealt increases by 11.5% for 30s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "the-simmering-pot",
+  "gameId": 13020,
+  "nameKo": "들끓는 가마솥",
+  "nameEn": "The Simmering Pot",
+  "rarity": "A",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.06
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_20.png"
+}

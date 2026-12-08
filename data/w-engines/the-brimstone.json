@@ -1,0 +1,125 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 3.5% for 8s, stacking up to 8 times. This effect can trigger once every 0.5s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.035,
+          "condition": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 3.5% for 8s, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 4.4% for 8s, stacking up to 8 times. This effect can trigger once every 0.5s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.044000000000000004,
+          "condition": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 4.4% for 8s, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 5.2% for 8s, stacking up to 8 times. This effect can trigger once every 0.5s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.052000000000000005,
+          "condition": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 5.2% for 8s, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 6% for 8s, stacking up to 8 times. This effect can trigger once every 0.5s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.06,
+          "condition": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 6% for 8s, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 7% for 8s, stacking up to 8 times. This effect can trigger once every 0.5s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.07,
+          "condition": "Upon hitting an enemy with a Basic Attack, Dash Attack, or Dodge Counter, the equipper's ATK increases by 7% for 8s, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "the-brimstone",
+  "gameId": 14104,
+  "nameKo": "유황석",
+  "nameEn": "The Brimstone",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.12
+  },
+  "signatureFor": "soldier-11",
+  "icon": "/ui/zzz/Weapon_S_1041.png"
+}

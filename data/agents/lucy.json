@@ -1,0 +1,3302 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-ladys-bat",
+      "type": "basic",
+      "name": "Basic Attack: Lady's Bat",
+      "description": "Press to launch this attack.\nStrike forward up to 4 times, dealing Physical DMG and Fire DMG.\nWhen Lucy uses her 4th Basic Attack, the currently on-field Guard Boars: Spinning Swing! together.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.6,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 77.8,
+              "dazePct": 65,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 188.9,
+              "dazePct": 157.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 211.5,
+              "dazePct": 162.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 272.6,
+              "dazePct": 208,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.8,
+              "dazePct": 29.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84.9,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 206.1,
+              "dazePct": 164.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 230.8,
+              "dazePct": 169.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 297.4,
+              "dazePct": 217.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67,
+              "dazePct": 30.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 92,
+              "dazePct": 71,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 223.3,
+              "dazePct": 171.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 250.1,
+              "dazePct": 177.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 322.2,
+              "dazePct": 227,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.2,
+              "dazePct": 32.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 99.1,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 240.5,
+              "dazePct": 179,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 269.4,
+              "dazePct": 184.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 347,
+              "dazePct": 236.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 77.4,
+              "dazePct": 33.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 106.2,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 257.7,
+              "dazePct": 186.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 288.7,
+              "dazePct": 191.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 371.8,
+              "dazePct": 246,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.6,
+              "dazePct": 34.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 113.3,
+              "dazePct": 80,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 274.9,
+              "dazePct": 193.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 308,
+              "dazePct": 199.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 396.6,
+              "dazePct": 255.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.8,
+              "dazePct": 36.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 120.4,
+              "dazePct": 83,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 292.1,
+              "dazePct": 200.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 327.3,
+              "dazePct": 206.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 421.4,
+              "dazePct": 265,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93,
+              "dazePct": 37.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 127.5,
+              "dazePct": 86,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 309.3,
+              "dazePct": 207.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 346.6,
+              "dazePct": 214.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 446.2,
+              "dazePct": 274.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.2,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 134.6,
+              "dazePct": 89,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 326.5,
+              "dazePct": 215,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 365.9,
+              "dazePct": 221.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 471,
+              "dazePct": 284,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 103.4,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 141.7,
+              "dazePct": 92,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 343.7,
+              "dazePct": 222.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 385.2,
+              "dazePct": 228.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 495.8,
+              "dazePct": 293.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 108.6,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 148.8,
+              "dazePct": 95,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 360.9,
+              "dazePct": 229.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 404.5,
+              "dazePct": 236.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 520.6,
+              "dazePct": 303,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 113.8,
+              "dazePct": 42.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 155.9,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 378.1,
+              "dazePct": 236.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 423.8,
+              "dazePct": 243.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 545.4,
+              "dazePct": 312.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 119,
+              "dazePct": 43.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 163,
+              "dazePct": 101,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 395.3,
+              "dazePct": 243.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 443.1,
+              "dazePct": 251.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 570.2,
+              "dazePct": 322,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 124.2,
+              "dazePct": 45.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 170.1,
+              "dazePct": 104,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 412.5,
+              "dazePct": 251,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 462.4,
+              "dazePct": 258.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 595,
+              "dazePct": 331.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 129.4,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 177.2,
+              "dazePct": 107,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 429.7,
+              "dazePct": 258.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 481.7,
+              "dazePct": 265.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 619.8,
+              "dazePct": 341,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 134.6,
+              "dazePct": 47.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 184.3,
+              "dazePct": 110,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 446.9,
+              "dazePct": 265.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit (ALT)",
+              "dmgPct": 501,
+              "dazePct": 273.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 644.6,
+              "dazePct": 350.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guard-boars-to-arms",
+      "type": "basic",
+      "name": "Guard Boars: To Arms!",
+      "description": "In combat, the guard boars will randomly use a baseball bat, boxing gloves, or a slingshot to automatically attack enemies, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 92.5,
+              "dazePct": 15.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 127.5,
+              "dazePct": 21.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 175,
+              "dazePct": 29.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 101,
+              "dazePct": 16.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 139.1,
+              "dazePct": 22.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 191,
+              "dazePct": 30.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 109.5,
+              "dazePct": 17.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 150.7,
+              "dazePct": 23.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 207,
+              "dazePct": 32,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 118,
+              "dazePct": 17.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 162.3,
+              "dazePct": 24.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 223,
+              "dazePct": 33.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 126.5,
+              "dazePct": 18.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 173.9,
+              "dazePct": 25.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 239,
+              "dazePct": 34.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 135,
+              "dazePct": 19.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 185.5,
+              "dazePct": 26.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 255,
+              "dazePct": 36.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 143.5,
+              "dazePct": 20.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 197.1,
+              "dazePct": 27.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 271,
+              "dazePct": 37.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 152,
+              "dazePct": 21.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 208.7,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 287,
+              "dazePct": 39,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 160.5,
+              "dazePct": 21.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 220.3,
+              "dazePct": 29.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 303,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 169,
+              "dazePct": 22.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 231.9,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 319,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 177.5,
+              "dazePct": 23.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 243.5,
+              "dazePct": 31.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 335,
+              "dazePct": 43.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 186,
+              "dazePct": 24.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 255.1,
+              "dazePct": 32.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 351,
+              "dazePct": 44.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 194.5,
+              "dazePct": 25.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 266.7,
+              "dazePct": 33.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 367,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 203,
+              "dazePct": 25.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 278.3,
+              "dazePct": 34.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 383,
+              "dazePct": 47.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 211.5,
+              "dazePct": 26.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 289.9,
+              "dazePct": 35.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 399,
+              "dazePct": 48.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Baseball Bat",
+              "dmgPct": 220,
+              "dazePct": 27.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Boxing Gloves",
+              "dmgPct": 301.5,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Slingshot",
+              "dmgPct": 415,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guard-boars-spinning-swing",
+      "type": "basic",
+      "name": "Guard Boars: Spinning Swing!",
+      "description": "When Lucy uses the fourth Basic Attack, or when she gains the Cheer On! status, the guard boars will whirl their baseball bats in a continuous motion, dealing Physical DMG to nearby enemies. If the attack cannot be executed immediately, the guard boars will remember the required number of times to execute it.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 250,
+              "dazePct": 20,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 272.8,
+              "dazePct": 21,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 295.6,
+              "dazePct": 22,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 318.4,
+              "dazePct": 23,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 341.2,
+              "dazePct": 24,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 364,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 386.8,
+              "dazePct": 26,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 409.6,
+              "dazePct": 27,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 432.4,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 455.2,
+              "dazePct": 29,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 478,
+              "dazePct": 30,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 500.8,
+              "dazePct": 31,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 523.6,
+              "dazePct": 32,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 546.4,
+              "dazePct": 33,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 569.2,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Spinning Swing",
+              "dmgPct": 592,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-foul-ball",
+      "type": "dodge",
+      "name": "Dodge: Foul Ball!",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-fearless-boar",
+      "type": "dodge",
+      "name": "Dash Attack: Fearless Boar!",
+      "description": "Press during dodge to activate:\nRapidly strikes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.4,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.6,
+              "dazePct": 41,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.8,
+              "dazePct": 42.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100,
+              "dazePct": 44.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.2,
+              "dazePct": 46.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.4,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121.6,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 128.8,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136,
+              "dazePct": 53.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 143.2,
+              "dazePct": 55.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.4,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 157.6,
+              "dazePct": 59,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.8,
+              "dazePct": 60.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172,
+              "dazePct": 62.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.2,
+              "dazePct": 64.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.4,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-returning-tusk",
+      "type": "dodge",
+      "name": "Dodge Counter: Returning Tusk!",
+      "description": "Press during a Perfect Dodge to activate:\nStrike enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 308,
+              "dazePct": 260,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 336,
+              "dazePct": 271.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364,
+              "dazePct": 283.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 392,
+              "dazePct": 295.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 420,
+              "dazePct": 307.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 448,
+              "dazePct": 319.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476,
+              "dazePct": 331.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 504,
+              "dazePct": 343.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532,
+              "dazePct": 355.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 560,
+              "dazePct": 367.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 588,
+              "dazePct": 379,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 616,
+              "dazePct": 390.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 644,
+              "dazePct": 402.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672,
+              "dazePct": 414.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 700,
+              "dazePct": 426.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 728,
+              "dazePct": 438.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-hit-by-pitch",
+      "type": "assist",
+      "name": "Quick Assist: Hit By Pitch!",
+      "description": "When the active character is launched, press to activate:\nStrikes enemies in front, dealing Fire DMG.\nCharacter is invulnerable during the attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160,
+              "dazePct": 160,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 174.6,
+              "dazePct": 167.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 189.2,
+              "dazePct": 174.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 203.8,
+              "dazePct": 181.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.4,
+              "dazePct": 189.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 233,
+              "dazePct": 196.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 247.6,
+              "dazePct": 203.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 262.2,
+              "dazePct": 211.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 276.8,
+              "dazePct": 218.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 291.4,
+              "dazePct": 225.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 306,
+              "dazePct": 233,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 320.6,
+              "dazePct": 240.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.2,
+              "dazePct": 247.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349.8,
+              "dazePct": 254.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 364.4,
+              "dazePct": 262.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 379,
+              "dazePct": 269.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-safe-on-base",
+      "type": "assist",
+      "name": "Defensive Assist: Safe on Base!",
+      "description": "When the character on field is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-scored-a-run",
+      "type": "assist",
+      "name": "Assist Follow-Up: Scored a Run!",
+      "description": "Press after a Defensive Assist to activate:\nStrikes enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349.1,
+              "dazePct": 304.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 380.9,
+              "dazePct": 318.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 412.7,
+              "dazePct": 332.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.5,
+              "dazePct": 346,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 476.3,
+              "dazePct": 359.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 508.1,
+              "dazePct": 373.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 539.9,
+              "dazePct": 387.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 571.7,
+              "dazePct": 401.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 603.5,
+              "dazePct": 415.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 635.3,
+              "dazePct": 429.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 667.1,
+              "dazePct": 443.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 698.9,
+              "dazePct": 457.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 730.7,
+              "dazePct": 471.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 762.5,
+              "dazePct": 485,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 794.3,
+              "dazePct": 498.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 826.1,
+              "dazePct": 512.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-solid-hit",
+      "type": "special",
+      "name": "Special Attack: Solid Hit!",
+      "description": "Press to activate:\nRecall a guard boar and launch it as a Line Drive. The guard boar will cause an explosion upon hitting enemies or walls, dealing Fire DMG.\nHold to activate:\nRecall a guard boar and launch it as a Fly Ball. The guard boar will cause an explosion upon landing, dealing Fire DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 61.7,
+              "dazePct": 61.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 69.2,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 67.4,
+              "dazePct": 64.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 75.5,
+              "dazePct": 72.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 73.1,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 81.8,
+              "dazePct": 75.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 78.8,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 88.1,
+              "dazePct": 78.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 84.5,
+              "dazePct": 73.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 94.4,
+              "dazePct": 82,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 90.2,
+              "dazePct": 76.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 100.7,
+              "dazePct": 85.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 95.9,
+              "dazePct": 79.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 107,
+              "dazePct": 88.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 101.6,
+              "dazePct": 82,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 113.3,
+              "dazePct": 91.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 107.3,
+              "dazePct": 84.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 119.6,
+              "dazePct": 94.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 113,
+              "dazePct": 87.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 125.9,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 118.7,
+              "dazePct": 90.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 132.2,
+              "dazePct": 101.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 124.4,
+              "dazePct": 93.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 138.5,
+              "dazePct": 104.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 130.1,
+              "dazePct": 96.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 144.8,
+              "dazePct": 107.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 135.8,
+              "dazePct": 99.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 151.1,
+              "dazePct": 110.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 141.5,
+              "dazePct": 102.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 157.4,
+              "dazePct": 114,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 147.2,
+              "dazePct": 105.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 163.7,
+              "dazePct": 117.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-home-run",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Home Run!",
+      "description": "With enough Energy, press to activate:\nRecall a guard boar and launch it as a Line Drive. The guard boar will cause an explosion upon hitting enemies or walls, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nWhen the skill hits an enemy, it triggers a Quick Assist.\nWith enough Energy, hold to activate:\nRecall a guard boar and launch it as a Fly Ball. The guard boar will cause an explosion upon landing, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nWhen the skill hits an enemy, it triggers a Quick Assist.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 508.4,
+              "dazePct": 364.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 536.4,
+              "dazePct": 389.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 554.7,
+              "dazePct": 381.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 585.2,
+              "dazePct": 407.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 601,
+              "dazePct": 397.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 634,
+              "dazePct": 425.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 647.3,
+              "dazePct": 414.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 682.8,
+              "dazePct": 443,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 693.6,
+              "dazePct": 431,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 731.6,
+              "dazePct": 460.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 739.9,
+              "dazePct": 447.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 780.4,
+              "dazePct": 478.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 786.2,
+              "dazePct": 464.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 829.2,
+              "dazePct": 496.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 832.5,
+              "dazePct": 480.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 878,
+              "dazePct": 514.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 878.8,
+              "dazePct": 497.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 926.8,
+              "dazePct": 532,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 925.1,
+              "dazePct": 514,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 975.6,
+              "dazePct": 549.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 971.4,
+              "dazePct": 530.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1024.4,
+              "dazePct": 567.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 1017.7,
+              "dazePct": 547.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1073.2,
+              "dazePct": 585.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 1064,
+              "dazePct": 563.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1122,
+              "dazePct": 603.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 1110.3,
+              "dazePct": 580.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1170.8,
+              "dazePct": 621,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 1156.6,
+              "dazePct": 597,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1219.6,
+              "dazePct": 638.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Line Drive",
+              "dmgPct": 1202.9,
+              "dazePct": 613.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Fly Ball",
+              "dmgPct": 1268.4,
+              "dazePct": 656.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheer-on",
+      "type": "special",
+      "name": "Cheer On!",
+      "description": "After using EX Special Attack, when a guard boar triggers an explosion, it will apply the Cheer On! status to all squad members and Bangboo, and the guard boars themselves. While under the Cheer On! status, allies' ATK increases by X% of Lucy's initial ATK + Y, up to a maximum of 600. The Cheer On! status lasts for 10s when a Line Drive is hit, and 15s when a Fly Ball is hit. Repeated triggers reset the duration.",
+      "levels": []
+    },
+    {
+      "id": "chain-attack-grand-slam",
+      "type": "chain",
+      "name": "Chain Attack: Grand Slam!",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLucy jumps up and sends a guard boar at enemies in front in a large area, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nWhen the skill hits an enemy, it triggers a Quick Assist.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 164.1,
+              "dazePct": 31.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 179,
+              "dazePct": 32.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 194,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 208.9,
+              "dazePct": 35.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 223.8,
+              "dazePct": 36.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 238.8,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 253.7,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 268.6,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 283.5,
+              "dazePct": 42.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 298.5,
+              "dazePct": 44,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 313.4,
+              "dazePct": 45.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 328.3,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 343.3,
+              "dazePct": 48.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 358.2,
+              "dazePct": 49.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 373.1,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 388.1,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-walk-off-home-run",
+      "type": "ultimate",
+      "name": "Ultimate: Walk-Off Home Run!",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunch all guard boars sequentially, dealing massive Fire DMG in a large area to enemies ahead.\nWhile using this skill, other squad members recover 10 energy, and the next character to switch in gains an additional 20 energy.\nCharacter is invulnerable while using this skill.\nWhen the skill hits an enemy, it triggers a Quick Assist.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 572.8,
+              "dazePct": 94.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 624.9,
+              "dazePct": 98.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 677,
+              "dazePct": 103.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 729.1,
+              "dazePct": 107.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 781.2,
+              "dazePct": 111.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 833.3,
+              "dazePct": 116,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 885.4,
+              "dazePct": 120.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 937.5,
+              "dazePct": 124.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 989.6,
+              "dazePct": 128.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1041.7,
+              "dazePct": 133.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1093.8,
+              "dazePct": 137.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1145.9,
+              "dazePct": 141.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1198,
+              "dazePct": 146.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1250.1,
+              "dazePct": 150.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1302.2,
+              "dazePct": 154.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "(%*3)",
+              "dmgPct": 1354.3,
+              "dazePct": 159,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 140% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 150% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 160% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 170% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 180% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 190% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "When Lucy uses her Special Attack or EX Special Attack, a guard boar will join the battle and call in two other guard boars. The guard boars inherit Lucy's ATK, Impact, and Anomaly Proficiency. The Cheer On! buff for the guard boars is increased to 200% of the original effect, and their attack frequency is increased.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Crimson Mane Guard",
+    "additionalAbility": {
+      "name": "Additional Ability: Batter Up!",
+      "description": "When another character in your squad shares the same Attribute or Faction or is a Rupture character:\nThe guard boars inherit Lucy's CRIT Rate and CRIT DMG."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Drill Formations",
+      "description": "When the guard boars launch Guard Boars: Spinning Swing!, Lucy recovers 2 Energy. This effect can trigger once every 15s, with each guard boar having its own separate cooldown.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Little Boar Captain",
+      "description": "When Lucy uses a Chain Attack or Ultimate, it grants all squad members and Bangboo, and the guard boars themselves the Cheer On! status for 10s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Ironfist Overseer",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Chaos Ball Game",
+      "description": "While in the Cheer On! state, allies' CRIT DMG is increased by an additional 10%.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Wildland Princess",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Fierce Fangs of Fire",
+      "description": "When another squad member in the Cheer On! state hits an enemy with an EX Special Attack, a guard boar will drop from the sky and cause an explosion, dealing Fire DMG equal to 300% of the guard boar's ATK. This will extend the duration of the Cheer On! buff for all squad members and Bangboo, and for the guard boars themselves by 5s. The duration can increase up to 3 times, with a maximum duration of 30s. Refreshing the Cheer On! state resets the stack count. After the guard boar's explosion, it will launch Guard Boars: Spinning Swing!.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lucy",
+  "gameId": 1151,
+  "nameKo": "루시",
+  "nameEn": "Lucy",
+  "rarity": "A",
+  "attribute": "fire",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 645,
+      "atk": 95,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 94
+    },
+    "growth": {
+      "hp": 87.5757,
+      "atk": 5.423,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 443,
+        "atk": 34,
+        "def": 34
+      },
+      {
+        "hp": 886,
+        "atk": 68,
+        "def": 68
+      },
+      {
+        "hp": 1329,
+        "atk": 102,
+        "def": 101
+      },
+      {
+        "hp": 1772,
+        "atk": 135,
+        "def": 135
+      },
+      {
+        "hp": 2214,
+        "atk": 169,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "energyRegen": 0
+      },
+      {
+        "atk": 0,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.36
+      },
+      {
+        "atk": 75,
+        "energyRegen": 0.36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle27.png"
+}

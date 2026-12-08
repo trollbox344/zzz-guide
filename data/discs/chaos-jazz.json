@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "chaos-jazz",
+  "gameId": 31800,
+  "nameKo": "카오스 재즈",
+  "nameEn": "Chaos Jazz",
+  "twoPiece": [
+    {
+      "stat": "anomalyProficiency",
+      "value": 30,
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Fire DMG and Electric DMG increases by 15%. While off-field, EX Special Attack and Assist Attack DMG increases by 20%. When switching on-field, this buff continues for 5s, and this continuation effect can trigger once every 7.5s.",
+    "effects": [
+      {
+        "stat": "elementDmgBonus",
+        "value": 0.15,
+        "condition": "Fire DMG increases by 15% and Electric DMG increases by 15%.",
+        "appliesTo": "all",
+        "element": "fire",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "elementDmgBonus",
+        "value": 0.15,
+        "condition": "Fire DMG increases by 15% and Electric DMG increases by 15%.",
+        "appliesTo": "all",
+        "element": "electric",
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "While off-field, EX Special Attack and Assist Attack DMG increases by 20%.",
+        "appliesTo": [
+          "exSpecial",
+          "assist"
+        ],
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitChaosJazz.png"
+}

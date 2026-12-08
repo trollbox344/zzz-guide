@@ -1,0 +1,175 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "CRIT DMG increases by 50%. When the equipper enters the battlefield, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.5,
+          "condition": "CRIT DMG increases by 50%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.125,
+          "condition": "Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "CRIT DMG increases by 57.5%. When the equipper enters the battlefield, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 14.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.575,
+          "condition": "CRIT DMG increases by 57.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.145,
+          "condition": "Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 14.5% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "CRIT DMG increases by 65%. When the equipper enters the battlefield, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 16.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.65,
+          "condition": "CRIT DMG increases by 65%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.165,
+          "condition": "Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 16.5% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "CRIT DMG increases by 72.5%. When the equipper enters the battlefield, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 18.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.725,
+          "condition": "CRIT DMG increases by 72.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.185,
+          "condition": "Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 18.5% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "CRIT DMG increases by 80%. When the equipper enters the battlefield, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 20% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.8,
+          "condition": "CRIT DMG increases by 80%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.2,
+          "condition": "Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 20% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "element": "fire",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "heartstring-nocturne",
+  "gameId": 14132,
+  "nameKo": "심금을 울리는 야상곡",
+  "nameEn": "Heartstring Nocturne",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.096
+  },
+  "signatureFor": "evelyn",
+  "icon": "/ui/zzz/Weapon_S_1321.png"
+}

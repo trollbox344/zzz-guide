@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "shadow-harmony",
+  "gameId": 32900,
+  "nameKo": "그림자처럼 함께",
+  "nameEn": "Shadow Harmony",
+  "twoPiece": [],
+  "fourPiece": {
+    "description": "Upon hitting an enemy with an Aftershock or Dash Attack, if the DMG dealt aligns with the equipper's attribute, the equipper gains 1 stack of a buff effect, at most once per use of a skill. For each stack, the equipper's ATK increases by 4%, and CRIT Rate increases by 4%. The effect can stack up to 3 times and lasts for 15s. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "atkPct",
+        "value": 0.04,
+        "condition": "For each stack, the equipper's ATK increases by 4%, and CRIT Rate increases by 4%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true,
+        "stacks": {
+          "max": 3,
+          "default": 3
+        }
+      },
+      {
+        "stat": "critRate",
+        "value": 0.04,
+        "condition": "For each stack, the equipper's ATK increases by 4%, and CRIT Rate increases by 4%.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true,
+        "stacks": {
+          "max": 3,
+          "default": 3
+        }
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitShadow.png"
+}

@@ -1,0 +1,149 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Max HP by 8%. When attacked, the equipper's Impact is increased by 10% for 12s.",
+      "effects": [
+        {
+          "stat": "hpPct",
+          "value": 0.08,
+          "condition": "Increases Max HP by 8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "impactPct",
+          "value": 0.1,
+          "condition": "When attacked, the equipper's Impact is increased by 10% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Max HP by 9%. When attacked, the equipper's Impact is increased by 11.5% for 12s.",
+      "effects": [
+        {
+          "stat": "hpPct",
+          "value": 0.09,
+          "condition": "Increases Max HP by 9%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "impactPct",
+          "value": 0.115,
+          "condition": "When attacked, the equipper's Impact is increased by 11.5% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Max HP by 10%. When attacked, the equipper's Impact is increased by 13% for 12s.",
+      "effects": [
+        {
+          "stat": "hpPct",
+          "value": 0.1,
+          "condition": "Increases Max HP by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "impactPct",
+          "value": 0.13,
+          "condition": "When attacked, the equipper's Impact is increased by 13% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Max HP by 11%. When attacked, the equipper's Impact is increased by 14.5% for 12s.",
+      "effects": [
+        {
+          "stat": "hpPct",
+          "value": 0.11,
+          "condition": "Increases Max HP by 11%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "impactPct",
+          "value": 0.145,
+          "condition": "When attacked, the equipper's Impact is increased by 14.5% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Max HP by 12.5%. When attacked, the equipper's Impact is increased by 16% for 12s.",
+      "effects": [
+        {
+          "stat": "hpPct",
+          "value": 0.125,
+          "condition": "Increases Max HP by 12.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "impactPct",
+          "value": 0.16,
+          "condition": "When attacked, the equipper's Impact is increased by 16% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "original-transmorpher",
+  "gameId": 13007,
+  "nameKo": "오리지널 변신 아이템",
+  "nameEn": "Original Transmorpher",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_07.png"
+}

@@ -1,0 +1,125 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The Daze dealt by the equipper's EX Special Attack, Chain Attack, and Ultimate increases by 28%.\nWhen using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 10%, stacking up to 2 times and lasting 30s. The duration of each stack is calculated separately. Triggers once per use of a skill. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "When using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 10%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The Daze dealt by the equipper's EX Special Attack, Chain Attack, and Ultimate increases by 32.2%.\nWhen using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 11.5%, stacking up to 2 times and lasting 30s. The duration of each stack is calculated separately. Triggers once per use of a skill. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.115,
+          "condition": "When using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 11.5%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The Daze dealt by the equipper's EX Special Attack, Chain Attack, and Ultimate increases by 36.4%.\nWhen using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 13%, stacking up to 2 times and lasting 30s. The duration of each stack is calculated separately. Triggers once per use of a skill. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.13,
+          "condition": "When using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 13%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The Daze dealt by the equipper's EX Special Attack, Chain Attack, and Ultimate increases by 40.6%.\nWhen using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 14.5%, stacking up to 2 times and lasting 30s. The duration of each stack is calculated separately. Triggers once per use of a skill. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.145,
+          "condition": "When using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 14.5%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The Daze dealt by the equipper's EX Special Attack, Chain Attack, and Ultimate increases by 44.8%.\nWhen using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 16%, stacking up to 2 times and lasting 30s. The duration of each stack is calculated separately. Triggers once per use of a skill. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.16,
+          "condition": "When using a Chain Attack or Ultimate to deal Fire DMG, the DMG dealt by all squad members increases by 16%, stacking up to 2 times and lasting 30s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "roaring-fur-nace",
+  "gameId": 14139,
+  "nameKo": "복을 뿜는 맹호",
+  "nameEn": "Roaring Fur-nace",
+  "rarity": "S",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.12
+  },
+  "signatureFor": "ju-fufu",
+  "icon": "/ui/zzz/Weapon_S_1391.png"
+}

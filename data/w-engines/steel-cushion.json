@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Physical DMG by 20%. The equipper's DMG increases by 25% when attacking the enemy from behind.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.2,
+          "condition": "Increases Physical DMG by 20%.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.25,
+          "condition": "The equipper's DMG increases by 25% when attacking the enemy from behind.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Physical DMG by 25%. The equipper's DMG increases by 31.5% when attacking the enemy from behind.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.25,
+          "condition": "Increases Physical DMG by 25%.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.315,
+          "condition": "The equipper's DMG increases by 31.5% when attacking the enemy from behind.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Physical DMG by 30%. The equipper's DMG increases by 38% when attacking the enemy from behind.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.3,
+          "condition": "Increases Physical DMG by 30%.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.38,
+          "condition": "The equipper's DMG increases by 38% when attacking the enemy from behind.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Physical DMG by 35%. The equipper's DMG increases by 44% when attacking the enemy from behind.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.35,
+          "condition": "Increases Physical DMG by 35%.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.44,
+          "condition": "The equipper's DMG increases by 44% when attacking the enemy from behind.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Physical DMG by 40%. The equipper's DMG increases by 50% when attacking the enemy from behind.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.4,
+          "condition": "Increases Physical DMG by 40%.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.5,
+          "condition": "The equipper's DMG increases by 50% when attacking the enemy from behind.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "steel-cushion",
+  "gameId": 14102,
+  "nameKo": "스틸 쿠션",
+  "nameEn": "Steel Cushion",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 46
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.096
+  },
+  "signatureFor": "nekomata",
+  "icon": "/ui/zzz/Weapon_S_1021.png"
+}

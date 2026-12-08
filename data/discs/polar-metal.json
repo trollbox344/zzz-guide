@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "polar-metal",
+  "gameId": 32500,
+  "nameKo": "극지 메탈",
+  "nameEn": "Polar Metal",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "ice",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "Increase the DMG of Basic Attack and Dash Attack by 20%. When any squad member inflicts Freeze or Shatter, this effect increases by an additional 20% for 12s.",
+    "effects": [
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "Increase the DMG of Basic Attack and Dash Attack by 20%.",
+        "appliesTo": [
+          "basic",
+          "dodge"
+        ],
+        "scope": "self",
+        "inCombatOnly": false,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.2,
+        "condition": "When any squad member inflicts Freeze or Shatter, this effect increases by an additional 20% for 12s.",
+        "appliesTo": [
+          "basic",
+          "dodge"
+        ],
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitPolarMetal.png"
+}

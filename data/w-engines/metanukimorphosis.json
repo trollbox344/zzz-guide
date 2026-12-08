@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 30 for 40s. When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 60 for 40s. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 30,
+          "condition": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 30 for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 60,
+          "condition": "When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 60 for 40s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 34 for 40s. When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 79 for 40s. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 34,
+          "condition": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 34 for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 79,
+          "condition": "When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 79 for 40s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 39 for 40s. When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 78 for 40s. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 39,
+          "condition": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 39 for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 78,
+          "condition": "When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 78 for 40s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 43 for 40s. When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 87 for 40s. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 43,
+          "condition": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 43 for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 87,
+          "condition": "When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 87 for 40s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 48 for 40s. When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 96 for 40s. Only one instance of this effect can exist in the same squad.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 48,
+          "condition": "When the equipper's EX Special Attack or Ultimate deals Physical DMG, their Anomaly Mastery increases by 48 for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "anomalyProficiency",
+          "value": 96,
+          "condition": "When the equipper's Aftershock hits an enemy, all squad members' Anomaly Proficiency increases by 96 for 40s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "metanukimorphosis",
+  "gameId": 14141,
+  "nameKo": "너구리의 7단 변신",
+  "nameEn": "Metanukimorphosis",
+  "rarity": "S",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.24
+  },
+  "signatureFor": "yuzuha",
+  "icon": "/ui/zzz/Weapon_S_1411.png"
+}

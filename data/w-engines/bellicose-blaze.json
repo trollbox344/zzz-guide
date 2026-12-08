@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases CRIT Rate by 20%. When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 15% of the target's DEF for 8s. Can stack once every 3s, up to 2 stacks. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "Increases CRIT Rate by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.15,
+          "condition": "When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 15% of the target's DEF for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases CRIT Rate by 23%. When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 17.2% of the target's DEF for 8s. Can stack once every 3s, up to 2 stacks. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.23,
+          "condition": "Increases CRIT Rate by 23%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.172,
+          "condition": "When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 17.2% of the target's DEF for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases CRIT Rate by 26%. When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 19.5% of the target's DEF for 8s. Can stack once every 3s, up to 2 stacks. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "Increases CRIT Rate by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.195,
+          "condition": "When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 19.5% of the target's DEF for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases CRIT Rate by 29%. When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 21.7% of the target's DEF for 8s. Can stack once every 3s, up to 2 stacks. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.29,
+          "condition": "Increases CRIT Rate by 29%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.217,
+          "condition": "When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 21.7% of the target's DEF for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases CRIT Rate by 32%. When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 24% of the target's DEF for 8s. Can stack once every 3s, up to 2 stacks. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "Increases CRIT Rate by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.24,
+          "condition": "When the equipper triggers an Aftershock that deals Fire DMG, their attacks ignore 24% of the target's DEF for 8s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "bellicose-blaze",
+  "gameId": 14130,
+  "nameKo": "소란한 총성과 화염",
+  "nameEn": "Bellicose Blaze",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.24
+  },
+  "signatureFor": "orphie-magus",
+  "icon": "/ui/zzz/Weapon_S_1301.png"
+}

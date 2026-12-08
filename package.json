@@ -1,0 +1,36 @@
+{
+  "name": "zzz-guide",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run --configLoader native",
+    "import:enka": "node scripts/import-enka.mjs",
+    "import:fandom": "node scripts/fetch-fandom.mjs && node scripts/import-fandom.mjs && node scripts/extract-buffs.mjs",
+    "import:builds": "node scripts/import-prydwen.mjs",
+    "import:all": "npm run import:enka && npm run import:fandom && npm run import:builds && npm test"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "recharts": "^3.11.2",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "node-html-parser": "^9.0.7",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

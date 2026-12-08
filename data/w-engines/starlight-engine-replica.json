@@ -1,0 +1,110 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases the equipper's Physical DMG by 36% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.36,
+          "condition": "Increases the equipper's Physical DMG by 36% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases the equipper's Physical DMG by 41% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.41,
+          "condition": "Increases the equipper's Physical DMG by 41% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases the equipper's Physical DMG by 46.5% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.465,
+          "condition": "Increases the equipper's Physical DMG by 46.5% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases the equipper's Physical DMG by 52% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.52,
+          "condition": "Increases the equipper's Physical DMG by 52% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases the equipper's Physical DMG by 57.5% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.575,
+          "condition": "Increases the equipper's Physical DMG by 57.5% for 8s upon hitting an enemy at least 6 meters away with a Basic Attack or Dash Attack.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "starlight-engine-replica",
+  "gameId": 13108,
+  "nameKo": "별빛 엔진 레플리카",
+  "nameEn": "Starlight Engine Replica",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "signatureFor": "billy",
+  "icon": "/ui/zzz/Weapon_A_1081.png"
+}

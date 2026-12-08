@@ -1,0 +1,2514 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-mischief-meteor-hammer",
+      "type": "basic",
+      "name": "Basic Attack: Mischief Meteor Hammer",
+      "description": "Press to activate:\nUnleashes up to four attacks ahead, dealing Physical DMG.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-naughty-cat-spotted",
+      "type": "basic",
+      "name": "Basic Attack: Naughty Cat Spotted",
+      "description": "During combat, when Sunna is off-field and there are no enemies with Cat's Gaze, Bubblegum consumes 1 Claw Sharpener to automatically launch an attack, dealing Physical DMG.\nWhen any squad member activates Ether Veil, Sunna gains 2 Claw Sharpeners.\nWhen any squad member applies an Attribute Anomaly to an enemy, Sunna gains 1 Claw Sharpener. This effect can trigger at most once every 10s.\nBubblegum inherits Sunna's initial ATK. Sunna can hold up to 6 Claw Sharpeners.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 246,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 265,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 303,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 322,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 341,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 360,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 379,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 436,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 455,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 474,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 493,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-cant-hit-me",
+      "type": "dodge",
+      "name": "Dodge: Can't Hit Me",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-skyward-hammer",
+      "type": "dodge",
+      "name": "Dash Attack: Skyward Hammer",
+      "description": "Press during a dodge to activate:\nLaunches enemies in front into the air, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.7,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.8,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 54.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127,
+              "dazePct": 56.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.1,
+              "dazePct": 59.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145.2,
+              "dazePct": 61.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.3,
+              "dazePct": 63.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.4,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.5,
+              "dazePct": 68.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.6,
+              "dazePct": 70.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190.7,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.8,
+              "dazePct": 75.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208.9,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227.1,
+              "dazePct": 82.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 236.2,
+              "dazePct": 84.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-delusion-strikeout",
+      "type": "dodge",
+      "name": "Dodge Counter: Delusion Strikeout",
+      "description": "Press during a Perfect Dodge to activate:\nStrikes enemies in front with a series of hammer blows, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.8,
+              "dazePct": 275.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 347.8,
+              "dazePct": 287.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 376.8,
+              "dazePct": 300.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 405.8,
+              "dazePct": 313.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 434.8,
+              "dazePct": 325.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 463.8,
+              "dazePct": 338.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.8,
+              "dazePct": 350.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 521.8,
+              "dazePct": 363.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 550.8,
+              "dazePct": 376.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 579.8,
+              "dazePct": 388.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 608.8,
+              "dazePct": 401.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 637.8,
+              "dazePct": 413.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 666.8,
+              "dazePct": 426.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 695.8,
+              "dazePct": 439.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 724.8,
+              "dazePct": 451.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 753.8,
+              "dazePct": 464.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-sonic-beatdown",
+      "type": "assist",
+      "name": "Quick Assist: Sonic Beatdown",
+      "description": "When the active character is launched, press to activate:\nUnleashes a series of hammer attacks against enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.7,
+              "dazePct": 72.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.4,
+              "dazePct": 76.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.1,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.8,
+              "dazePct": 82.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.5,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.2,
+              "dazePct": 89.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.9,
+              "dazePct": 93.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.6,
+              "dazePct": 96.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 126.3,
+              "dazePct": 99.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133,
+              "dazePct": 103.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.7,
+              "dazePct": 106.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 146.4,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153.1,
+              "dazePct": 113.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 159.8,
+              "dazePct": 116.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166.5,
+              "dazePct": 120.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.2,
+              "dazePct": 123.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-stage-fright",
+      "type": "assist",
+      "name": "Defensive Assist: Stage Fright",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-jump-training",
+      "type": "assist",
+      "name": "Assist Follow-Up: Jump Training",
+      "description": "Press after a Defensive Assist to activate:\nContinuously jumps forward on the inflatable hammer, dealing massive Physical DMG to enemies in front.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 535.7,
+              "dazePct": 471.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.4,
+              "dazePct": 493.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 633.1,
+              "dazePct": 514.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 681.8,
+              "dazePct": 536.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 730.5,
+              "dazePct": 557.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 779.2,
+              "dazePct": 579.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 827.9,
+              "dazePct": 600.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 876.6,
+              "dazePct": 622.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 925.3,
+              "dazePct": 643.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 974,
+              "dazePct": 665.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1022.7,
+              "dazePct": 686.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1071.4,
+              "dazePct": 708.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1120.1,
+              "dazePct": 729.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1168.8,
+              "dazePct": 751.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1217.5,
+              "dazePct": 772.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1266.2,
+              "dazePct": 794.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-star-shooter",
+      "type": "special",
+      "name": "Special Attack: Star Shooter",
+      "description": "Press to activate:\nShoots Bubblegum to attack enemies in front using an air gun, dealing Physical DMG. After activation, Bubblegum enters combat.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.4,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.6,
+              "dazePct": 59,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.8,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.2,
+              "dazePct": 66.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.4,
+              "dazePct": 69.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.6,
+              "dazePct": 72,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.8,
+              "dazePct": 74.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.2,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.4,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.6,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.8,
+              "dazePct": 87.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124,
+              "dazePct": 90.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 129.2,
+              "dazePct": 92.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.4,
+              "dazePct": 95.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-bubblegum-barrage",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Bubblegum Barrage",
+      "description": "With enough energy, press to activate:\nHurls Bubblegum at the target, dealing Physical DMG. After activation, Bubblegum enters combat.\nUpon activating this skill, all Agents in the squad gain Angelic Chord-ination for 40s.\nLanding a heavy attack with this skill triggers a Quick Assist.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 913.3,
+              "dazePct": 613.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 794.1,
+              "dazePct": 494.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 996.4,
+              "dazePct": 641.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 866.3,
+              "dazePct": 517.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1079.5,
+              "dazePct": 669.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 938.5,
+              "dazePct": 539.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1162.6,
+              "dazePct": 697.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1010.7,
+              "dazePct": 562.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1245.7,
+              "dazePct": 725.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1082.9,
+              "dazePct": 584.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1328.8,
+              "dazePct": 753.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1155.1,
+              "dazePct": 607.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1411.9,
+              "dazePct": 781.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1227.3,
+              "dazePct": 629.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1495,
+              "dazePct": 809.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1299.5,
+              "dazePct": 652.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1578.1,
+              "dazePct": 837.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1371.7,
+              "dazePct": 674.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1661.2,
+              "dazePct": 865.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1443.9,
+              "dazePct": 697.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1744.3,
+              "dazePct": 893.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1516.1,
+              "dazePct": 719.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1827.4,
+              "dazePct": 921.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1588.3,
+              "dazePct": 742.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1910.5,
+              "dazePct": 949.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1660.5,
+              "dazePct": 764.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 1993.6,
+              "dazePct": 977.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1732.7,
+              "dazePct": 787.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 2076.7,
+              "dazePct": 1005.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1804.9,
+              "dazePct": 809.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Bubblegum Barrage",
+              "dmgPct": 2159.8,
+              "dazePct": 1033.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Bubblegum Barrage when quickly chaining into Special Photography Technique",
+              "dmgPct": 1877.1,
+              "dazePct": 832.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-special-photography-technique",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Special Photography Technique",
+      "description": "While in the Angelic Chord-ination state, press to activate, or during EX Special Attack: Bubblegum Barrage, keep holding to quickly activate:\nAttacks the target enemy in coordination with Bubblegum, dealing Physical DMG. After activation, Bubblegum enters combat.\nBefore the heavy attack is executed, activates Ether Veil: Delusion Reprise. While Ether Veil: Delusion Reprise is active, all squad members gain an additional 50 ATK for 40s. Re-activating Ether Veil: Delusion Reprise will cancel the existing instance of Ether Veil: Delusion Reprise.\nLanding a heavy attack with this skill triggers a Quick Assist.\nCharacter is invulnerable while using this skill. EX Special Attack: Special Photography Technique can be used once each time Sunna enters the Angelic Chord-ination state.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 828.1,
+              "dazePct": 602.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 952.4,
+              "dazePct": 692.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 903.4,
+              "dazePct": 629.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1039,
+              "dazePct": 724.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 978.7,
+              "dazePct": 657.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1125.6,
+              "dazePct": 755.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1054,
+              "dazePct": 684.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1212.2,
+              "dazePct": 787.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1129.3,
+              "dazePct": 711.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1298.8,
+              "dazePct": 819.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1204.6,
+              "dazePct": 739.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1385.4,
+              "dazePct": 850.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1279.9,
+              "dazePct": 766.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1472,
+              "dazePct": 882.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1355.2,
+              "dazePct": 794.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1558.6,
+              "dazePct": 913.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1430.5,
+              "dazePct": 821.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1645.2,
+              "dazePct": 945.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1505.8,
+              "dazePct": 848.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1731.8,
+              "dazePct": 977.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1581.1,
+              "dazePct": 876.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1818.4,
+              "dazePct": 1008.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1656.4,
+              "dazePct": 903.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1905,
+              "dazePct": 1040.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1731.7,
+              "dazePct": 931.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 1991.6,
+              "dazePct": 1071.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1807,
+              "dazePct": 958.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 2078.2,
+              "dazePct": 1103.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1882.3,
+              "dazePct": 985.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 2164.8,
+              "dazePct": 1135.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1957.6,
+              "dazePct": 1013.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "(Coordinated)",
+              "dmgPct": 2251.4,
+              "dazePct": 1166.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-dont-mess-with-the-cat",
+      "type": "chain",
+      "name": "Chain Attack: Don't Mess With the Cat",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nCharges forward on Bubblegum, dealing massive Physical DMG.\nLanding a heavy attack with this skill triggers a Quick Assist.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 811.3,
+              "dazePct": 292.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 885.1,
+              "dazePct": 305.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 958.9,
+              "dazePct": 319.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1032.7,
+              "dazePct": 332.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1106.5,
+              "dazePct": 345.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1180.3,
+              "dazePct": 359.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1254.1,
+              "dazePct": 372.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1327.9,
+              "dazePct": 385.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1401.7,
+              "dazePct": 399,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1475.5,
+              "dazePct": 412.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1549.3,
+              "dazePct": 425.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1623.1,
+              "dazePct": 438.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1696.9,
+              "dazePct": 452.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1770.7,
+              "dazePct": 465.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1844.5,
+              "dazePct": 478.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1918.3,
+              "dazePct": 492.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-smash-it-all",
+      "type": "ultimate",
+      "name": "Ultimate: Smash It All!",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nAfter a series of hammer attacks, launches Bubblegum to cause an explosion, dealing massive Physical DMG to enemies in an area.\nOn activating the heavy attack, gains 6 Claw Sharpeners.\nUpon landing the downward attack from above on an enemy, triggers a Quick Assist and restores X HP to all squad members.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2090.9,
+              "dazePct": 372.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2281,
+              "dazePct": 389.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2471.1,
+              "dazePct": 406.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2661.2,
+              "dazePct": 423.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2851.3,
+              "dazePct": 440.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3041.4,
+              "dazePct": 457.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3231.5,
+              "dazePct": 474.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3421.6,
+              "dazePct": 491.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3611.7,
+              "dazePct": 508.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3801.8,
+              "dazePct": 525.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3991.9,
+              "dazePct": 542.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4182,
+              "dazePct": 559.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4372.1,
+              "dazePct": 576.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4562.2,
+              "dazePct": 593.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4752.3,
+              "dazePct": 610.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4942.4,
+              "dazePct": 627.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 525% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 1,750% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 150%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 1.5,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 150%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 615% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 2,050% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 175%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 1.75,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 175%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 705% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 2,350% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 200%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 2,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 200%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 795% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 2,650% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 225%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 2.25,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 225%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 885% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 2,950% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 250%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 2.5,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 250%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 975% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 3,250% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 275%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 2.75,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 275%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Characters in the Angelic Chord-ination state gain increased ATK, equal to 30% of Sunna's initial ATK, up to a maximum of A ATK. When Sunna's initial ATK reaches B, the ATK bonus granted to all squad members reaches its maximum.\nWhen attacks from Basic Attack: Naughty Cat Spotted, EX Special Attack: Bubblegum Barrage, EX Special Attack: Special Photography Technique, Chain Attack: Don't Mess With the Cat, or Ultimate: Smash It All! hit an enemy, apply Cat's Gaze to the target for 12s. While Sunna is the currently active character, the duration of Cat's Gaze is continuously refreshed. Some normal enemies affected by Cat's Gaze show reduced aggression toward Sunna.\nWhen Attack or Anomaly characters in the squad continuously land attacks on enemies affected by Cat's Gaze, Cat's Gaze is triggered and removed:\nWhen triggered by an Attack character, deals the Agent's Attribute DMG equal to 1,050% of ATK to enemies in an area.\nWhen triggered by an Anomaly character, deals the Agent's Attribute DMG equal to 3,500% of ATK to enemies in an area. This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 300%.\nDMG dealt by Cat's Gaze is treated as DMG dealt by the triggering Agent.\nWhen multiple enemies on the field have Cat's Gaze, only the primary attack target's Cat's Gaze is triggered. Upon triggering, Cat's Gaze is removed from all enemies on the field.\nWhen an enemy is Stunned, the number of attacks required to trigger Cat's Gaze is significantly reduced.",
+        "effects": [
+          {
+            "stat": "critDmg",
+            "value": 3,
+            "condition": "This DMG is guaranteed to CRIT, and the CRIT DMG is increased by 300%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Cuteness Is Justice",
+    "additionalAbility": {
+      "name": "Additional Ability: Daydreamer's Counterpoint",
+      "description": "When another character in your squad is an Attack character or shares the same Faction:\nWhen characters inside Ether Veil: Delusion Reprise land attacks on enemies, the target's Stun DMG Multiplier increases by 30% for 40s.\nWhen Sunna enters the battlefield, she gains 15 Energy. In Investigation Zone mode, the effect can trigger once every 180s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "\"Loneliness Corruption Symptoms\"",
+      "description": "When Sunna enters the battlefield, she gains 15 Energy. In Investigation Zone Mode, this effect can trigger once every 180s. When Cat's Gaze triggers and damages an enemy, the target's DEF is reduced by 7% for 40s, stacking up to 3 times. The duration of each stack is calculated separately.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "\"Feline Go-With-the-Flow\"",
+      "description": "While Sunna is within any Ether Veil, all squad members gain 10% ATK and she obtains 1 Claw Sharpener every 10s.\nThe number of attacks required to trigger Cat's Gaze is reduced, and the DMG Multiplier on trigger is increased:\nWhen triggered by an Attack character, the DMG Multiplier is increased by 200%.\nWhen triggered by an Anomaly character, the DMG Multiplier is increased by 300%.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.1,
+          "condition": "While Sunna is within any Ether Veil, all squad members gain 10% ATK and she obtains 1 Claw Sharpener every 10s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "\"Transformation Apple\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "\"Delusion Investigation Team\"",
+      "description": "When Sunna uses her Ultimate, all squad members deal 18% increased DMG for 60s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.18,
+          "condition": "When Sunna uses her Ultimate, all squad members deal 18% increased DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "\"Galaxy Tramway\"",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "\"Hollow Big Bang\"",
+      "description": "When Sunna uses an EX Special Attack, she enters the Focused Creation! state for 8s.\nWhile in the Focused Creation! state, all attacks Sunna performs are guaranteed to CRIT, and her CRIT DMG increases by 0.03% of her initial ATK, up to a maximum of 105%.\nWhile in the Focused Creation! state, Sunna's Anti-Interrupt Level is increased, and DMG taken is reduced by 40%.\nWhile in the Focused Creation! state, Sunna can trigger Cat's Gaze, its DMG being calculated using Attack Agent rules. If Cat's Gaze is triggered while Sunna has a Claw Sharpener, the Claw Sharpener is immediately consumed, and Cat's Gaze is reapplied to the enemy.\nWhile in the Focused Creation! state, DMG dealt when any squad member triggers Cat's Gaze increases by 50%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.0003,
+          "condition": "While in the Focused Creation! state, all attacks Sunna performs are guaranteed to CRIT, and her CRIT DMG increases by 0.03% of her initial ATK, up to a maximum of 105%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "sunna",
+  "gameId": 1491,
+  "nameKo": "수나",
+  "nameEn": "Sunna",
+  "rarity": "S",
+  "attribute": "physical",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 681,
+      "atk": 108,
+      "impact": 98,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1,
+      "anomalyProficiency": 95,
+      "anomalyMastery": 96
+    },
+    "growth": {
+      "hp": 92.4944,
+      "atk": 6.3517,
+      "def": 6.5524
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 468,
+        "atk": 39,
+        "def": 33
+      },
+      {
+        "hp": 936,
+        "atk": 77,
+        "def": 66
+      },
+      {
+        "hp": 1403,
+        "atk": 116,
+        "def": 99
+      },
+      {
+        "hp": 1871,
+        "atk": 154,
+        "def": 133
+      },
+      {
+        "hp": 2339,
+        "atk": 193,
+        "def": 166
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "atkPct": 0
+      },
+      {
+        "atk": 0,
+        "atkPct": 0.07
+      },
+      {
+        "atk": 25,
+        "atkPct": 0.07
+      },
+      {
+        "atk": 25,
+        "atkPct": 0.14
+      },
+      {
+        "atk": 50,
+        "atkPct": 0.14
+      },
+      {
+        "atk": 50,
+        "atkPct": 0.21
+      },
+      {
+        "atk": 75,
+        "atkPct": 0.21
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle58.png"
+}

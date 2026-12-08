@@ -1,0 +1,149 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 8% for 40s. The equipper deals 15% more DMG to enemies whose current HP is below 50% of their Max HP.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.08,
+          "condition": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 8% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "The equipper deals 15% more DMG to enemies whose current HP is below 50% of their Max HP.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 9.2% for 40s. The equipper deals 17.3% more DMG to enemies whose current HP is below 50% of their Max HP.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.092,
+          "condition": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 9.2% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.17300000000000001,
+          "condition": "The equipper deals 17.3% more DMG to enemies whose current HP is below 50% of their Max HP.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 10.4% for 40s. The equipper deals 19.5% more DMG to enemies whose current HP is below 50% of their Max HP.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.10400000000000001,
+          "condition": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 10.4% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.195,
+          "condition": "The equipper deals 19.5% more DMG to enemies whose current HP is below 50% of their Max HP.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 11.6% for 40s. The equipper deals 21.8% more DMG to enemies whose current HP is below 50% of their Max HP.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.11599999999999999,
+          "condition": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 11.6% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.218,
+          "condition": "The equipper deals 21.8% more DMG to enemies whose current HP is below 50% of their Max HP.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 12.8% for 40s. The equipper deals 24% more DMG to enemies whose current HP is below 50% of their Max HP.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.128,
+          "condition": "When using an EX Special Attack, the equipper's CRIT Rate is increased by 12.8% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.24,
+          "condition": "The equipper deals 24% more DMG to enemies whose current HP is below 50% of their Max HP.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "candlelit-scheme",
+  "gameId": 13022,
+  "nameKo": "촛불 트릭",
+  "nameEn": "Candlelit Scheme",
+  "rarity": "A",
+  "specialty": "armorer",
+  "mainStat": {
+    "stat": "def",
+    "value": 24
+  },
+  "subStat": {
+    "stat": "defPct",
+    "value": 0.16
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_22.png"
+}

@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases CRIT DMG by 45%. When using an EX Special Attack, Chain Attack, or Ultimate to deal Ice DMG, the equipper gains the Absolute Zero Death Sentence effect for 3s. While Absolute Zero Death Sentence is active, the character ignores 25% of the enemy's DEF when landing a hit.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.45,
+          "condition": "Increases CRIT DMG by 45%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.25,
+          "condition": "While Absolute Zero Death Sentence is active, the character ignores 25% of the enemy's DEF when landing a hit.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases CRIT DMG by 51.75%. When using an EX Special Attack, Chain Attack, or Ultimate to deal Ice DMG, the equipper gains the Absolute Zero Death Sentence effect for 3s. While Absolute Zero Death Sentence is active, the character ignores 28.75% of the enemy's DEF when landing a hit.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.5175,
+          "condition": "Increases CRIT DMG by 51.75%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.2875,
+          "condition": "While Absolute Zero Death Sentence is active, the character ignores 28.75% of the enemy's DEF when landing a hit.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases CRIT DMG by 58.5%. When using an EX Special Attack, Chain Attack, or Ultimate to deal Ice DMG, the equipper gains the Absolute Zero Death Sentence effect for 3s. While Absolute Zero Death Sentence is active, the character ignores 32.5% of the enemy's DEF when landing a hit.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.585,
+          "condition": "Increases CRIT DMG by 58.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.325,
+          "condition": "While Absolute Zero Death Sentence is active, the character ignores 32.5% of the enemy's DEF when landing a hit.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases CRIT DMG by 65.25%. When using an EX Special Attack, Chain Attack, or Ultimate to deal Ice DMG, the equipper gains the Absolute Zero Death Sentence effect for 3s. While Absolute Zero Death Sentence is active, the character ignores 36.25% of the enemy's DEF when landing a hit.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.6525,
+          "condition": "Increases CRIT DMG by 65.25%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.3625,
+          "condition": "While Absolute Zero Death Sentence is active, the character ignores 36.25% of the enemy's DEF when landing a hit.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases CRIT DMG by 72%. When using an EX Special Attack, Chain Attack, or Ultimate to deal Ice DMG, the equipper gains the Absolute Zero Death Sentence effect for 3s. While Absolute Zero Death Sentence is active, the character ignores 40% of the enemy's DEF when landing a hit.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.72,
+          "condition": "Increases CRIT DMG by 72%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "defReduction",
+          "value": 0.4,
+          "condition": "While Absolute Zero Death Sentence is active, the character ignores 40% of the enemy's DEF when landing a hit.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "myriad-eclipse",
+  "gameId": 14129,
+  "nameKo": "천변하는 태양의 몰락",
+  "nameEn": "Myriad Eclipse",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.096
+  },
+  "signatureFor": "hugo",
+  "icon": "/ui/zzz/Weapon_S_1291.png"
+}

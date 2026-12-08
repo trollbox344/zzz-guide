@@ -1,0 +1,54 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper gains 1 Charge stack every 3s, stacking up to 6 times. When launching an EX Special Attack, consumes all Charge stacks and each stack consumed increases the skill's Daze inflicted by 4%.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper gains 1 Charge stack every 3s, stacking up to 6 times. When launching an EX Special Attack, consumes all Charge stacks and each stack consumed increases the skill's Daze inflicted by 4.6%.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper gains 1 Charge stack every 3s, stacking up to 6 times. When launching an EX Special Attack, consumes all Charge stacks and each stack consumed increases the skill's Daze inflicted by 5.2%.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper gains 1 Charge stack every 3s, stacking up to 6 times. When launching an EX Special Attack, consumes all Charge stacks and each stack consumed increases the skill's Daze inflicted by 5.8%.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper gains 1 Charge stack every 3s, stacking up to 6 times. When launching an EX Special Attack, consumes all Charge stacks and each stack consumed increases the skill's Daze inflicted by 6.4%.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "six-shooter",
+  "gameId": 14003,
+  "nameKo": "리볼버 로터",
+  "nameEn": "Six Shooter",
+  "rarity": "A",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.06
+  },
+  "icon": "/ui/zzz/Weapon_S_Common_03.png"
+}

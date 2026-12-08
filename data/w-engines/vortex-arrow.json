@@ -1,0 +1,55 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's attacks inflict 8% more Daze on their main target.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's attacks inflict 9% more Daze on their main target.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's attacks inflict 10% more Daze on their main target.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's attacks inflict 11% more Daze on their main target.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's attacks inflict 12% more Daze on their main target.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "vortex-arrow",
+  "gameId": 12008,
+  "nameKo": "「급류」-화살",
+  "nameEn": "[Vortex] Arrow",
+  "rarity": "B",
+  "specialty": "stun",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.048
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_08.png"
+}

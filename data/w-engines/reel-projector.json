@@ -1,0 +1,54 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When a squad member's HP is greater than or equal to 50%, they take 7.5% less DMG, and 10 less Miasma Contamination. Only one instance of this effect can exist in the same squad.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "When a squad member's HP is greater than or equal to 50%, they take 8.6% less DMG, and 11.5 less Miasma Contamination. Only one instance of this effect can exist in the same squad.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "When a squad member's HP is greater than or equal to 50%, they take 9.7% less DMG, and 13 less Miasma Contamination. Only one instance of this effect can exist in the same squad.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "When a squad member's HP is greater than or equal to 50%, they take 10.8% less DMG, and 14.5 less Miasma Contamination. Only one instance of this effect can exist in the same squad.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "When a squad member's HP is greater than or equal to 50%, they take 12% less DMG, and 16 less Miasma Contamination. Only one instance of this effect can exist in the same squad.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "reel-projector",
+  "gameId": 13016,
+  "nameKo": "조명을 새기는 칼",
+  "nameEn": "Reel Projector",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "impactPct",
+    "value": 0.06
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_16.png"
+}

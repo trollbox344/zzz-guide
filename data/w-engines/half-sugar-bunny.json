@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's Energy Regen increases by 0.46/s. All squad members gain 10% ATK and 10% Max HP. Only one instance of this effect can exist in the same squad. When the equipper activates or extends an Ether Veil, all squad members gain 30% CRIT DMG for 60s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.1,
+          "condition": "All squad members gain 10% ATK and 10% Max HP.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critDmg",
+          "value": 0.3,
+          "condition": "When the equipper activates or extends an Ether Veil, all squad members gain 30% CRIT DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's Energy Regen increases by 0.53/s. All squad members gain 11.5% ATK and 11.5% Max HP. Only one instance of this effect can exist in the same squad. When the equipper activates or extends an Ether Veil, all squad members gain 34.5% CRIT DMG for 60s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.115,
+          "condition": "All squad members gain 11.5% ATK and 11.5% Max HP.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critDmg",
+          "value": 0.345,
+          "condition": "When the equipper activates or extends an Ether Veil, all squad members gain 34.5% CRIT DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's Energy Regen increases by 0.6/s. All squad members gain 13% ATK and 13% Max HP. Only one instance of this effect can exist in the same squad. When the equipper activates or extends an Ether Veil, all squad members gain 39% CRIT DMG for 60s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.13,
+          "condition": "All squad members gain 13% ATK and 13% Max HP.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critDmg",
+          "value": 0.39,
+          "condition": "When the equipper activates or extends an Ether Veil, all squad members gain 39% CRIT DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's Energy Regen increases by 0.67/s. All squad members gain 14.5% ATK and 14.5% Max HP. Only one instance of this effect can exist in the same squad. When the equipper activates or extends an Ether Veil, all squad members gain 43.5% CRIT DMG for 60s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.145,
+          "condition": "All squad members gain 14.5% ATK and 14.5% Max HP.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critDmg",
+          "value": 0.435,
+          "condition": "When the equipper activates or extends an Ether Veil, all squad members gain 43.5% CRIT DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's Energy Regen increases by 0.74/s. All squad members gain 16% ATK and 16% Max HP. Only one instance of this effect can exist in the same squad. When the equipper activates or extends an Ether Veil, all squad members gain 48% CRIT DMG for 60s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.16,
+          "condition": "All squad members gain 16% ATK and 16% Max HP.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "critDmg",
+          "value": 0.48,
+          "condition": "When the equipper activates or extends an Ether Veil, all squad members gain 48% CRIT DMG for 60s.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "half-sugar-bunny",
+  "gameId": 14134,
+  "nameKo": "당도 50% 눈토끼",
+  "nameEn": "Half-Sugar Bunny",
+  "rarity": "S",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "zhao",
+  "icon": "/ui/zzz/Weapon_S_1341.png"
+}

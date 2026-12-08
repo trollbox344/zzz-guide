@@ -1,0 +1,3000 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-dancing-fans",
+      "type": "basic",
+      "name": "Basic Attack: Dancing Fans",
+      "description": "Press to activate:\nLaunches up to five attacks against enemies ahead, dealing Wind DMG.\nDuring the 5th attack, Velina's Anti-Interrupt Level increases, and DMG taken is reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.7,
+              "dazePct": 23.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48.9,
+              "dazePct": 23.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 169.1,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 125.6,
+              "dazePct": 62.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 229.6,
+              "dazePct": 112.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.4,
+              "dazePct": 24.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 53.4,
+              "dazePct": 24.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 184.5,
+              "dazePct": 84.2,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 137.1,
+              "dazePct": 65.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 250.5,
+              "dazePct": 117.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.1,
+              "dazePct": 25.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 57.9,
+              "dazePct": 25.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 199.9,
+              "dazePct": 87.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 148.6,
+              "dazePct": 68.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 271.4,
+              "dazePct": 123.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.8,
+              "dazePct": 26.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 62.4,
+              "dazePct": 26.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 215.3,
+              "dazePct": 91.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 160.1,
+              "dazePct": 71.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 292.3,
+              "dazePct": 128.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70.5,
+              "dazePct": 28,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66.9,
+              "dazePct": 27.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 230.7,
+              "dazePct": 95.3,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 171.6,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 313.2,
+              "dazePct": 133.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.2,
+              "dazePct": 29.1,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 71.4,
+              "dazePct": 29,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 246.1,
+              "dazePct": 99,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 183.1,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 334.1,
+              "dazePct": 138.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.9,
+              "dazePct": 30.2,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 75.9,
+              "dazePct": 30.1,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 261.5,
+              "dazePct": 102.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 194.6,
+              "dazePct": 80.3,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 355,
+              "dazePct": 143.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 84.6,
+              "dazePct": 31.3,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 80.4,
+              "dazePct": 31.2,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 276.9,
+              "dazePct": 106.4,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 206.1,
+              "dazePct": 83.2,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 375.9,
+              "dazePct": 149.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 89.3,
+              "dazePct": 32.4,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 84.9,
+              "dazePct": 32.3,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 292.3,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 217.6,
+              "dazePct": 86.1,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 396.8,
+              "dazePct": 154.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 94,
+              "dazePct": 33.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 89.4,
+              "dazePct": 33.4,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 307.7,
+              "dazePct": 113.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 229.1,
+              "dazePct": 89,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 417.7,
+              "dazePct": 159.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.7,
+              "dazePct": 34.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 93.9,
+              "dazePct": 34.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 323.1,
+              "dazePct": 117.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 240.6,
+              "dazePct": 91.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 438.6,
+              "dazePct": 164.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 103.4,
+              "dazePct": 35.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 98.4,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 338.5,
+              "dazePct": 121.2,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 252.1,
+              "dazePct": 94.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 459.5,
+              "dazePct": 169.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 108.1,
+              "dazePct": 36.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 102.9,
+              "dazePct": 36.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 353.9,
+              "dazePct": 124.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 263.6,
+              "dazePct": 97.7,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 480.4,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 112.8,
+              "dazePct": 37.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 107.4,
+              "dazePct": 37.8,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 369.3,
+              "dazePct": 128.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 275.1,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 501.3,
+              "dazePct": 180.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 117.5,
+              "dazePct": 39,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 111.9,
+              "dazePct": 38.9,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 384.7,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 286.6,
+              "dazePct": 103.5,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 522.2,
+              "dazePct": 185.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 122.2,
+              "dazePct": 40.1,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 116.4,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 400.1,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 298.1,
+              "dazePct": 106.4,
+              "scaling": "atk",
+              "element": "wind"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 543.1,
+              "dazePct": 190.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-windward-sweep",
+      "type": "dodge",
+      "name": "Dodge: Windward Sweep",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-gale-step",
+      "type": "dodge",
+      "name": "Dash Attack: Gale Step",
+      "description": "Press during a dodge to activate:\nDelivers a quick attack forward, dealing Wind DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 99.7,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.8,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 117.9,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.1,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 145.2,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 154.3,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.4,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 172.5,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.6,
+              "dazePct": 60.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190.7,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.8,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208.9,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 227.1,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 236.2,
+              "dazePct": 72.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-cloudrend",
+      "type": "dodge",
+      "name": "Dodge Counter: Cloudrend",
+      "description": "Press during a Perfect Dodge to activate:\nLaunches a series of attacks on the target, dealing Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 394.9,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 789.8,
+              "dazePct": 48.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1184.7,
+              "dazePct": 61.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1579.6,
+              "dazePct": 74.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1974.5,
+              "dazePct": 87.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2369.4,
+              "dazePct": 100.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2764.3,
+              "dazePct": 113.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3159.2,
+              "dazePct": 126.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3554.1,
+              "dazePct": 139.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3949,
+              "dazePct": 152,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4343.9,
+              "dazePct": 164.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4738.8,
+              "dazePct": 177.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5133.7,
+              "dazePct": 190.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5528.6,
+              "dazePct": 203.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5923.5,
+              "dazePct": 216.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 6318.4,
+              "dazePct": 229.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-emergency-protocol",
+      "type": "assist",
+      "name": "Quick Assist: Emergency Protocol",
+      "description": "When the active character is launched, press to activate:\nUnleashes consecutive attacks against the target, dealing Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 203.8,
+              "dazePct": 86.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 222.4,
+              "dazePct": 90.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241,
+              "dazePct": 94.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 259.6,
+              "dazePct": 98.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 278.2,
+              "dazePct": 102.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 296.8,
+              "dazePct": 106.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 315.4,
+              "dazePct": 110.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 334,
+              "dazePct": 114.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 352.6,
+              "dazePct": 118.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.2,
+              "dazePct": 122.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 389.8,
+              "dazePct": 126.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 408.4,
+              "dazePct": 130.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 427,
+              "dazePct": 134.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 445.6,
+              "dazePct": 138.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 464.2,
+              "dazePct": 142.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 482.8,
+              "dazePct": 146.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-judicious-intervention",
+      "type": "assist",
+      "name": "Defensive Assist: Judicious Intervention",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-negotiation-techniques",
+      "type": "assist",
+      "name": "Assist Follow-Up: Negotiation Techniques",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes a series of attacks, dealing Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532.7,
+              "dazePct": 396.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 581.2,
+              "dazePct": 414.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 629.7,
+              "dazePct": 432.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 678.2,
+              "dazePct": 451,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 726.7,
+              "dazePct": 469.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 775.2,
+              "dazePct": 487.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 823.7,
+              "dazePct": 505.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 872.2,
+              "dazePct": 523.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 920.7,
+              "dazePct": 541.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 969.2,
+              "dazePct": 559.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1017.7,
+              "dazePct": 577.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1066.2,
+              "dazePct": 595.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1114.7,
+              "dazePct": 613.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1163.2,
+              "dazePct": 632,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1211.7,
+              "dazePct": 650.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1260.2,
+              "dazePct": 668.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-wind-shear-purging-surge",
+      "type": "special",
+      "name": "Special Attack: Wind Shear - Purging Surge",
+      "description": "Press to activate:\nUnleashes a sweeping gust forward, dealing Wind DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.6,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.4,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.8,
+              "dazePct": 56.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.2,
+              "dazePct": 58.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.6,
+              "dazePct": 61.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91,
+              "dazePct": 63.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.4,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 101.8,
+              "dazePct": 68,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.2,
+              "dazePct": 70.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 112.6,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118,
+              "dazePct": 74.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.4,
+              "dazePct": 77.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 128.8,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 134.2,
+              "dazePct": 81.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.6,
+              "dazePct": 84.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-wind-shear-purifying-rise",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Wind Shear - Purifying Rise",
+      "description": "With enough Energy, press to activate:\nDodges backward, then unleashes a massive wind blast to attack enemies, dealing Wind DMG.\nDuring the backward dodge, a dodge effect is active. Successfully dodging an enemy attack triggers Vital View.\nAfter using this skill, press to chain into the 5th hit of the Basic Attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 440.5,
+              "dazePct": 302.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 480.6,
+              "dazePct": 316.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 520.7,
+              "dazePct": 330.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 560.8,
+              "dazePct": 343.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 600.9,
+              "dazePct": 357.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 641,
+              "dazePct": 371.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 681.1,
+              "dazePct": 385.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 721.2,
+              "dazePct": 399.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 761.3,
+              "dazePct": 412.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 801.4,
+              "dazePct": 426.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 841.5,
+              "dazePct": 440.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 881.6,
+              "dazePct": 454.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 921.7,
+              "dazePct": 468.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 961.8,
+              "dazePct": 481.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1001.9,
+              "dazePct": 495.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1042,
+              "dazePct": 509.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-wind-shear-triple-deathblow",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Wind Shear - Triple Deathblow",
+      "description": "With enough energy and after using EX Special Attack: Wind Shear - Purifying Rise, press or hold to activate:\nContinuously swings the fan, dealing Wind DMG.\nAfter using this skill, press to chain into the 5th hit of the Basic Attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 725.2,
+              "dazePct": 515.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 791.2,
+              "dazePct": 538.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 857.2,
+              "dazePct": 562.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 923.2,
+              "dazePct": 585.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 989.2,
+              "dazePct": 609.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1055.2,
+              "dazePct": 632.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1121.2,
+              "dazePct": 656.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1187.2,
+              "dazePct": 679.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1253.2,
+              "dazePct": 703.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1319.2,
+              "dazePct": 726.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1385.2,
+              "dazePct": 750.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1451.2,
+              "dazePct": 773.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1517.2,
+              "dazePct": 797.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1583.2,
+              "dazePct": 820.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1649.2,
+              "dazePct": 844.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1715.2,
+              "dazePct": 867.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-wind-shear-eye-of-the-storm",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Wind Shear - Eye of the Storm",
+      "description": "With 90 or more Windbloom, hold or to activate:\nVelina channels a whirlwind and summons a Sweeping Cyclone to continuously attack enemies and triggers the previous character's Quick Assist.\nSweeping Cyclone lasts for 5s and deals Wind DMG to nearby enemies once every 0.5s.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 216.7,
+              "dazePct": 183.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 236.4,
+              "dazePct": 191.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 256.1,
+              "dazePct": 200.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 275.8,
+              "dazePct": 208.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 295.5,
+              "dazePct": 217,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 315.2,
+              "dazePct": 225.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 334.9,
+              "dazePct": 233.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 354.6,
+              "dazePct": 242.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374.3,
+              "dazePct": 250.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 394,
+              "dazePct": 259,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413.7,
+              "dazePct": 267.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 433.4,
+              "dazePct": 275.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.1,
+              "dazePct": 284.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 472.8,
+              "dazePct": 292.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.5,
+              "dazePct": 301,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 512.2,
+              "dazePct": 309.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-thousandfold-spiral",
+      "type": "chain",
+      "name": "Chain Attack: Thousandfold Spiral",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nTransforms into a hurricane to unleash multiple attacks against enemies, followed by a Finishing Move, dealing massive Wind DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 800.4,
+              "dazePct": 238.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 873.2,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 946,
+              "dazePct": 260.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1018.8,
+              "dazePct": 271.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1091.6,
+              "dazePct": 282,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1164.4,
+              "dazePct": 292.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1237.2,
+              "dazePct": 303.8,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1310,
+              "dazePct": 314.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1382.8,
+              "dazePct": 325.6,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1455.6,
+              "dazePct": 336.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1528.4,
+              "dazePct": 347.4,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1601.2,
+              "dazePct": 358.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1674,
+              "dazePct": 369.2,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1746.8,
+              "dazePct": 380.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1819.6,
+              "dazePct": 391,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1892.4,
+              "dazePct": 401.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-heed-the-tempest",
+      "type": "ultimate",
+      "name": "Ultimate: Heed the Tempest",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes multiple attacks against enemies ahead, dealing massive Wind DMG.\nAfter using this skill, the previous character's Quick Assist is triggered.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2188.3,
+              "dazePct": 381.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2387.3,
+              "dazePct": 398.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2586.3,
+              "dazePct": 416.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2785.3,
+              "dazePct": 433.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2984.3,
+              "dazePct": 450.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3183.3,
+              "dazePct": 468.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3382.3,
+              "dazePct": 485.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3581.3,
+              "dazePct": 503.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3780.3,
+              "dazePct": 520.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3979.3,
+              "dazePct": 537.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4178.3,
+              "dazePct": 555.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4377.3,
+              "dazePct": 572.7,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4576.3,
+              "dazePct": 590.1,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4775.3,
+              "dazePct": 607.5,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4974.3,
+              "dazePct": 624.9,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5173.3,
+              "dazePct": 642.3,
+              "scaling": "atk",
+              "element": "wind"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 90%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 85% and 135% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 100%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 95% and 155% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 110%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 105% and 175% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 120%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 115% and 195% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 130%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 125% and 215% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 140%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 135% and 235% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.\nWhen Velina enters the battlefield, she gains 45 Windbloom. In Investigation Zone mode, this effect can trigger once every 180s. Using EX Special Attack: Wind Shear - Purifying Rise or EX Special Attack: Wind Shear - Triple Deathblow grants 45 , up to a maximum of 135 Windbloom.\nWhen Velina triggers Vortex, she gains 1 point of and summons a , dealing Wind DMG. This effect can trigger once every 3s. When Velina has 2 points of Windbite, the next time she triggers Vortex, 2 points of Windbite are consumed to increase that Vortex's DMG Multiplier by 150%. In addition, a is summoned instead of a Condensed Cyclone, which does not grant Windbite.\nWhen Velina's summoned Sweeping Cyclone hits an enemy suffering Contamination for the first time, it triggers , converting it into a Sweeping Cyclone of the corresponding attribute, dealing the corresponding attribute's DMG. When Sweeping Cyclone hits an enemy, the enemy's Wind Anomaly Buildup RES is reduced by 7% for 35s. Repeated triggers reset the duration. If a Sweeping Cyclone enhanced by Chromatic Tint hits an enemy, the enemy's corresponding Attribute Anomaly Buildup RES is also reduced by 7% for 35s. Repeated triggers reset the duration.\nWhen an enemy affected by Sweeping Cyclone is defeated, the duration of that Sweeping Cyclone is extended by 5s. This effect can only trigger once for the same Sweeping Cyclone, and only one Sweeping Cyclone can exist at a time.\nCondensed Cyclone and Sweeping Cyclone trigger an explosion when they dissipate. If this explosion hits an enemy suffering a Wind Anomaly, it triggers one instance of Abloom DMG against the target: resolves an additional instance of Attribute Anomaly DMG, dealing a fixed 145% and 255% multiplier Wind Anomaly DMG respectively.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.0021,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "anomalyMastery",
+            "value": 0.5,
+            "condition": "When Velina's initial Energy Regen exceeds 1.2, every additional 0.01 increases DMG dealt by 0.21%, up to a maximum increase of 35%, and increases Anomaly Mastery by 0.5, up to a maximum increase of 84.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Breeze in Bloom",
+    "additionalAbility": {
+      "name": "Additional Ability: Tea Party Etiquette",
+      "description": "When another character in your squad is an Anomaly character or shares the same attribute:\nVelina's Windswept and Vortex DMG increases by 10%. When the heavy attack from an Ultimate hits an enemy suffering a Wind Attribute Anomaly, it triggers an instance of Abloom DMG against the target: resolves one additional instance of Attribute Anomaly DMG, fixed at 680% of Wind Attribute Anomaly DMG.\nFor Core Passive: Breeze in Bloom, the Attribute Anomaly Buildup RES reduction from Sweeping Cyclone is further increased by 7%, while Daze inflicted increases by 30%, and accumulated Attribute Anomaly Buildup increases by 15%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Orderly Elegance",
+      "description": "Sweeping Cyclone from Additional Ability: Tea Party Etiquette deals an additional 20% Daze.\nWhen Velina triggers Vortex, she ignores 20% of the target's All-Attribute RES. When squad members deal Windswept DMG, 20% of the target's Wind RES is ignored.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Saturation Project",
+      "description": "When Velina triggers Windswept, she can also gain 1 point of Windbite. This effect can trigger once every 5s.\nAfter Sweeping Cyclone triggers the Chromatic Tint effect, it can accumulate the corresponding attribute's Anomaly Buildup. The buildup accumulated by this attack is excluded from Anomaly DMG calculations.\nThe DMG increase effects of Velina's Windswept and Vortex from Additional Ability: Tea Party Etiquette are further increased by 15%.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Conquest by Etiquette",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Tea Party Tribunal",
+      "description": "When Velina uses an EX Special Attack, her ATK increases by 15% for 40s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.15,
+          "condition": "When Velina uses an EX Special Attack, her ATK increases by 15% for 40s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Death Witch",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Chief Angel",
+      "description": "When Velina consumes 2 points of Windbite to increase the DMG Multiplier of Vortex, she gains 1 point of Windbite. This effect can trigger once every 6s.\nWhen Velina hits an enemy suffering a Wind Attribute Anomaly, the Wind Attribute Anomaly Buildup she inflicts increases by 20%.\nWhen Velina inflicts Windswept on an enemy already affected by Windswept, the new Windswept's DMG increases based on the remaining duration of the previous. Each remaining second increases the DMG by 2.5%, up to a maximum increase of 40%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.025,
+          "condition": "Each remaining second increases the DMG by 2.5%, up to a maximum increase of 40%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "velina",
+  "gameId": 1561,
+  "nameKo": "벨리나",
+  "nameEn": "Velina",
+  "rarity": "S",
+  "attribute": "wind",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 626,
+      "atk": 126,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 111,
+      "anomalyMastery": 112
+    },
+    "growth": {
+      "hp": 84.9779,
+      "atk": 7.586,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 45,
+        "def": 34
+      },
+      {
+        "hp": 859,
+        "atk": 90,
+        "def": 68
+      },
+      {
+        "hp": 1289,
+        "atk": 134,
+        "def": 101
+      },
+      {
+        "hp": 1719,
+        "atk": 179,
+        "def": 135
+      },
+      {
+        "hp": 2149,
+        "atk": 224,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyProficiency": 0
+      },
+      {
+        "atk": 0,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 54
+      },
+      {
+        "atk": 75,
+        "anomalyProficiency": 54
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle64.png"
+}

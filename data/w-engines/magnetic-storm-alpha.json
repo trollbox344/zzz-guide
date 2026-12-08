@@ -1,0 +1,105 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 25 for 10s. This effect can trigger once every 20s.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 25,
+          "condition": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 25 for 10s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 28 for 10s. This effect can trigger once every 20s.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 28,
+          "condition": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 28 for 10s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 32 for 10s. This effect can trigger once every 20s.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 32,
+          "condition": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 32 for 10s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 36 for 10s. This effect can trigger once every 20s.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 36,
+          "condition": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 36 for 10s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 40 for 10s. This effect can trigger once every 20s.",
+      "effects": [
+        {
+          "stat": "anomalyMastery",
+          "value": 40,
+          "condition": "Accumulating Anomaly Buildup increases the equipper's Anomaly Mastery by 40 for 10s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "magnetic-storm-alpha",
+  "gameId": 12010,
+  "nameKo": "「자기 폭풍」-알파",
+  "nameEn": "[Magnetic Storm] Alpha",
+  "rarity": "B",
+  "specialty": "anomaly",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.08
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_10.png"
+}

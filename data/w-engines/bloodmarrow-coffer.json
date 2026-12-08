@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.48%, up to a maximum increase of 24%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.0048,
+          "condition": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.48%, up to a maximum increase of 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.56%, up to a maximum increase of 28%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.005600000000000001,
+          "condition": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.56%, up to a maximum increase of 28%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.64%, up to a maximum increase of 32%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.0064,
+          "condition": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.64%, up to a maximum increase of 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.72%, up to a maximum increase of 36%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.0072,
+          "condition": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.72%, up to a maximum increase of 36%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.8%, up to a maximum increase of 40%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.008,
+          "condition": "When the equipper's CRIT Rate exceeds 100%, each 1% of CRIT Rate above 100% increases DMG dealt by 0.8%, up to a maximum increase of 40%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "bloodmarrow-coffer",
+  "gameId": 13021,
+  "nameKo": "진혈의 비갑",
+  "nameEn": "Bloodmarrow Coffer",
+  "rarity": "A",
+  "specialty": "armorer",
+  "mainStat": {
+    "stat": "def",
+    "value": 24
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.08
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_21.png"
+}

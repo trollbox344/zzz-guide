@@ -1,0 +1,55 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "While Shielded, the equipper's Energy Regen increases by 0.4/s. The Anomaly Buildup of EX Special Attacks and Assist Follow-Ups increases by 36%.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "While Shielded, the equipper's Energy Regen increases by 0.46/s. The Anomaly Buildup of EX Special Attacks and Assist Follow-Ups increases by 40%.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "While Shielded, the equipper's Energy Regen increases by 0.52/s. The Anomaly Buildup of EX Special Attacks and Assist Follow-Ups increases by 45%.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "While Shielded, the equipper's Energy Regen increases by 0.58/s. The Anomaly Buildup of EX Special Attacks and Assist Follow-Ups increases by 50%.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "While Shielded, the equipper's Energy Regen increases by 0.64/s. The Anomaly Buildup of EX Special Attacks and Assist Follow-Ups increases by 55%.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "peacekeeper-specialized",
+  "gameId": 13127,
+  "nameKo": "평화 수호자-특화형",
+  "nameEn": "Peacekeeper - Specialized",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "signatureFor": "seth",
+  "icon": "/ui/zzz/Weapon_A_1271.png"
+}

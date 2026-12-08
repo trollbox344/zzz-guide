@@ -1,0 +1,55 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "EX Special Attacks inflict 10% more Daze.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "EX Special Attacks inflict 11.5% more Daze.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "EX Special Attacks inflict 13% more Daze.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "EX Special Attacks inflict 14.5% more Daze.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "EX Special Attacks inflict 16% more Daze.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "vortex-revolver",
+  "gameId": 12007,
+  "nameKo": "「급류」-총",
+  "nameEn": "[Vortex] Revolver",
+  "rarity": "B",
+  "specialty": "stun",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.08
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_07.png"
+}

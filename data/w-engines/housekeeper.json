@@ -1,0 +1,130 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.45/s. When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 3%, stacking up to 15 times and lasting 1s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.03,
+          "condition": "When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 3%, stacking up to 15 times and lasting 1s.",
+          "stacks": {
+            "max": 15,
+            "default": 15
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.52/s. When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 3.5%, stacking up to 15 times and lasting 1s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.035,
+          "condition": "When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 3.5%, stacking up to 15 times and lasting 1s.",
+          "stacks": {
+            "max": 15,
+            "default": 15
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.58/s. When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4%, stacking up to 15 times and lasting 1s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.04,
+          "condition": "When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4%, stacking up to 15 times and lasting 1s.",
+          "stacks": {
+            "max": 15,
+            "default": 15
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.65/s. When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4.4%, stacking up to 15 times and lasting 1s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.044000000000000004,
+          "condition": "When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4.4%, stacking up to 15 times and lasting 1s.",
+          "stacks": {
+            "max": 15,
+            "default": 15
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "While off-field, the equipper's Energy Regen increases by 0.72/s. When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4.8%, stacking up to 15 times and lasting 1s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "elementDmgBonus",
+          "value": 0.048,
+          "condition": "When an EX Special Attack hits an enemy, the equipper's Physical DMG increases by 4.8%, stacking up to 15 times and lasting 1s.",
+          "stacks": {
+            "max": 15,
+            "default": 15
+          },
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "housekeeper",
+  "gameId": 13106,
+  "nameKo": "하우스키퍼",
+  "nameEn": "Housekeeper",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "signatureFor": "corin",
+  "icon": "/ui/zzz/Weapon_A_1061.png"
+}

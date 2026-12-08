@@ -1,0 +1,54 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Any squad members' Dodge Counter, EX Special Attack, Assist Attack, or Chain Attack respectively generates 20/25/30/35 more Decibels and generates 0.7 Energy for the equipper. This effect can trigger once every 12s. The cooldown for each type of attack is independent of others. Passive effects of the same name do not stack.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "Any squad members' Dodge Counter, EX Special Attack, Assist Attack, or Chain Attack respectively generates 23/28.5/34.5/40 more Decibels and generates 0.8 Energy for the equipper. This effect can trigger once every 12s. The cooldown for each type of attack is independent of others. Passive effects of the same name do not stack.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "Any squad members' Dodge Counter, EX Special Attack, Assist Attack, or Chain Attack respectively generates 26/32/39/45 more Decibels and generates 0.9 Energy for the equipper. This effect can trigger once every 12s. The cooldown for each type of attack is independent of others. Passive effects of the same name do not stack.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "Any squad members' Dodge Counter, EX Special Attack, Assist Attack, or Chain Attack respectively generates 29/35.5/43.5/50 more Decibels and generates 1 Energy for the equipper. This effect can trigger once every 12s. The cooldown for each type of attack is independent of others. Passive effects of the same name do not stack.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "Any squad members' Dodge Counter, EX Special Attack, Assist Attack, or Chain Attack respectively generates 32/40/48/55 more Decibels and generates 1.1 Energy for the equipper. This effect can trigger once every 12s. The cooldown for each type of attack is independent of others. Passive effects of the same name do not stack.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "slice-of-time",
+  "gameId": 13002,
+  "nameKo": "시간의 파편",
+  "nameEn": "Slice of Time",
+  "rarity": "A",
+  "specialty": "support",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "penRatio",
+    "value": 0.08
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_02.png"
+}

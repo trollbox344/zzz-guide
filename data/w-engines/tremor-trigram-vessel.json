@@ -1,0 +1,120 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's EX Special Attack and Ultimate DMG increases by 25%. Whenever any squad member takes DMG or recovers HP, the equipper gains 2 Energy. This effect can trigger once every 5s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.25,
+          "condition": "The equipper's EX Special Attack and Ultimate DMG increases by 25%.",
+          "appliesTo": [
+            "exSpecial",
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's EX Special Attack and Ultimate DMG increases by 28.7%. Whenever any squad member takes DMG or recovers HP, the equipper gains 2.3 Energy. This effect can trigger once every 5s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.287,
+          "condition": "The equipper's EX Special Attack and Ultimate DMG increases by 28.7%.",
+          "appliesTo": [
+            "exSpecial",
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's EX Special Attack and Ultimate DMG increases by 32.5%. Whenever any squad member takes DMG or recovers HP, the equipper gains 2.6 Energy. This effect can trigger once every 5s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.325,
+          "condition": "The equipper's EX Special Attack and Ultimate DMG increases by 32.5%.",
+          "appliesTo": [
+            "exSpecial",
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's EX Special Attack and Ultimate DMG increases by 36.2%. Whenever any squad member takes DMG or recovers HP, the equipper gains 2.9 Energy. This effect can trigger once every 5s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.36200000000000004,
+          "condition": "The equipper's EX Special Attack and Ultimate DMG increases by 36.2%.",
+          "appliesTo": [
+            "exSpecial",
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's EX Special Attack and Ultimate DMG increases by 40%. Whenever any squad member takes DMG or recovers HP, the equipper gains 3.2 Energy. This effect can trigger once every 5s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.4,
+          "condition": "The equipper's EX Special Attack and Ultimate DMG increases by 40%.",
+          "appliesTo": [
+            "exSpecial",
+            "ultimate"
+          ],
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "tremor-trigram-vessel",
+  "gameId": 13142,
+  "nameKo": "진괘를 담은 함",
+  "nameEn": "Tremor Trigram Vessel",
+  "rarity": "A",
+  "specialty": "defense",
+  "mainStat": {
+    "stat": "atk",
+    "value": 42
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "signatureFor": "pan-yinhu",
+  "icon": "/ui/zzz/Weapon_A_1421.png"
+}

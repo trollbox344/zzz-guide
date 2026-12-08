@@ -1,0 +1,108 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "ye-shunguang",
+        "caesar",
+        "zhao"
+      ],
+      "note": "시유 방어전 사용률 0.03% · 평균 점수 25646 / 위험 강습 사용률 0.01% · 평균 점수 20275"
+    },
+    {
+      "members": [
+        "starlight-billy",
+        "lucia",
+        "caesar"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 26682"
+    },
+    {
+      "members": [
+        "severian",
+        "rina",
+        "caesar"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 29219"
+    },
+    {
+      "members": [
+        "severian",
+        "norma",
+        "caesar"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 28537"
+    },
+    {
+      "members": [
+        "claret",
+        "trigger",
+        "caesar"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 20138"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/caesar"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "caesar",
+  "discSets": [
+    {
+      "fourPc": "astral-voice",
+      "twoPc": [
+        "shockstar-disco",
+        "king-of-the-summit",
+        "proto-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "proto-punk",
+      "twoPc": [
+        "shockstar-disco",
+        "king-of-the-summit"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "freedom-blues",
+      "twoPc": [
+        "shockstar-disco",
+        "king-of-the-summit",
+        "proto-punk"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct",
+      "penRatio"
+    ],
+    "slot6": [
+      "impactPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

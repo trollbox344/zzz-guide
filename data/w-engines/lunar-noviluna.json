@@ -1,0 +1,55 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Launching an EX Special Attack generates 3 Energy for the equipper. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 2,
+      "description": "Launching an EX Special Attack generates 3.5 Energy for the equipper. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "Launching an EX Special Attack generates 4 Energy for the equipper. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "Launching an EX Special Attack generates 4.5 Energy for the equipper. This effect can trigger once every 12s.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "Launching an EX Special Attack generates 5 Energy for the equipper. This effect can trigger once every 12s.",
+      "effects": []
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lunar-noviluna",
+  "gameId": 12003,
+  "nameKo": "「루나」-초승달",
+  "nameEn": "[Lunar] Noviluna",
+  "rarity": "B",
+  "specialty": "attack",
+  "baseAtk": 32,
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.064
+  },
+  "mainStat": {
+    "stat": "atk",
+    "value": 32
+  },
+  "icon": "/ui/zzz/Weapon_B_Common_03.png"
+}

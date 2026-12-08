@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "shining-aria",
+  "gameId": 33600,
+  "nameKo": "빛의 아리아",
+  "nameEn": "Shining Aria",
+  "twoPiece": [
+    {
+      "stat": "elementDmgBonus",
+      "value": 0.1,
+      "element": "ether",
+      "scope": "self",
+      "inCombatOnly": false,
+      "appliesTo": "all"
+    }
+  ],
+  "fourPiece": {
+    "description": "When the equipper's Basic Attack hits an enemy, their Anomaly Proficiency Increases by 36, lasting 8s. Repeated triggers reset the duration. When any enemy on the field is stunned, the equipper's DMG increases by 25% for 18s. Repeated triggers reset the duration.",
+    "effects": [
+      {
+        "stat": "anomalyProficiency",
+        "value": 36,
+        "condition": "When the equipper's Basic Attack hits an enemy, their Anomaly Proficiency Increases by 36, lasting 8s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "dmgBonus",
+        "value": 0.25,
+        "condition": "When any enemy on the field is stunned, the equipper's DMG increases by 25% for 18s.",
+        "appliesTo": "all",
+        "scope": "self",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitShiningAria.png"
+}

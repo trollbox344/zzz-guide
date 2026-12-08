@@ -1,0 +1,82 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "miyabi",
+        "nangong-yu",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 5.29% · 평균 점수 27307 / 위험 강습 사용률 9.58% · 평균 점수 24664"
+    },
+    {
+      "members": [
+        "promeia",
+        "nangong-yu",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.26% · 평균 점수 26767 / 위험 강습 사용률 0.36% · 평균 점수 22962"
+    },
+    {
+      "members": [
+        "aria",
+        "nangong-yu",
+        "sunna"
+      ],
+      "note": "시유 방어전 사용률 0.19% · 평균 점수 28109 / 위험 강습 사용률 0.54% · 평균 점수 22213"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/nangong-yu"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "nangong-yu",
+  "discSets": [
+    {
+      "fourPc": "phaethons-melody",
+      "twoPc": [
+        "freedom-blues",
+        "chaos-jazz",
+        "shining-aria",
+        "chaotic-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "freedom-blues",
+      "twoPc": [
+        "phaethons-melody"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "atkPct",
+      "penRatio"
+    ],
+    "slot6": [
+      "anomalyMasteryPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

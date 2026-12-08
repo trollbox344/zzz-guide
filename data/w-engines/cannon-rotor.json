@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases ATK by 7.5%. Landing a critical hit on an enemy will inflict an additional 200% of ATK as DMG. This effect can trigger once every 8s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.075,
+          "condition": "Increases ATK by 7.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases ATK by 8.6%. Landing a critical hit on an enemy will inflict an additional 200% of ATK as DMG. This effect can trigger once every 7.5s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.086,
+          "condition": "Increases ATK by 8.6%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases ATK by 9.7%. Landing a critical hit on an enemy will inflict an additional 200% of ATK as DMG. This effect can trigger once every 7s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.09699999999999999,
+          "condition": "Increases ATK by 9.7%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases ATK by 10.8%. Landing a critical hit on an enemy will inflict an additional 200% of ATK as DMG. This effect can trigger once every 6.5s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.10800000000000001,
+          "condition": "Increases ATK by 10.8%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases ATK by 12%. Landing a critical hit on an enemy will inflict an additional 200% of ATK as DMG. This effect can trigger once every 6s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.12,
+          "condition": "Increases ATK by 12%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "cannon-rotor",
+  "gameId": 14001,
+  "nameKo": "캐논 로터",
+  "nameEn": "Cannon Rotor",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.08
+  },
+  "icon": "/ui/zzz/Weapon_S_Common_01.png"
+}

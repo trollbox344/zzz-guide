@@ -1,0 +1,159 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 16% for 12s. Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 20%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.16,
+          "condition": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 16% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.2,
+          "condition": "Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 20%.",
+          "appliesTo": [
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 18.4% for 12s. Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 23%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.184,
+          "condition": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 18.4% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.23,
+          "condition": "Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 23%.",
+          "appliesTo": [
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 20.8% for 12s. Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 26%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.20800000000000002,
+          "condition": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 20.8% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.26,
+          "condition": "Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 26%.",
+          "appliesTo": [
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 23.2% for 12s. Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 29%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.23199999999999998,
+          "condition": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 23.2% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.29,
+          "condition": "Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 29%.",
+          "appliesTo": [
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 25.6% for 12s. Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 32%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.256,
+          "condition": "Upon launching an EX Special Attack, the equipper's CRIT DMG increases by 25.6% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.32,
+          "condition": "Additionally, if the target's current HP is below 50% of their Max HP, EX Special Attack DMG increases by 32%.",
+          "appliesTo": [
+            "exSpecial"
+          ],
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "puzzle-sphere",
+  "gameId": 13012,
+  "nameKo": "기변의 큐브",
+  "nameEn": "Puzzle Sphere",
+  "rarity": "A",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_12.png"
+}

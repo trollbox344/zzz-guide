@@ -1,0 +1,117 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "sunbringer",
+        "robin",
+        "roxy"
+      ],
+      "alternatives": [
+        [],
+        [
+          "rina"
+        ],
+        [
+          "norma",
+          "trigger",
+          "koleda"
+        ]
+      ],
+      "note": "공략 추천 팀 #1"
+    },
+    {
+      "members": [
+        "sunbringer",
+        "robin",
+        "rina"
+      ],
+      "alternatives": [
+        [],
+        [],
+        [
+          "nicole"
+        ]
+      ],
+      "note": "공략 추천 팀 #2"
+    },
+    {
+      "members": [
+        "sunbringer",
+        "robin",
+        "claret"
+      ],
+      "alternatives": [
+        [],
+        [
+          "rina"
+        ],
+        []
+      ],
+      "note": "공략 추천 팀 #3"
+    },
+    {
+      "members": [
+        "sunbringer",
+        "trigger",
+        "nicole"
+      ],
+      "alternatives": [
+        [],
+        [],
+        []
+      ],
+      "note": "공략 추천 팀 #4"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/sunbringer"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "sunbringer",
+  "discSets": [
+    {
+      "fourPc": "monument-of-the-star",
+      "twoPc": [
+        "woodpecker-electro",
+        "inferno-metal",
+        "thorned-rose",
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "thorned-rose",
+      "twoPc": [
+        "inferno-metal"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate"
+    ],
+    "slot5": [
+      "elementDmgBonus"
+    ],
+    "slot6": [
+      "defPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "defPct",
+    "critDmg",
+    "penFlat",
+    "defFlat"
+  ]
+}

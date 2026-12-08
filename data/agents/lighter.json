@@ -1,0 +1,3881 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-l-form-thundering-fist",
+      "type": "basic",
+      "name": "Basic Attack: L-Form Thundering Fist",
+      "description": "Press or hold to activate:\nPerform up to five forward strikes, dealing Physical DMG and Fire DMG.\nDuring the 3rd hit of the Basic Attack, drag the stick/joystick, and repeatedly press or hold to unleash a series of melee follow-up attacks. Release the stick/joystick to follow up with the 4th hit of the Basic Attack.\nWhile performing the startup light punch in the 5th hit of the Basic Attack, drag the stick/joystick and repeatedly press or hold to keep alternating between the light punch and 4th hit of the Basic Attack. Release the stick/joystick to follow up with the subsequent jab combo.\nContinue repeatedly pressing or holding to extend the duration of the jab combo.\nWhen you stop pressing or holding , or when the combo reaches its maximum duration, launches a Finishing Move forward. Lighter is invulnerable during the Finishing Move.\nDuring the 5th hit of the Basic Attack, Lighter takes 40% less DMG.\nWhile in the Morale Burst state, Anti-Interrupt Level is increased during the 5th hit of his Basic Attack, and the DMG reduction effect is increased to 80%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 39.2,
+              "dazePct": 19.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 48,
+              "dazePct": 32.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 55.3,
+              "dazePct": 46.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 86.9,
+              "dazePct": 60.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 47.7,
+              "dazePct": 33.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 58.1,
+              "dazePct": 40.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 32.8,
+              "dazePct": 22.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 89,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 78.9,
+              "dazePct": 76.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 163.6,
+              "dazePct": 129.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 122.9,
+              "dazePct": 81.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 104.6,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 177.2,
+              "dazePct": 136.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 364.3,
+              "dazePct": 85.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 119.7,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 435.4,
+              "dazePct": 132.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 42.8,
+              "dazePct": 20.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 49.5,
+              "dazePct": 38.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 60.4,
+              "dazePct": 48.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 94.8,
+              "dazePct": 63.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 52.1,
+              "dazePct": 34.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 63.4,
+              "dazePct": 42.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 35.8,
+              "dazePct": 23.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 97.1,
+              "dazePct": 64.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 86.1,
+              "dazePct": 79.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 178.5,
+              "dazePct": 135.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 134.1,
+              "dazePct": 85,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 114.2,
+              "dazePct": 83.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 193.4,
+              "dazePct": 142.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 397.5,
+              "dazePct": 89.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 130.6,
+              "dazePct": 96.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 475,
+              "dazePct": 138.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.4,
+              "dazePct": 21.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 51,
+              "dazePct": 43.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 65.5,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 102.7,
+              "dazePct": 66.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 56.5,
+              "dazePct": 36.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 68.7,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 38.8,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 105.2,
+              "dazePct": 67.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 93.3,
+              "dazePct": 83.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 193.4,
+              "dazePct": 141.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 145.3,
+              "dazePct": 88.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 123.8,
+              "dazePct": 86.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 209.6,
+              "dazePct": 148.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 430.7,
+              "dazePct": 93.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 141.5,
+              "dazePct": 100.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 514.6,
+              "dazePct": 144.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50,
+              "dazePct": 22.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 52.5,
+              "dazePct": 48.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 70.6,
+              "dazePct": 53.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 110.6,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 60.9,
+              "dazePct": 38,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 74,
+              "dazePct": 46.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 41.8,
+              "dazePct": 26.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 113.3,
+              "dazePct": 70.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 100.5,
+              "dazePct": 86.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 208.3,
+              "dazePct": 147.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 156.5,
+              "dazePct": 92.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 133.4,
+              "dazePct": 90.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 225.8,
+              "dazePct": 154.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 463.9,
+              "dazePct": 97.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 152.4,
+              "dazePct": 104.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 554.2,
+              "dazePct": 150.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 53.6,
+              "dazePct": 23.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 54,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 75.7,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 118.5,
+              "dazePct": 71.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 65.3,
+              "dazePct": 39.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 79.3,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 44.8,
+              "dazePct": 27.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 121.4,
+              "dazePct": 73.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 107.7,
+              "dazePct": 90.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 223.2,
+              "dazePct": 153.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 167.7,
+              "dazePct": 96.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 143,
+              "dazePct": 94.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 242,
+              "dazePct": 161.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 497.1,
+              "dazePct": 101.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 163.3,
+              "dazePct": 108.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 593.8,
+              "dazePct": 156.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 57.2,
+              "dazePct": 24.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 55.5,
+              "dazePct": 58.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 80.8,
+              "dazePct": 57.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 126.4,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 69.7,
+              "dazePct": 41.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 84.6,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 47.8,
+              "dazePct": 28.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 129.5,
+              "dazePct": 76.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 114.9,
+              "dazePct": 93.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 238.1,
+              "dazePct": 159,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 178.9,
+              "dazePct": 99.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 152.6,
+              "dazePct": 98,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 258.2,
+              "dazePct": 167.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 530.3,
+              "dazePct": 105,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 174.2,
+              "dazePct": 113.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 633.4,
+              "dazePct": 162.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60.8,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 57,
+              "dazePct": 64.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 85.9,
+              "dazePct": 59.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 134.3,
+              "dazePct": 77.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 74.1,
+              "dazePct": 42.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 89.9,
+              "dazePct": 51.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 50.8,
+              "dazePct": 29.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 137.6,
+              "dazePct": 79.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 122.1,
+              "dazePct": 97.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 253,
+              "dazePct": 164.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 190.1,
+              "dazePct": 103.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 162.2,
+              "dazePct": 101.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 274.4,
+              "dazePct": 173.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 563.5,
+              "dazePct": 108.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 185.1,
+              "dazePct": 117.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 673,
+              "dazePct": 169,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 64.4,
+              "dazePct": 25.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 58.5,
+              "dazePct": 69.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 91,
+              "dazePct": 62.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 142.2,
+              "dazePct": 80.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 78.5,
+              "dazePct": 44.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 95.2,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 53.8,
+              "dazePct": 30.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 145.7,
+              "dazePct": 82.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 129.3,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 267.9,
+              "dazePct": 170.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 201.3,
+              "dazePct": 107.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 171.8,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 290.6,
+              "dazePct": 179.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 596.7,
+              "dazePct": 112.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 196,
+              "dazePct": 121.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 712.6,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68,
+              "dazePct": 26.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 60,
+              "dazePct": 74.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 96.1,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 150.1,
+              "dazePct": 82.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 82.9,
+              "dazePct": 46,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 100.5,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 56.8,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 153.8,
+              "dazePct": 85.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 136.5,
+              "dazePct": 104.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 282.8,
+              "dazePct": 176.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 212.5,
+              "dazePct": 110.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 181.4,
+              "dazePct": 109.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 306.8,
+              "dazePct": 185.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 629.9,
+              "dazePct": 116.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 206.9,
+              "dazePct": 125.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 752.2,
+              "dazePct": 181.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 71.6,
+              "dazePct": 27.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 61.5,
+              "dazePct": 79.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 101.2,
+              "dazePct": 66.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 158,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 87.3,
+              "dazePct": 47.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 105.8,
+              "dazePct": 57.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 59.8,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 161.9,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 143.7,
+              "dazePct": 107.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 297.7,
+              "dazePct": 182.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 223.7,
+              "dazePct": 114.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 191,
+              "dazePct": 112.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 323,
+              "dazePct": 192.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 663.1,
+              "dazePct": 120.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 217.8,
+              "dazePct": 129.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 791.8,
+              "dazePct": 187.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.2,
+              "dazePct": 28.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 63,
+              "dazePct": 84.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 106.3,
+              "dazePct": 68.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 165.9,
+              "dazePct": 88.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 91.7,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 111.1,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 62.8,
+              "dazePct": 33.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 170,
+              "dazePct": 90.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 150.9,
+              "dazePct": 111.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 312.6,
+              "dazePct": 188.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 234.9,
+              "dazePct": 118.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 200.6,
+              "dazePct": 116.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 339.2,
+              "dazePct": 198.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 696.3,
+              "dazePct": 124.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 228.7,
+              "dazePct": 134.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 831.4,
+              "dazePct": 193.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 78.8,
+              "dazePct": 29.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 64.5,
+              "dazePct": 90.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 111.4,
+              "dazePct": 70.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 173.8,
+              "dazePct": 91.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 96.1,
+              "dazePct": 50.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 116.4,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 65.8,
+              "dazePct": 34.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 178.1,
+              "dazePct": 93.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 158.1,
+              "dazePct": 114.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 327.5,
+              "dazePct": 194.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 246.1,
+              "dazePct": 122,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 210.2,
+              "dazePct": 120.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 355.4,
+              "dazePct": 204.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 729.5,
+              "dazePct": 128.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 239.6,
+              "dazePct": 138.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 871,
+              "dazePct": 199.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.4,
+              "dazePct": 30.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66,
+              "dazePct": 95.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 116.5,
+              "dazePct": 73.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 181.7,
+              "dazePct": 94.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 100.5,
+              "dazePct": 52.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 121.7,
+              "dazePct": 63.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 68.8,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 186.2,
+              "dazePct": 96.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 165.3,
+              "dazePct": 118.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 342.4,
+              "dazePct": 200.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 257.3,
+              "dazePct": 125.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 219.8,
+              "dazePct": 123.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 371.6,
+              "dazePct": 210.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 762.7,
+              "dazePct": 132.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 250.5,
+              "dazePct": 142.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 910.6,
+              "dazePct": 205.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86,
+              "dazePct": 31.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 67.5,
+              "dazePct": 100.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 121.6,
+              "dazePct": 75.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 189.6,
+              "dazePct": 96.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 104.9,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 127,
+              "dazePct": 65.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 71.8,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 194.3,
+              "dazePct": 99.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 172.5,
+              "dazePct": 121.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 357.3,
+              "dazePct": 206.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 268.5,
+              "dazePct": 129.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 229.4,
+              "dazePct": 127.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 387.8,
+              "dazePct": 216.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 795.9,
+              "dazePct": 136.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 261.4,
+              "dazePct": 146.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 950.2,
+              "dazePct": 211.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 89.6,
+              "dazePct": 32.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 69,
+              "dazePct": 105.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 126.7,
+              "dazePct": 77.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 197.5,
+              "dazePct": 99.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 109.3,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 132.3,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 74.8,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 202.4,
+              "dazePct": 102.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 179.7,
+              "dazePct": 125.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 372.2,
+              "dazePct": 212.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 279.7,
+              "dazePct": 133.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 239,
+              "dazePct": 131.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 404,
+              "dazePct": 223.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 829.1,
+              "dazePct": 140.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 272.3,
+              "dazePct": 150.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 989.8,
+              "dazePct": 217.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93.2,
+              "dazePct": 33.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70.5,
+              "dazePct": 110.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 131.8,
+              "dazePct": 79.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 1st-Hit",
+              "dmgPct": 205.4,
+              "dazePct": 102.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 2nd-Hit",
+              "dmgPct": 113.7,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 3rd-Hit",
+              "dmgPct": 137.6,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 4th-Hit",
+              "dmgPct": 77.8,
+              "dazePct": 39.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up 5th-Hit",
+              "dmgPct": 210.5,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 186.9,
+              "dazePct": 128.6,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup",
+              "dmgPct": 387.1,
+              "dazePct": 218,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo",
+              "dmgPct": 290.9,
+              "dazePct": 136.8,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher",
+              "dmgPct": 248.6,
+              "dazePct": 135,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Startup (Morale Burst) (%)",
+              "dmgPct": 420.2,
+              "dazePct": 229.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Combo (Morale Burst) (%)",
+              "dmgPct": 862.3,
+              "dazePct": 144,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Finisher (Morale Burst) (%)",
+              "dmgPct": 283.2,
+              "dazePct": 155.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "5th-Hit Powerful Finisher (Morale Burst) (%)",
+              "dmgPct": 1029.4,
+              "dazePct": 223.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-shadowed-slide",
+      "type": "dodge",
+      "name": "Dodge: Shadowed Slide",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.\nPress while the character is attacking to activate:\nPerform a quick shuffle dodge in the direction of the stick/Joystick.\nThis skill will not interrupt the combo count for Basic Attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-charging-slam",
+      "type": "dodge",
+      "name": "Dash Attack: Charging Slam",
+      "description": "Press during a dodge to activate:\nRapidly strikes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 89.9,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 98.1,
+              "dazePct": 47.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 106.3,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 114.5,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 122.7,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 130.9,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 139.1,
+              "dazePct": 57.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 147.3,
+              "dazePct": 59.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 155.5,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 163.7,
+              "dazePct": 63.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 171.9,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 180.1,
+              "dazePct": 68.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 188.3,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 196.5,
+              "dazePct": 72.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 204.7,
+              "dazePct": 74.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 212.9,
+              "dazePct": 76.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-blazing-flash",
+      "type": "dodge",
+      "name": "Dodge Counter: Blazing Flash",
+      "description": "Press during a Perfect Dodge to activate:\nStrike enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using the skill, press or hold to immediately follow up with the 5th hit of the Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 186.3,
+              "dazePct": 168.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 203.3,
+              "dazePct": 176.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 220.3,
+              "dazePct": 184.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 237.3,
+              "dazePct": 191.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 254.3,
+              "dazePct": 199.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 271.3,
+              "dazePct": 207.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 288.3,
+              "dazePct": 214.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 305.3,
+              "dazePct": 222.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 322.3,
+              "dazePct": 230.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 339.3,
+              "dazePct": 238,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 356.3,
+              "dazePct": 245.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 373.3,
+              "dazePct": 253.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 390.3,
+              "dazePct": 261.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 407.3,
+              "dazePct": 268.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 424.3,
+              "dazePct": 276.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 441.3,
+              "dazePct": 284.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-swift-break",
+      "type": "assist",
+      "name": "Defensive Assist: Swift Break",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "quick-assist-blazing-flash-guard",
+      "type": "assist",
+      "name": "Quick Assist: Blazing Flash - Guard",
+      "description": "When the on-field character is launched, press to activate:\nStrike enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using the skill, press or hold to immediately follow up with the 5th hit of the Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.7,
+              "dazePct": 69.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76.1,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.5,
+              "dazePct": 76.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 88.9,
+              "dazePct": 79.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.3,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 101.7,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 108.1,
+              "dazePct": 88.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 114.5,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 120.9,
+              "dazePct": 95.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 127.3,
+              "dazePct": 98.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 133.7,
+              "dazePct": 101.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 140.1,
+              "dazePct": 104.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 146.5,
+              "dazePct": 108.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 152.9,
+              "dazePct": 111.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 159.3,
+              "dazePct": 114.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 165.7,
+              "dazePct": 117.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-charging-slam-stab",
+      "type": "assist",
+      "name": "Assist Follow-Up: Charging Slam - Stab",
+      "description": "Press after a Defensive Assist to activate:\nStrike enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press or hold to immediately follow up with the 5th hit of the Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 219.8,
+              "dazePct": 182.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 239.8,
+              "dazePct": 190.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 259.8,
+              "dazePct": 198.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 279.8,
+              "dazePct": 207.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 299.8,
+              "dazePct": 215.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 319.8,
+              "dazePct": 223.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 339.8,
+              "dazePct": 232.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 359.8,
+              "dazePct": 240.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 379.8,
+              "dazePct": 248.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 399.8,
+              "dazePct": 257,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 419.8,
+              "dazePct": 265.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 439.8,
+              "dazePct": 273.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 459.8,
+              "dazePct": 281.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 479.8,
+              "dazePct": 290.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 499.8,
+              "dazePct": 298.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 519.8,
+              "dazePct": 306.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-v-form-sunrise-uppercut",
+      "type": "special",
+      "name": "Special Attack: V-Form Sunrise Uppercut",
+      "description": "Press to activate:\nStrikes enemies in front with an uppercut, dealing Fire DMG.\nAnti-Interrupt level is increased while using this skill.\nPress during a shuffle dodge to activate:\nStrike forward with a series of punches, dealing Fire DMG.\nThis skill will not interrupt the combo count for Basic Attacks.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 36.3,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 39.6,
+              "dazePct": 38,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 42.9,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.2,
+              "dazePct": 41.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 49.5,
+              "dazePct": 43.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.8,
+              "dazePct": 44.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.1,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.4,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.7,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 66,
+              "dazePct": 51.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.3,
+              "dazePct": 53.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72.6,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.9,
+              "dazePct": 56.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 58.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.5,
+              "dazePct": 60.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.8,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-v-form-sunrise-uppercut-full-distance",
+      "type": "exSpecial",
+      "name": "EX Special Attack: V-Form Sunrise Uppercut - Full Distance",
+      "description": "With enough Energy, press to activate:\nLeaps into the air with a powerful uppercut, striking enemies in front and dealing massive Fire DMG.\nPress again during this skill to spend additional Energy to perform a powerful follow-up attack, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press or hold to follow up with the 4th hit of the Basic Attack.\nWith enough Energy, press during the shuffle dodge to activate:\nStrike forward with a powerful punch combo, dealing massive Fire DMG.\nThis skill will not interrupt the combo count for Basic Attacks.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press or hold to immediately follow up with the 5th hit of the Basic Attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 486.3,
+              "dazePct": 403.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 292.7,
+              "dazePct": 247.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 530.6,
+              "dazePct": 421.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 319.4,
+              "dazePct": 259,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 574.9,
+              "dazePct": 440.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 346.1,
+              "dazePct": 270.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 619.2,
+              "dazePct": 458.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 372.8,
+              "dazePct": 281.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 663.5,
+              "dazePct": 477.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 399.5,
+              "dazePct": 292.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 707.8,
+              "dazePct": 495.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 426.2,
+              "dazePct": 304.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 752.1,
+              "dazePct": 513.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 452.9,
+              "dazePct": 315.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 796.4,
+              "dazePct": 532.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 479.6,
+              "dazePct": 326.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 840.7,
+              "dazePct": 550.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 506.3,
+              "dazePct": 338.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 885,
+              "dazePct": 569.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 533,
+              "dazePct": 349.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 929.3,
+              "dazePct": 587.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 559.7,
+              "dazePct": 360.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 973.6,
+              "dazePct": 605.9,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 586.4,
+              "dazePct": 372,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1017.9,
+              "dazePct": 624.3,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 613.1,
+              "dazePct": 383.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1062.2,
+              "dazePct": 642.7,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 639.8,
+              "dazePct": 394.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1106.5,
+              "dazePct": 661.1,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 666.5,
+              "dazePct": 405.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1150.8,
+              "dazePct": 679.5,
+              "scaling": "atk",
+              "element": "fire"
+            },
+            {
+              "label": "Follow-Up",
+              "dmgPct": 693.2,
+              "dazePct": 417.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-v-form-scorching-sun",
+      "type": "chain",
+      "name": "Chain Attack: V-Form Scorching Sun",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful strike at enemies in front in a small area, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 712.1,
+              "dazePct": 273.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 776.9,
+              "dazePct": 285.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 841.7,
+              "dazePct": 298.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 906.5,
+              "dazePct": 310.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 971.3,
+              "dazePct": 323.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1036.1,
+              "dazePct": 335.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1100.9,
+              "dazePct": 348.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1165.7,
+              "dazePct": 360.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1230.5,
+              "dazePct": 373.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1295.3,
+              "dazePct": 385.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1360.1,
+              "dazePct": 398.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1424.9,
+              "dazePct": 410.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1489.7,
+              "dazePct": 423.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1554.5,
+              "dazePct": 435.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1619.3,
+              "dazePct": 448.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1684.1,
+              "dazePct": 460.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-w-form-crowned-inferno",
+      "type": "ultimate",
+      "name": "Ultimate: W-Form Crowned Inferno",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful strike in a large area around, dealing massive Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1508,
+              "dazePct": 947.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1645.1,
+              "dazePct": 990.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1782.2,
+              "dazePct": 1033.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 1919.3,
+              "dazePct": 1076.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2056.4,
+              "dazePct": 1119.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2193.5,
+              "dazePct": 1162.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2330.6,
+              "dazePct": 1206,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2467.7,
+              "dazePct": 1249.1,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2604.8,
+              "dazePct": 1292.2,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2741.9,
+              "dazePct": 1335.3,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 2879,
+              "dazePct": 1378.4,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 3016.1,
+              "dazePct": 1421.5,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 3153.2,
+              "dazePct": 1464.6,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 3290.3,
+              "dazePct": 1507.7,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 3427.4,
+              "dazePct": 1550.8,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 3564.5,
+              "dazePct": 1593.9,
+              "scaling": "atk",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1%, up to a maximum increase of 1%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.01,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1%, up to a maximum increase of 1%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1.17%, up to a maximum increase of 1.17%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.011699999999999999,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1.17%, up to a maximum increase of 1.17%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1.33%, up to a maximum increase of 1.33%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.013300000000000001,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1.33%, up to a maximum increase of 1.33%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1.5%, up to a maximum increase of 1.5%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.015,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1.5%, up to a maximum increase of 1.5%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1.67%, up to a maximum increase of 1.67%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.0167,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1.67%, up to a maximum increase of 1.67%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 1.83%, up to a maximum increase of 1.83%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.0183,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 1.83%, up to a maximum increase of 1.83%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 2%, up to a maximum increase of 2%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale.",
+        "effects": [
+          {
+            "stat": "impactPct",
+            "value": 0.02,
+            "condition": "With every 10 points of Morale consumed, Lighter's Impact increases by 2%, up to a maximum increase of 2%, and lasting 6s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Accelerant",
+    "additionalAbility": {
+      "name": "Additional Ability: Fighting Spirit",
+      "description": "When another character in your squad is an Attack character or shares the same Faction:\nWhile under the Morale Burst state, when the 5th hit of Lighter's Basic Attack hits an enemy, all squad members gain a stack of Elation, stacking up to 20 times and lasting 30s. Repeated triggers reset the duration. For each stack of Elation, an Agent's Ice DMG and Fire DMG increase by 1.25%.\nWhen obtaining Elation, if Lighter's Impact exceeds 170, every additional 10 points of Impact will increase the buff effect provided by each stack of Elation by an extra 0.25%. When any squad member launches a Chain Attack, it will refresh the duration of all squad members' Elation. Elation can increase the Ice DMG and Fire DMG of Agents by a maximum of 75%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "The Champion",
+      "description": "Among the debuffs imposed by Core Passive: Accelerant, the Collapse effect increases Stun duration by 5s, while further reducing Ice RES and Fire RES by 10%. The more powerful Finishing Move that follows when Lighter's Morale is completely exhausted during a startup light punch or jab combo deals 30% increased DMG.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "The more powerful Finishing Move that follows when Lighter's Morale is completely exhausted during a startup light punch or jab combo deals 30% increased DMG.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Red Scarf",
+      "description": "When applying Collapse via Core Passive: Accelerant to enemies, the target's Stun DMG Multiplier increases by 25%. The increase to Ice DMG and Fire DMG provided by Elation from Additional Ability: Fighting Spirit increases to 120% of the original.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Mercenary Leader",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Sunglasses",
+      "description": "When Lighter is off-field, the Energy Regen for the on-field character is increased by 10%. Upon entering the Morale Burst state, Lighter restores 4 Energy for off-field characters. This effect can trigger once every 18s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Decision Maker",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Survivor",
+      "description": "Lighter's Morale recovery efficiency is increased to 200% of its original value. When Lighter lands a heavy strike on enemies during a Basic Attack, Dodge Counter, Special Attack, EX Special Attack, Quick Assist, Assist Follow-Up, Chain Attack, or Ultimate, it will trigger the Blazing Impact effect, dealing 250% of ATK as Fire DMG. This effect can trigger once every 8s on each enemy. If Lighter's Impact exceeds 170 points, each additional point will further increase the multiplier of Blazing Impact by 5%, up to a maximum increase of 500%. The more powerful Finishing Move that follows when Lighter's Morale is completely exhausted during a light punch or jab combo will trigger an additional activation of Blazing Impact when hitting an enemy, ignoring the effect's cooldown.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.05,
+          "condition": "If Lighter's Impact exceeds 170 points, each additional point will further increase the multiplier of Blazing Impact by 5%, up to a maximum increase of 500%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lighter",
+  "gameId": 1161,
+  "nameKo": "라이터",
+  "nameEn": "Lighter",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "stun",
+  "stats": {
+    "base": {
+      "hp": 677,
+      "atk": 109,
+      "impact": 119,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 91
+    },
+    "growth": {
+      "hp": 91.8185,
+      "atk": 6.3891,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 432,
+        "atk": 47,
+        "def": 34
+      },
+      {
+        "hp": 864,
+        "atk": 95,
+        "def": 68
+      },
+      {
+        "hp": 1296,
+        "atk": 142,
+        "def": 101
+      },
+      {
+        "hp": 1727,
+        "atk": 190,
+        "def": 135
+      },
+      {
+        "hp": 2159,
+        "atk": 237,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "impact": 0
+      },
+      {
+        "atk": 0,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 18
+      },
+      {
+        "atk": 75,
+        "impact": 18
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle26.png"
+}

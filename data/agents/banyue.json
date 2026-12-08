@@ -1,0 +1,4785 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-towering-peaks",
+      "type": "basic",
+      "name": "Basic Attack: Towering Peaks",
+      "description": "Press to activate:\nLaunches up to four attacks in front, dealing Fire DMG.\nInterrupt Level is increased during this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 39.6,
+              "dazePct": 37.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 49.8,
+              "dazePct": 45.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 101.3,
+              "dazePct": 98.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 116.3,
+              "dazePct": 114,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 43.2,
+              "dazePct": 38.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 54.4,
+              "dazePct": 47.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 110.6,
+              "dazePct": 103.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 126.9,
+              "dazePct": 119.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 46.8,
+              "dazePct": 40.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 59,
+              "dazePct": 49.7,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 119.9,
+              "dazePct": 107.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 137.5,
+              "dazePct": 124.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50.4,
+              "dazePct": 42.2,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 63.6,
+              "dazePct": 51.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 129.2,
+              "dazePct": 112.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 148.1,
+              "dazePct": 129.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 54,
+              "dazePct": 43.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 68.2,
+              "dazePct": 53.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 138.5,
+              "dazePct": 116.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 158.7,
+              "dazePct": 134.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 57.6,
+              "dazePct": 45.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 72.8,
+              "dazePct": 56,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147.8,
+              "dazePct": 121.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 169.3,
+              "dazePct": 140,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.2,
+              "dazePct": 47.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 77.4,
+              "dazePct": 58.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 157.1,
+              "dazePct": 125.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 179.9,
+              "dazePct": 145.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 64.8,
+              "dazePct": 49,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 82,
+              "dazePct": 60.2,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 166.4,
+              "dazePct": 130.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 190.5,
+              "dazePct": 150.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 68.4,
+              "dazePct": 50.7,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 86.6,
+              "dazePct": 62.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 175.7,
+              "dazePct": 134.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 201.1,
+              "dazePct": 155.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72,
+              "dazePct": 52.4,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 91.2,
+              "dazePct": 64.4,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 185,
+              "dazePct": 139.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 211.7,
+              "dazePct": 160.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.6,
+              "dazePct": 54.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 95.8,
+              "dazePct": 66.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 194.3,
+              "dazePct": 143.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 222.3,
+              "dazePct": 166,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.2,
+              "dazePct": 55.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 100.4,
+              "dazePct": 68.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 203.6,
+              "dazePct": 148.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 232.9,
+              "dazePct": 171.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82.8,
+              "dazePct": 57.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 105,
+              "dazePct": 70.7,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 212.9,
+              "dazePct": 152.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 243.5,
+              "dazePct": 176.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.4,
+              "dazePct": 59.2,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 109.6,
+              "dazePct": 72.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 222.2,
+              "dazePct": 157.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 254.1,
+              "dazePct": 181.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90,
+              "dazePct": 60.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 114.2,
+              "dazePct": 74.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 231.5,
+              "dazePct": 161.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 264.7,
+              "dazePct": 186.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 93.6,
+              "dazePct": 62.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 118.8,
+              "dazePct": 77,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 240.8,
+              "dazePct": 166.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 275.3,
+              "dazePct": 192,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-majestic-summit",
+      "type": "basic",
+      "name": "Basic Attack: Majestic Summit",
+      "description": "Press to activate:\nLaunches up to four attacks in front, dealing Fire DMG.\nAnti-Interrupt Level is increased during this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 52.8,
+              "dazePct": 49.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70.4,
+              "dazePct": 64.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 135.5,
+              "dazePct": 131.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 92.4,
+              "dazePct": 91.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 57.6,
+              "dazePct": 51.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 76.8,
+              "dazePct": 67.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 147.9,
+              "dazePct": 137.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 100.8,
+              "dazePct": 96,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 62.4,
+              "dazePct": 54.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 83.2,
+              "dazePct": 70.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 160.3,
+              "dazePct": 143.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 109.2,
+              "dazePct": 100.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67.2,
+              "dazePct": 56.4,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 89.6,
+              "dazePct": 73.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 172.7,
+              "dazePct": 149.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 117.6,
+              "dazePct": 104.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 72,
+              "dazePct": 58.7,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96,
+              "dazePct": 76.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 185.1,
+              "dazePct": 155.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 126,
+              "dazePct": 108.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 76.8,
+              "dazePct": 61,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 102.4,
+              "dazePct": 79.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 197.5,
+              "dazePct": 161.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 134.4,
+              "dazePct": 112.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 81.6,
+              "dazePct": 63.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 108.8,
+              "dazePct": 82.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 209.9,
+              "dazePct": 167.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 142.8,
+              "dazePct": 117,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 86.4,
+              "dazePct": 65.6,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 115.2,
+              "dazePct": 85.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 222.3,
+              "dazePct": 173.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 151.2,
+              "dazePct": 121.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 91.2,
+              "dazePct": 67.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 121.6,
+              "dazePct": 88.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 234.7,
+              "dazePct": 179.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 159.6,
+              "dazePct": 125.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 96,
+              "dazePct": 70.2,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 128,
+              "dazePct": 91.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 247.1,
+              "dazePct": 185.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 168,
+              "dazePct": 129.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 100.8,
+              "dazePct": 72.5,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 134.4,
+              "dazePct": 94.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 259.5,
+              "dazePct": 191.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 176.4,
+              "dazePct": 133.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 105.6,
+              "dazePct": 74.8,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 140.8,
+              "dazePct": 97.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 271.9,
+              "dazePct": 197.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 184.8,
+              "dazePct": 138,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 110.4,
+              "dazePct": 77.1,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 147.2,
+              "dazePct": 100.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 284.3,
+              "dazePct": 203.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 193.2,
+              "dazePct": 142.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 115.2,
+              "dazePct": 79.4,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 153.6,
+              "dazePct": 103.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 296.7,
+              "dazePct": 209.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 201.6,
+              "dazePct": 146.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 120,
+              "dazePct": 81.7,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 160,
+              "dazePct": 106.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 309.1,
+              "dazePct": 215.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 210,
+              "dazePct": 150.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 124.8,
+              "dazePct": 84,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 166.4,
+              "dazePct": 109.3,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 321.5,
+              "dazePct": 221.9,
+              "scaling": "sheer",
+              "element": "fire"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 218.4,
+              "dazePct": 154.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-immolate",
+      "type": "basic",
+      "name": "Basic Attack: Immolate",
+      "description": "While not in the Visage of Wrath state and with at least 120 Wrathful Fires, hold to activate:\nDeals Fire DMG to nearby enemies, then enters the Visage of Wrath state.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.6,
+              "dazePct": 106.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120.7,
+              "dazePct": 111.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.8,
+              "dazePct": 116.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.9,
+              "dazePct": 121,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151,
+              "dazePct": 125.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.1,
+              "dazePct": 130.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171.2,
+              "dazePct": 135.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.3,
+              "dazePct": 140.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 191.4,
+              "dazePct": 145.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 201.5,
+              "dazePct": 150.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 211.6,
+              "dazePct": 155.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221.7,
+              "dazePct": 160.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 231.8,
+              "dazePct": 165.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.9,
+              "dazePct": 170,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252,
+              "dazePct": 174.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 262.1,
+              "dazePct": 179.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-inflame",
+      "type": "basic",
+      "name": "Basic Attack: Inflame",
+      "description": "While not in combat and with more than 50% HP and less than 120 Wrathful Fires, hold to activate:\nBanyue consumes HP to recover Wrathful Fires. Upon reaching 120 Wrathful Fires, Banyue immediately enters the Visage of Wrath state.\nUpon entering the battlefield, gain one chance to use this skill. In Investigation Zone mode, this effect can trigger once per 180s.\nHP consumption will at most reduce Banyue's HP to 50% of Max HP.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-toppling-mountain",
+      "type": "basic",
+      "name": "Basic Attack: Toppling Mountain",
+      "description": "When Banyue is in the Visage of Wrath state, hold to consume 120 Wrathful Fires and activate:\nBanyue hurls a massive mountain at the enemy, dealing massive Fire DMG.\nAfter using this move, Banyue exits the Visage of Wrath state.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 869.8,
+              "dazePct": 201.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 948.9,
+              "dazePct": 211,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1028,
+              "dazePct": 220.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1107.1,
+              "dazePct": 229.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1186.2,
+              "dazePct": 238.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1265.3,
+              "dazePct": 247.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1344.4,
+              "dazePct": 257,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1423.5,
+              "dazePct": 266.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1502.6,
+              "dazePct": 275.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1581.7,
+              "dazePct": 284.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1660.8,
+              "dazePct": 293.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1739.9,
+              "dazePct": 303,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1819,
+              "dazePct": 312.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1898.1,
+              "dazePct": 321.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1977.2,
+              "dazePct": 330.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2056.3,
+              "dazePct": 339.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-crushing-peaks",
+      "type": "basic",
+      "name": "Basic Attack: Crushing Peaks",
+      "description": "While Banyue is in the Visage of Wrath state and after performing two different EX Special Attacks through Basic Attack branches or quick input commands, hold to activate:\nBanyue launches his beads forward to imprison enemies, dealing massive Fire DMG.\nBanyue automatically follows up with Basic Attack: Toppling Mountain.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 378.3,
+              "dazePct": 152.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 412.7,
+              "dazePct": 159.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 447.1,
+              "dazePct": 166.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 481.5,
+              "dazePct": 173.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 515.9,
+              "dazePct": 180.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 550.3,
+              "dazePct": 187.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.7,
+              "dazePct": 194.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 619.1,
+              "dazePct": 201.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 653.5,
+              "dazePct": 208.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 687.9,
+              "dazePct": 215.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 722.3,
+              "dazePct": 222.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 756.7,
+              "dazePct": 229.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 791.1,
+              "dazePct": 236.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 825.5,
+              "dazePct": 243.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 859.9,
+              "dazePct": 250.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 894.3,
+              "dazePct": 257.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-immovable-mountain",
+      "type": "dodge",
+      "name": "Dodge: Immovable Mountain",
+      "description": "While attacking, press without moving the (stick/joystick) to activate:\nBanyue enters a defensive stance. If attacked during this time, he parries the enemy's attack and accumulates Daze.\nIf attacked at the exact moment the skill is activated, a Perfect Block occurs.\nCharacter is invulnerable during a successful parry.",
+      "levels": []
+    },
+    {
+      "id": "dodge-overcome-peaks",
+      "type": "dodge",
+      "name": "Dodge: Overcome Peaks",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dodge-battle-cry",
+      "type": "dodge",
+      "name": "Dodge: Battle Cry",
+      "description": "Rotate the (stick/joystick) in a half-circle and press to activate:\nDodges backward and taunts enemies.\nAfter any EX Special Attack, follow up with Dodge: Battle Cry and quickly execute the required inputs during Dodge: Battle Cry to then follow up with the corresponding EX Special Attack.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-scattering-sands",
+      "type": "dodge",
+      "name": "Dash Attack: Scattering Sands",
+      "description": "During a dodge, press , or during Dodge: Battle Cry, hold to activate:\nLaunches beads forward, dealing Fire DMG.\nAfter using this skill, can be followed up with the 2nd hit of Basic Attack: Towering Peaks or the 2nd hit of Basic Attack: Majestic Summit.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 39.7,
+              "dazePct": 24.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 43.4,
+              "dazePct": 26,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.1,
+              "dazePct": 27.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.8,
+              "dazePct": 28.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.5,
+              "dazePct": 29.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 58.2,
+              "dazePct": 30.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 61.9,
+              "dazePct": 32,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.6,
+              "dazePct": 33.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.3,
+              "dazePct": 34.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73,
+              "dazePct": 35.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.7,
+              "dazePct": 36.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.4,
+              "dazePct": 38,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 84.1,
+              "dazePct": 39.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 87.8,
+              "dazePct": 40.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.5,
+              "dazePct": 41.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.2,
+              "dazePct": 42.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-stoneburst",
+      "type": "dodge",
+      "name": "Dodge Counter: Stoneburst",
+      "description": "After a Perfect Dodge is triggered through Dodge: Overcome Peaks, press , or after a Perfect Dodge is triggered though Dodge: Battle Cry, hold to activate:\nLaunches a forward attack that deals Fire DMG.\nAfter using this skill, can be chained into the 3rd hit of Basic Attack: Towering Peaks or the 3rd hit of Basic Attack: Majestic Summit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 194.9,
+              "dazePct": 212.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.7,
+              "dazePct": 222.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230.5,
+              "dazePct": 232.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.3,
+              "dazePct": 241.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266.1,
+              "dazePct": 251.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 283.9,
+              "dazePct": 261.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 301.7,
+              "dazePct": 271,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 319.5,
+              "dazePct": 280.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 337.3,
+              "dazePct": 290.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 355.1,
+              "dazePct": 300.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 372.9,
+              "dazePct": 309.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 390.7,
+              "dazePct": 319.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 408.5,
+              "dazePct": 329.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 426.3,
+              "dazePct": 338.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.1,
+              "dazePct": 348.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.9,
+              "dazePct": 358.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-batholith",
+      "type": "assist",
+      "name": "Quick Assist: Batholith",
+      "description": "When the active character is launched, press to activate:\nExecutes a series of attacks against enemies in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.4,
+              "dazePct": 45.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.1,
+              "dazePct": 48,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.8,
+              "dazePct": 50.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.5,
+              "dazePct": 52.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.2,
+              "dazePct": 54.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 106.9,
+              "dazePct": 56.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.6,
+              "dazePct": 58.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 120.3,
+              "dazePct": 60.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127,
+              "dazePct": 62.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133.7,
+              "dazePct": 64.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.4,
+              "dazePct": 66.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.1,
+              "dazePct": 69,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153.8,
+              "dazePct": 71.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 160.5,
+              "dazePct": 73.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 167.2,
+              "dazePct": 75.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 173.9,
+              "dazePct": 77.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-iron-bastion",
+      "type": "assist",
+      "name": "Defensive Assist: Iron Bastion",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-lofty-ascent",
+      "type": "assist",
+      "name": "Assist Follow-Up: Lofty Ascent",
+      "description": "Press after a Defensive Assist to activate:\nQuickly dash forward and attack, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.6,
+              "dazePct": 258.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 263.6,
+              "dazePct": 270.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 285.6,
+              "dazePct": 282.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.6,
+              "dazePct": 294,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 329.6,
+              "dazePct": 305.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351.6,
+              "dazePct": 317.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373.6,
+              "dazePct": 329.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 395.6,
+              "dazePct": 341.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.6,
+              "dazePct": 353,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 439.6,
+              "dazePct": 364.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 461.6,
+              "dazePct": 376.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 483.6,
+              "dazePct": 388.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 505.6,
+              "dazePct": 400.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 527.6,
+              "dazePct": 412,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 549.6,
+              "dazePct": 423.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 571.6,
+              "dazePct": 435.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-follow-up-pierce-heavens",
+      "type": "assist",
+      "name": "Assist Follow-Up: Pierce Heavens",
+      "description": "After successfully parrying an enemy attack with Dodge: Immovable Mountain, press to activate:\nQuickly dash forward and attack, dealing Fire DMG\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221.6,
+              "dazePct": 238.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 241.8,
+              "dazePct": 249.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 262,
+              "dazePct": 260.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 282.2,
+              "dazePct": 271.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 302.4,
+              "dazePct": 282,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 322.6,
+              "dazePct": 292.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 342.8,
+              "dazePct": 303.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 363,
+              "dazePct": 314.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 383.2,
+              "dazePct": 325.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 403.4,
+              "dazePct": 336.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 423.6,
+              "dazePct": 347.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 443.8,
+              "dazePct": 358.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 464,
+              "dazePct": 369.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 484.2,
+              "dazePct": 380.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 504.4,
+              "dazePct": 391,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 524.6,
+              "dazePct": 401.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-earth-shaker",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Earth Shaker",
+      "description": "With enough Adrenaline, can be activated in one of three ways:\nAfter the 3rd or 4th hit of Basic Attack: Towering Peaks, press to activate:\nAfter an Assist Follow-Up, Dodge Counter, or Quick Assist, hold to activate:\nDuring an EX Special Attack, Basic Attack: Immolate, Chain Attack, Ultimate, Assist Follow-Up, Dodge Counter, or Quick Assist, quickly input in sequence to activate:\nBanyue slams the ground repeatedly, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 254.8,
+              "dazePct": 247.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 278,
+              "dazePct": 258.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 301.2,
+              "dazePct": 270.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 324.4,
+              "dazePct": 281.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 347.6,
+              "dazePct": 292.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.8,
+              "dazePct": 304.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 394,
+              "dazePct": 315.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 417.2,
+              "dazePct": 326.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 440.4,
+              "dazePct": 338,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 463.6,
+              "dazePct": 349.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 486.8,
+              "dazePct": 360.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 510,
+              "dazePct": 371.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 533.2,
+              "dazePct": 383.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 556.4,
+              "dazePct": 394.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 579.6,
+              "dazePct": 405.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 602.8,
+              "dazePct": 417.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-mountain-tremor",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Mountain Tremor",
+      "description": "With enough Adrenaline, can be activated in one of two ways:\nAfter the 1st or 2nd hit of Basic Attack: Majestic Summit, press to activate:\nDuring an EX Special Attack, Basic Attack: Immolate, Chain Attack, Ultimate, Assist Follow-Up, Dodge Counter, or Quick Assist, quickly input in sequence to activate:\nBanyue throws a mountain, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171.3,
+              "dazePct": 157.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.9,
+              "dazePct": 164.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 202.5,
+              "dazePct": 171.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.1,
+              "dazePct": 178.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 233.7,
+              "dazePct": 185.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 249.3,
+              "dazePct": 193.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 264.9,
+              "dazePct": 200.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 280.5,
+              "dazePct": 207.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 296.1,
+              "dazePct": 214.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 311.7,
+              "dazePct": 221.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 327.3,
+              "dazePct": 229.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 342.9,
+              "dazePct": 236.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 358.5,
+              "dazePct": 243.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374.1,
+              "dazePct": 250.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 389.7,
+              "dazePct": 257.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 405.3,
+              "dazePct": 265.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-ones-path",
+      "type": "exSpecial",
+      "name": "EX Special Attack: One's Path",
+      "description": "With enough Adrenaline, can be activated in one of three ways:\nAfter the 3rd or 4th hit of Basic Attack: Majestic Summit, press to activate:\nAfter an Assist Follow-Up, Dodge Counter, or Quick Assist, hold to activate:\nDuring an EX Special Attack, Basic Attack: Immolate, Chain Attack, Ultimate, Assist Follow-Up, Dodge Counter, or Quick Assist, quickly input in sequence to activate:\nBanyue throws out his beads, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 162.4,
+              "dazePct": 147.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 177.2,
+              "dazePct": 154.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 192,
+              "dazePct": 161.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 206.8,
+              "dazePct": 167.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221.6,
+              "dazePct": 174.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 236.4,
+              "dazePct": 181.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 251.2,
+              "dazePct": 188.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266,
+              "dazePct": 195.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 280.8,
+              "dazePct": 201.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 295.6,
+              "dazePct": 208.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 310.4,
+              "dazePct": 215.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 325.2,
+              "dazePct": 222.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 340,
+              "dazePct": 229.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 354.8,
+              "dazePct": 235.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 369.6,
+              "dazePct": 242.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 384.4,
+              "dazePct": 249.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-lions-roar",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Lion's Roar",
+      "description": "With enough Adrenaline, can be activated in one of two ways:\nAfter the 1st or 2nd hit of Basic Attack: Towering Peaks, press to activate:\nDuring an EX Special Attack, Basic Attack: Immolate, Chain Attack, Ultimate, Assist Follow-Up, Dodge Counter, or Quick Assist, quickly input in sequence to activate:\nBanyue sends out a sonic wave forward, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153.7,
+              "dazePct": 138.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 167.7,
+              "dazePct": 144.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 181.7,
+              "dazePct": 150.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.7,
+              "dazePct": 157,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209.7,
+              "dazePct": 163.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 223.7,
+              "dazePct": 169.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 237.7,
+              "dazePct": 175.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 251.7,
+              "dazePct": 182.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 265.7,
+              "dazePct": 188.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 279.7,
+              "dazePct": 194.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 293.7,
+              "dazePct": 201.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 307.7,
+              "dazePct": 207.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 321.7,
+              "dazePct": 213.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.7,
+              "dazePct": 220,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 349.7,
+              "dazePct": 226.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 363.7,
+              "dazePct": 232.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-mountain-tremor-wrath",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Mountain Tremor - Wrath",
+      "description": "With enough Adrenaline when using EX Special Attack: Earth Shaker, quickly input in sequence to activate:\nBanyue throws out an even larger mountain, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 325,
+              "dazePct": 221.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 354.6,
+              "dazePct": 231.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 384.2,
+              "dazePct": 241.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413.8,
+              "dazePct": 251.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 443.4,
+              "dazePct": 261.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 473,
+              "dazePct": 271.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 502.6,
+              "dazePct": 281.8,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532.2,
+              "dazePct": 291.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 561.8,
+              "dazePct": 302,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 591.4,
+              "dazePct": 312.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 621,
+              "dazePct": 322.2,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 650.6,
+              "dazePct": 332.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 680.2,
+              "dazePct": 342.4,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 709.8,
+              "dazePct": 352.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 739.4,
+              "dazePct": 362.6,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 769,
+              "dazePct": 372.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-lions-roar-wrath",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Lion's Roar - Wrath",
+      "description": "With enough Adrenaline when using EX Special Attack: One's Path, quickly input in sequence to activate:\nBanyue releases a powerful sonic wave in front, dealing Fire DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 300.1,
+              "dazePct": 202.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 327.4,
+              "dazePct": 211.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 354.7,
+              "dazePct": 220.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 382,
+              "dazePct": 229.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 409.3,
+              "dazePct": 238.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 436.6,
+              "dazePct": 248.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 463.9,
+              "dazePct": 257.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 491.2,
+              "dazePct": 266.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 518.5,
+              "dazePct": 275.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 545.8,
+              "dazePct": 284.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 573.1,
+              "dazePct": 294.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 600.4,
+              "dazePct": 303.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 627.7,
+              "dazePct": 312.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 655,
+              "dazePct": 321.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 682.3,
+              "dazePct": 330.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 709.6,
+              "dazePct": 340.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "type": "special",
+      "name": "Cancel",
+      "description": "When Banyue activates an EX Special Attack ALT through quick input commands, the currently activating EX Special Attack can be interrupted. Each EX Special Attack has its own Perfect Interrupt window. Interrupting an EX Special Attack after its Perfect Interrupt window will not affect the interrupted EX Special Attack's effect. Interrupting an EX Special Attack during the Perfect Interrupt window is equal to triggering a Perfect Cancel.\nWhile in the Visage of Wrath state and with Mountain's Might, Perfect Cancel is easier to trigger.",
+      "levels": []
+    },
+    {
+      "id": "chain-attack-blazing-wrath",
+      "type": "chain",
+      "name": "Chain Attack: Blazing Wrath",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunches a large area attack in front, dealing massive Fire DMG.\nIf Banyue has more than 120 Wrathful Fires, he automatically enters the Visage of Wrath state after the attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 560.9,
+              "dazePct": 262.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 611.9,
+              "dazePct": 274.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 662.9,
+              "dazePct": 286.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 713.9,
+              "dazePct": 298.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 764.9,
+              "dazePct": 310.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 815.9,
+              "dazePct": 322.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866.9,
+              "dazePct": 334.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 917.9,
+              "dazePct": 346.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 968.9,
+              "dazePct": 358.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1019.9,
+              "dazePct": 370.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1070.9,
+              "dazePct": 382.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1121.9,
+              "dazePct": 394.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1172.9,
+              "dazePct": 406.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1223.9,
+              "dazePct": 418.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1274.9,
+              "dazePct": 430.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1325.9,
+              "dazePct": 442.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-the-world-trembles",
+      "type": "ultimate",
+      "name": "Ultimate: The World Trembles",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunches a large area attack in front, dealing massive Fire DMG.\nIf Banyue has more than 120 Wrathful Fires, he automatically enters the Visage of Wrath state after the attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1598.4,
+              "dazePct": 267.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1743.8,
+              "dazePct": 279.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1889.2,
+              "dazePct": 292.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2034.6,
+              "dazePct": 304.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2180,
+              "dazePct": 316.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2325.4,
+              "dazePct": 328.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2470.8,
+              "dazePct": 340.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2616.2,
+              "dazePct": 353.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2761.6,
+              "dazePct": 365.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2907,
+              "dazePct": 377.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3052.4,
+              "dazePct": 389.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3197.8,
+              "dazePct": 401.9,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3343.2,
+              "dazePct": 414.1,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3488.6,
+              "dazePct": 426.3,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3634,
+              "dazePct": 438.5,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3779.4,
+              "dazePct": 450.7,
+              "scaling": "sheer",
+              "element": "fire"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 150, Fire DMG by 18%, and CRIT DMG by 18% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 150,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 150, Fire DMG by 18%, and CRIT DMG by 18% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.18,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 150, Fire DMG by 18%, and CRIT DMG by 18% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.18,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 150, Fire DMG by 18%, and CRIT DMG by 18% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 175, Fire DMG by 21%, and CRIT DMG by 21% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 175,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 175, Fire DMG by 21%, and CRIT DMG by 21% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.21,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 175, Fire DMG by 21%, and CRIT DMG by 21% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.21,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 175, Fire DMG by 21%, and CRIT DMG by 21% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 200, Fire DMG by 24%, and CRIT DMG by 24% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 200,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 200, Fire DMG by 24%, and CRIT DMG by 24% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.24,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 200, Fire DMG by 24%, and CRIT DMG by 24% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.24,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 200, Fire DMG by 24%, and CRIT DMG by 24% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 225, Fire DMG by 27%, and CRIT DMG by 27% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 225,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 225, Fire DMG by 27%, and CRIT DMG by 27% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.27,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 225, Fire DMG by 27%, and CRIT DMG by 27% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.27,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 225, Fire DMG by 27%, and CRIT DMG by 27% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 250, Fire DMG by 30%, and CRIT DMG by 30% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 250,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 250, Fire DMG by 30%, and CRIT DMG by 30% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.3,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 250, Fire DMG by 30%, and CRIT DMG by 30% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.3,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 250, Fire DMG by 30%, and CRIT DMG by 30% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 275, Fire DMG by 33%, and CRIT DMG by 33% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 275,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 275, Fire DMG by 33%, and CRIT DMG by 33% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.33,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 275, Fire DMG by 33%, and CRIT DMG by 33% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.33,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 275, Fire DMG by 33%, and CRIT DMG by 33% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.\nAll Fire DMG Banyue deals is Sheer DMG, ignoring enemy DEF and using his Sheer Force stat as the DMG Multiplier.\nWhen Banyue enters the battlefield, he immediately recovers 60 Adrenaline. In Investigation Zone Mode, this effect can trigger once every 180s.\nBanyue can recover Wrathful Fires through the following methods:\nRecover 0.5 Wrathful Fires for every point of Adrenaline consumed;\nRecover 4 Wrathful Fires upon activating Defensive Assist;\nRecover 4 Wrathful Fires when parrying an enemy with Dodge: Immovable Mountain, and recover 6 Wrathful Fires instead upon triggering a Perfect Block, up to once every 1s;\nRecover 4 Wrathful Fires upon triggering a Perfect Dodge, up to once every 1s.\nBanyue can have up to 150 Wrathful Fires. When he possesses at least 120 Wrathful Fires, Banyue can enter the Visage of Wrath state by using Basic Attack: Immolate. While in Visage of Wrath state, Banyue can no longer gain Wrathful Fires. After Banyue uses Basic Attack: Toppling Mountain, he exits the Visage of Wrath state.\nWhen entering the Visage of Wrath state, Banyue gains 4 Mountain's Might. If Banyue has Mountain's Might, launching an EX Special Attack no longer consumes Adrenaline, instead consuming 1 Mountain's Might and restoring 10 Adrenaline. Upon exiting the Visage of Wrath state, remove all Mountain's Might.\nWhen possessing Mountain's Might in Visage of Wrath state, hold to launch four different EX Special Attacks and Basic Attack: Toppling Mountain in a fixed sequence.\nWhen Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 300, Fire DMG by 36%, and CRIT DMG by 36% for 30s. Repeated triggers reset the duration.",
+        "effects": [
+          {
+            "stat": "sheerForce",
+            "value": 0.1,
+            "condition": "Banyue gains extra Sheer Force based on his Max HP, with every 1 point of Max HP increasing his Sheer Force by 0.1.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": false,
+            "auto": true
+          },
+          {
+            "stat": "sheerForce",
+            "value": 300,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 300, Fire DMG by 36%, and CRIT DMG by 36% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "elementDmgBonus",
+            "value": 0.36,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 300, Fire DMG by 36%, and CRIT DMG by 36% for 30s.",
+            "appliesTo": "all",
+            "element": "fire",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.36,
+            "condition": "When Banyue uses an EX Special Attack or Assist Follow-Up, he increases his Sheer Force by 300, Fire DMG by 36%, and CRIT DMG by 36% for 30s.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: One With the Mountains",
+    "additionalAbility": {
+      "name": "Additional Ability: Mountain's Zenith",
+      "description": "When another character in your squad is a Support or Stun character:\nWhile in the Visage of Wrath state, when Banyue consumes Mountain's Might to unleash an EX Special Attack through a Basic Attack branch or quick input commands, he gains one stack of Vidyaraja. Each stack of Vidyaraja increases his Fire DMG by 5%, stacking up to 3 times and lasting 8s. Repeated triggers reset the duration."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Greed Burns Like Fire",
+      "description": "When Banyue hits an enemy with EX Special Attack: One's Path or EX Special Attack: Earth Shaker, he inflicts the Tremor state. In this state, enemies Fire RES is reduced by 10%, lasting 30s.\nWhen EX Special Attack: Lion's Roar, EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks hits an enemy in the Tremor state, the Sheer DMG dealt is increased by 10%.\nWhen Basic Attack: Crushing Peaks hits a Stunned enemy, the current Stun duration is extended by 2s. This effect can only trigger once per Stun and does not stack with similar effects.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "When EX Special Attack: Lion's Roar, EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks hits an enemy in the Tremor state, the Sheer DMG dealt is increased by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Anger Cuts Like a Blade",
+      "description": "The CRIT DMG bonus from the Core Passive is increased by an additional 15%, and the Fire DMG bonus is increased by an additional 15%.\nWhile in the Visage of Wrath state, Banyue restores an additional 5 Adrenaline when consuming Mountain's Might to unleash an EX Special Attack.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Ignorance Binds Like Chains",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Purge Unit - Type Zero",
+      "description": "EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks DMG increase by 30%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks DMG increase by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Student",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Descended Vidyaraja",
+      "description": "At any time, when Banyue uses an EX Special Attack, he also gains Vidyaraja.\nThe Fire DMG bonus from Vidyaraja is increased by an additional 8%, and its duration is extended to 30s.\nWhen activating Basic Attack: Crushing Peaks, Banyue deals Fire DMG equal to 600% of his Sheer Force to nearby enemies.\nUsing Dodge: Battle Cry immediately after an EX Special Attack also grants Vidyaraja.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "banyue",
+  "gameId": 1471,
+  "nameKo": "반악",
+  "nameEn": "Banyue",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "rupture",
+  "stats": {
+    "base": {
+      "hp": 683,
+      "atk": 124,
+      "impact": 95,
+      "def": 36,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 0,
+      "anomalyProficiency": 89,
+      "anomalyMastery": 90
+    },
+    "growth": {
+      "hp": 92.7143,
+      "atk": 7.4561,
+      "def": 4.8644
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 469,
+        "atk": 44,
+        "def": 25
+      },
+      {
+        "hp": 938,
+        "atk": 88,
+        "def": 49
+      },
+      {
+        "hp": 1407,
+        "atk": 132,
+        "def": 74
+      },
+      {
+        "hp": 1875,
+        "atk": 177,
+        "def": 98
+      },
+      {
+        "hp": 2344,
+        "atk": 221,
+        "def": 123
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle53.png"
+}

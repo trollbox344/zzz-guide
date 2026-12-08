@@ -1,0 +1,150 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Increases Anomaly Proficiency by 96. When the equipper triggers a Refringe reaction, they gain 20% increased Anomaly DMG, and all squad members gain 30% increased DMG dealt. Both effects last 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 96,
+          "condition": "Increases Anomaly Proficiency by 96.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.3,
+          "condition": "When the equipper triggers a Refringe reaction, they gain 20% increased Anomaly DMG, and all squad members gain 30% increased DMG dealt.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Increases Anomaly Proficiency by 105. When the equipper triggers a Refringe reaction, they gain 23% increased Anomaly DMG, and all squad members gain 34.5% increased DMG dealt. Both effects last 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 105,
+          "condition": "Increases Anomaly Proficiency by 105.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.345,
+          "condition": "When the equipper triggers a Refringe reaction, they gain 23% increased Anomaly DMG, and all squad members gain 34.5% increased DMG dealt.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Increases Anomaly Proficiency by 115. When the equipper triggers a Refringe reaction, they gain 26% increased Anomaly DMG, and all squad members gain 39% increased DMG dealt. Both effects last 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 115,
+          "condition": "Increases Anomaly Proficiency by 115.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.39,
+          "condition": "When the equipper triggers a Refringe reaction, they gain 26% increased Anomaly DMG, and all squad members gain 39% increased DMG dealt.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Increases Anomaly Proficiency by 125. When the equipper triggers a Refringe reaction, they gain 29% increased Anomaly DMG, and all squad members gain 43.5% increased DMG dealt. Both effects last 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 125,
+          "condition": "Increases Anomaly Proficiency by 125.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.435,
+          "condition": "When the equipper triggers a Refringe reaction, they gain 29% increased Anomaly DMG, and all squad members gain 43.5% increased DMG dealt.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Increases Anomaly Proficiency by 135. When the equipper triggers a Refringe reaction, they gain 32% increased Anomaly DMG, and all squad members gain 48% increased DMG dealt. Both effects last 30s. Repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 135,
+          "condition": "Increases Anomaly Proficiency by 135.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.48,
+          "condition": "When the equipper triggers a Refringe reaction, they gain 32% increased Anomaly DMG, and all squad members gain 48% increased DMG dealt.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "ode-of-resurrected-wings",
+  "gameId": 14158,
+  "nameKo": "돌아온 날개의 시",
+  "nameEn": "Ode of Resurrected Wings",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 50
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.144
+  },
+  "signatureFor": "remielle",
+  "icon": "/ui/zzz/Weapon_S_1581.png"
+}

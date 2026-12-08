@@ -1,0 +1,169 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the equipper activates an EX Special Attack, they gain 1 stack of a buff. Each stack increases the equipper's DMG by 4%, up to 3 stacks, and lasting 20s. This effect can trigger once every 0.5s, and repeated triggers reset the duration. At 3 stacks, the equipper's CRIT Rate increases by 6.5%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.04,
+          "condition": "Each stack increases the equipper's DMG by 4%, up to 3 stacks, and lasting 20s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.065,
+          "condition": "At 3 stacks, the equipper's CRIT Rate increases by 6.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When the equipper activates an EX Special Attack, they gain 1 stack of a buff. Each stack increases the equipper's DMG by 4.6%, up to 3 stacks, and lasting 20s. This effect can trigger once every 0.5s, and repeated triggers reset the duration. At 3 stacks, the equipper's CRIT Rate increases by 7.5%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.046,
+          "condition": "Each stack increases the equipper's DMG by 4.6%, up to 3 stacks, and lasting 20s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.075,
+          "condition": "At 3 stacks, the equipper's CRIT Rate increases by 7.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When the equipper activates an EX Special Attack, they gain 1 stack of a buff. Each stack increases the equipper's DMG by 5.2%, up to 3 stacks, and lasting 20s. This effect can trigger once every 0.5s, and repeated triggers reset the duration. At 3 stacks, the equipper's CRIT Rate increases by 8.5%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.052000000000000005,
+          "condition": "Each stack increases the equipper's DMG by 5.2%, up to 3 stacks, and lasting 20s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.085,
+          "condition": "At 3 stacks, the equipper's CRIT Rate increases by 8.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When the equipper activates an EX Special Attack, they gain 1 stack of a buff. Each stack increases the equipper's DMG by 5.8%, up to 3 stacks, and lasting 20s. This effect can trigger once every 0.5s, and repeated triggers reset the duration. At 3 stacks, the equipper's CRIT Rate increases by 9.4%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.057999999999999996,
+          "condition": "Each stack increases the equipper's DMG by 5.8%, up to 3 stacks, and lasting 20s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.094,
+          "condition": "At 3 stacks, the equipper's CRIT Rate increases by 9.4%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When the equipper activates an EX Special Attack, they gain 1 stack of a buff. Each stack increases the equipper's DMG by 6.4%, up to 3 stacks, and lasting 20s. This effect can trigger once every 0.5s, and repeated triggers reset the duration. At 3 stacks, the equipper's CRIT Rate increases by 10.4%.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.064,
+          "condition": "Each stack increases the equipper's DMG by 6.4%, up to 3 stacks, and lasting 20s.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "critRate",
+          "value": 0.10400000000000001,
+          "condition": "At 3 stacks, the equipper's CRIT Rate increases by 10.4%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "cauldron-of-clarity",
+  "gameId": 13019,
+  "nameKo": "푸른 물결의 솥",
+  "nameEn": "Cauldron of Clarity",
+  "rarity": "A",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_19.png"
+}

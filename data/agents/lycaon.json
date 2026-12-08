@@ -1,0 +1,3093 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-moon-hunter",
+      "type": "basic",
+      "name": "Basic Attack: Moon Hunter",
+      "description": "Press to activate:\nUnleashes up to 5 strikes in front, dealing Physical DMG.\nHold down to charge up, increasing the power of the attack and dealing Ice DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 29.2,
+              "dazePct": 14.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 34.9,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 58.4,
+              "dazePct": 45.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 152,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 180.7,
+              "dazePct": 147.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 37.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 56.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 99.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 210.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 277.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 355.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 31.9,
+              "dazePct": 15.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 38.1,
+              "dazePct": 31.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 63.8,
+              "dazePct": 47.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 165.9,
+              "dazePct": 117.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 197.2,
+              "dazePct": 154.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 40.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 61.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 108.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 230.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 302.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 388.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 34.6,
+              "dazePct": 16,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 41.3,
+              "dazePct": 33.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 69.2,
+              "dazePct": 49.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 179.8,
+              "dazePct": 122.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 213.7,
+              "dazePct": 161.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 43.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 66.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 117.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 249.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 328.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 420.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 37.3,
+              "dazePct": 16.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 44.5,
+              "dazePct": 34.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 74.6,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 193.7,
+              "dazePct": 127.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 230.2,
+              "dazePct": 168.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 47.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 72,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 126.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 268.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 353.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 452.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 40,
+              "dazePct": 17.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 47.7,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 80,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 207.6,
+              "dazePct": 132.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 246.7,
+              "dazePct": 174.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 50.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 77.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 135.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 287.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 378.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 485.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 42.7,
+              "dazePct": 18.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 50.9,
+              "dazePct": 37.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 85.4,
+              "dazePct": 56.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 221.5,
+              "dazePct": 137.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 263.2,
+              "dazePct": 181.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 54.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 82.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 145,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 306.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 404.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 517.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 45.4,
+              "dazePct": 18.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 54.1,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 90.8,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 235.4,
+              "dazePct": 142.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 279.7,
+              "dazePct": 188.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 57.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 87.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 154.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 326.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 429.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 550.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 48.1,
+              "dazePct": 19.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 57.3,
+              "dazePct": 40.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 96.2,
+              "dazePct": 60.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 249.3,
+              "dazePct": 147.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 296.2,
+              "dazePct": 195.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 60.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 92.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 163.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 345.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 454.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 582.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 50.8,
+              "dazePct": 20.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 60.5,
+              "dazePct": 41.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 101.6,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 263.2,
+              "dazePct": 152.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 312.7,
+              "dazePct": 202.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 64.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 98,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 172.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 364.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 480,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 614.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 53.5,
+              "dazePct": 20.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 63.7,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 107,
+              "dazePct": 64.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 277.1,
+              "dazePct": 157.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 329.2,
+              "dazePct": 208.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 67.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 103.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 181.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 383.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 505.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 647.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 56.2,
+              "dazePct": 21.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 66.9,
+              "dazePct": 44.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 112.4,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 291,
+              "dazePct": 163,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 345.7,
+              "dazePct": 215.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 71.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 108.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 190.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 402.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 530.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 679.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 58.9,
+              "dazePct": 22.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 70.1,
+              "dazePct": 45.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 117.8,
+              "dazePct": 68.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 304.9,
+              "dazePct": 168.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 362.2,
+              "dazePct": 222.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 74.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 113.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 199.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 422.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 555.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 712.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 61.6,
+              "dazePct": 23,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 73.3,
+              "dazePct": 47.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 123.2,
+              "dazePct": 70.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 318.8,
+              "dazePct": 173.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 378.7,
+              "dazePct": 229.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 77.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 118.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 208.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 441.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 581.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 744.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 64.3,
+              "dazePct": 23.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 76.5,
+              "dazePct": 48.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 128.6,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 332.7,
+              "dazePct": 178.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 395.2,
+              "dazePct": 236.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 81.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 124,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 217.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 460.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 606.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 776.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67,
+              "dazePct": 24.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 79.7,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 134,
+              "dazePct": 75,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 346.6,
+              "dazePct": 183.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 411.7,
+              "dazePct": 242.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 84.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 129.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 226.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 479.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 631.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 809.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 69.7,
+              "dazePct": 25.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 82.9,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 139.4,
+              "dazePct": 77.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 360.5,
+              "dazePct": 188.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 428.2,
+              "dazePct": 249.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "1st-Hit Charged Attack",
+              "dmgPct": 88.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit Charged Attack",
+              "dmgPct": 134.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit Charged Attack",
+              "dmgPct": 236,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "4th-Hit Charged Attack",
+              "dmgPct": 498.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-1 Charged Attack",
+              "dmgPct": 657.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "5th-Hit Level-2 Charged Attack",
+              "dmgPct": 841.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-suitable-positioning",
+      "type": "dodge",
+      "name": "Dodge: Suitable Positioning",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-keep-it-clean",
+      "type": "dodge",
+      "name": "Dash Attack: Keep it Clean",
+      "description": "Press during a dodge to activate:\nSlides forward, launching a series of strikes in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.3,
+              "dazePct": 23.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 51.6,
+              "dazePct": 24.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 55.9,
+              "dazePct": 25.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.2,
+              "dazePct": 27,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.5,
+              "dazePct": 28.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.8,
+              "dazePct": 29.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.1,
+              "dazePct": 30.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.4,
+              "dazePct": 31.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.7,
+              "dazePct": 32.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.3,
+              "dazePct": 34.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 94.6,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.9,
+              "dazePct": 36.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.2,
+              "dazePct": 38,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 107.5,
+              "dazePct": 39.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 111.8,
+              "dazePct": 40.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-etiquette-manual",
+      "type": "dodge",
+      "name": "Dodge Counter: Etiquette Manual",
+      "description": "Press during a Perfect Dodge to activate:\nStrikes enemies in front, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 187,
+              "dazePct": 168.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204,
+              "dazePct": 175.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221,
+              "dazePct": 183.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 238,
+              "dazePct": 191.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 255,
+              "dazePct": 198.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 272,
+              "dazePct": 206.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 289,
+              "dazePct": 214.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 306,
+              "dazePct": 222,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 323,
+              "dazePct": 229.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 340,
+              "dazePct": 237.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357,
+              "dazePct": 245.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374,
+              "dazePct": 252.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 391,
+              "dazePct": 260.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 408,
+              "dazePct": 268.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 425,
+              "dazePct": 275.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 442,
+              "dazePct": 283.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-wolf-pack",
+      "type": "assist",
+      "name": "Quick Assist: Wolf Pack",
+      "description": "When the active character is launched, press to activate:\nStrikes enemies in front, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.1,
+              "dazePct": 63.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.9,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.7,
+              "dazePct": 68.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.5,
+              "dazePct": 71.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.3,
+              "dazePct": 74.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.1,
+              "dazePct": 77.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 97.9,
+              "dazePct": 80.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 103.7,
+              "dazePct": 83.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.5,
+              "dazePct": 86.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115.3,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121.1,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 126.9,
+              "dazePct": 95,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.7,
+              "dazePct": 97.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 138.5,
+              "dazePct": 100.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.3,
+              "dazePct": 103.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.1,
+              "dazePct": 106.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-disrupted-hunt",
+      "type": "assist",
+      "name": "Defensive Assist: Disrupted Hunt",
+      "description": "When the character on field is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-vengeful-counterattack",
+      "type": "assist",
+      "name": "Assist Follow-Up: Vengeful Counterattack",
+      "description": "Press after a Defensive Assist to activate:\nCreates an icicle in front, which strikes all enemies within range, dealing Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 288.3,
+              "dazePct": 246.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 314.6,
+              "dazePct": 258.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 340.9,
+              "dazePct": 269.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 367.2,
+              "dazePct": 280.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 393.5,
+              "dazePct": 292,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 419.8,
+              "dazePct": 303.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 446.1,
+              "dazePct": 314.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 472.4,
+              "dazePct": 325.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 498.7,
+              "dazePct": 337.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 525,
+              "dazePct": 348.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 551.3,
+              "dazePct": 359.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 577.6,
+              "dazePct": 371.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 603.9,
+              "dazePct": 382.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 630.2,
+              "dazePct": 393.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 656.5,
+              "dazePct": 405,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 682.8,
+              "dazePct": 416.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-time-to-hunt",
+      "type": "special",
+      "name": "Special Attack: Time to Hunt",
+      "description": "Press to activate:\nUnleashes a series of strikes in front, dealing Ice DMG.\nHold down to charge up, increasing its power.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 133.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 145.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 157.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 169.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 181.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 194.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 206.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 218.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 230.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 242.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 255.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 267.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 279.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 291.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 303.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 316.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-thrill-of-the-hunt",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Thrill of the Hunt",
+      "description": "With enough Energy, press to activate:\nUnleashes a series of powerful strikes in front, dealing massive Ice DMG.\nHold down to charge up, consuming Energy and enhancing the power of the attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 789.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 861.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 933.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1005.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1077.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1149,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1220.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1292.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1364.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1436.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1508.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1580.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1652.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1724.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1796.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 1868,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-as-you-wish",
+      "type": "chain",
+      "name": "Chain Attack: As You Wish",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a series of powerful strikes at enemies in a small area in front of him, dealing massive Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 637.8,
+              "dazePct": 218.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 695.8,
+              "dazePct": 228.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 753.8,
+              "dazePct": 238.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 811.8,
+              "dazePct": 248.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 869.8,
+              "dazePct": 258.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 927.8,
+              "dazePct": 268.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 985.8,
+              "dazePct": 278.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1043.8,
+              "dazePct": 288.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1101.8,
+              "dazePct": 298.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1159.8,
+              "dazePct": 308.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1217.8,
+              "dazePct": 318.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1275.8,
+              "dazePct": 328.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1333.8,
+              "dazePct": 338.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1391.8,
+              "dazePct": 348.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1449.8,
+              "dazePct": 358.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1507.8,
+              "dazePct": 368.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-mission-complete",
+      "type": "ultimate",
+      "name": "Ultimate: Mission Complete",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes multiple powerful strikes at enemies in a large area, dealing massive Ice DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1694.1,
+              "dazePct": 1096.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1848.2,
+              "dazePct": 1146.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2002.3,
+              "dazePct": 1196.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2156.4,
+              "dazePct": 1246.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2310.5,
+              "dazePct": 1296.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2464.6,
+              "dazePct": 1346.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2618.7,
+              "dazePct": 1396,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2772.8,
+              "dazePct": 1445.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2926.9,
+              "dazePct": 1495.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3081,
+              "dazePct": 1545.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3235.1,
+              "dazePct": 1595.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3389.2,
+              "dazePct": 1645.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3543.3,
+              "dazePct": 1695.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3697.4,
+              "dazePct": 1745.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3851.5,
+              "dazePct": 1795.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4005.6,
+              "dazePct": 1845.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 40% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 46.6% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 53.3% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 60% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 66.6% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 73.3% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "When Lycaon charges his Basic Attack to completion, the attack deals 80% increased Daze.\nWhen EX Special Attack: Thrill of the Hunt or Assist Follow-Up: Vengeful Counterattack hits an enemy, the target's Ice DMG RES decreases by 25% for 30s.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Metallic Paws",
+    "additionalAbility": {
+      "name": "Additional Ability: Elegant Predator",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nWhen Lycaon hits a Stunned enemy, the target's Stun DMG Multiplier increases by 35%."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Full Moon Momentum",
+      "description": "When Lycaon's EX Special Attack: Thrill of the Hunt hits an enemy, the attack's Daze increases by 12%. This effect can trigger once every 8s. When he charges his EX Special Attack: Thrill of the Hunt to completion, this buff will increase by an additional 10%.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Energy Feedback",
+      "description": "When Stunning an enemy or triggering a squad member's Chain Attack, Lycaon gains 5 Energy. Can trigger once every 1s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Attendant Training",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Graceful Demeanor",
+      "description": "If Lycaon is attacked while using a Basic Attack or Special Attack, he will immediately gain a Shield equal to 7.5% of his Max HP, lasting for 15s. During the Shield's duration, his Anti-Interrupt level is increased. This effect can trigger once every 15s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Alpha Nature",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Ruthless Hunter",
+      "description": "When a charged attack hits an enemy, the target suffers 10% increased DMG from Lycaon, stacking up to 5 times and lasting 12s.\nOnly one stack can be gained per skill use, and repeated triggers reset the duration.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.1,
+          "condition": "When a charged attack hits an enemy, the target suffers 10% increased DMG from Lycaon, stacking up to 5 times and lasting 12s.",
+          "stacks": {
+            "max": 5,
+            "default": 5
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "lycaon",
+  "gameId": 1141,
+  "nameKo": "리카온",
+  "nameEn": "Lycaon",
+  "rarity": "S",
+  "attribute": "ice",
+  "specialty": "stun",
+  "stats": {
+    "base": {
+      "hp": 677,
+      "atk": 105,
+      "impact": 119,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 91
+    },
+    "growth": {
+      "hp": 91.8185,
+      "atk": 6.1287,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 464,
+        "atk": 37,
+        "def": 33
+      },
+      {
+        "hp": 929,
+        "atk": 75,
+        "def": 67
+      },
+      {
+        "hp": 1393,
+        "atk": 112,
+        "def": 100
+      },
+      {
+        "hp": 1857,
+        "atk": 150,
+        "def": 134
+      },
+      {
+        "hp": 2322,
+        "atk": 187,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "impact": 0
+      },
+      {
+        "atk": 0,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 6
+      },
+      {
+        "atk": 25,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 12
+      },
+      {
+        "atk": 50,
+        "impact": 18
+      },
+      {
+        "atk": 75,
+        "impact": 18
+      }
+    ]
+  },
+  "potentialVision": [
+    {
+      "rank": 1,
+      "name": "Hunter's Grace I",
+      "description": "Unlocks: Defensive Assist: Disrupted Hunt (AP), Assist Follow-Up: Vengeful Counterattack - Glacial Waltz (AP), Core Passive: Metallic Paws (AP), Additional Ability: Elegant Predator (AP)",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Hunter's Grace II",
+      "description": "Unlocks: Potential Awakening: Glacial Rush (AP)\nPotential Awakening: Glacial Rush\nWhile Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 5%.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.05,
+          "condition": "Unlocks: Potential Awakening: Glacial Rush (AP) Potential Awakening: Glacial Rush While Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Hunter's Grace III",
+      "description": "Potential Awakening: Glacial Rush\nWhile Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 7.5%.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.075,
+          "condition": "Potential Awakening: Glacial Rush While Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 7.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Hunter's Grace IV",
+      "description": "Potential Awakening: Glacial Rush\nWhile Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 10%.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.1,
+          "condition": "Potential Awakening: Glacial Rush While Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Hunter's Grace V",
+      "description": "Potential Awakening: Glacial Rush\nWhile Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 12.5%.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.125,
+          "condition": "Potential Awakening: Glacial Rush While Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 12.5%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Hunter's Grace VI",
+      "description": "Potential Awakening: Glacial Rush\nWhile Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 15%.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.15,
+          "condition": "Potential Awakening: Glacial Rush While Encircle Prey is active, when Lycaon performs a Basic Attack, Dash Attack, or Dodge Counter as a non-active Agent, his Impact is increased by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "icon": "/ui/zzz/IconRoleCircle18.png"
+}

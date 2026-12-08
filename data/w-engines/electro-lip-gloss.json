@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 10% and they deal an additional 15% more DMG to the target.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.1,
+          "condition": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 10% and they deal an additional 15% more DMG to the target.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 11.5% and they deal an additional 17.5% more DMG to the target.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.115,
+          "condition": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 11.5% and they deal an additional 17.5% more DMG to the target.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 13% and they deal an additional 20% more DMG to the target.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.13,
+          "condition": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 13% and they deal an additional 20% more DMG to the target.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 14.5% and they deal an additional 22.5% more DMG to the target.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.145,
+          "condition": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 14.5% and they deal an additional 22.5% more DMG to the target.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 16% and they deal an additional 25% more DMG to the target.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.16,
+          "condition": "When there are enemies inflicted with Attribute Anomaly on the field, the equipper's ATK increases by 16% and they deal an additional 25% more DMG to the target.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "electro-lip-gloss",
+  "gameId": 13009,
+  "nameKo": "감전 립글로스",
+  "nameEn": "Electro-Lip Gloss",
+  "rarity": "A",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "anomalyProficiency",
+    "value": 30
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_09.png"
+}

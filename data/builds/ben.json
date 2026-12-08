@@ -1,0 +1,114 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "banyue",
+        "lucy",
+        "ben"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 25587"
+    },
+    {
+      "members": [
+        "phoenix",
+        "piper",
+        "ben"
+      ],
+      "note": "시유 방어전 사용률 0.01% · 평균 점수 37504"
+    },
+    {
+      "members": [
+        "orphie-magus",
+        "norma",
+        "ben"
+      ],
+      "note": "시유 방어전 사용률 0% · 평균 점수 - / 위험 강습 사용률 0% · 평균 점수 -"
+    },
+    {
+      "members": [
+        "severian",
+        "koleda",
+        "ben"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 24531"
+    },
+    {
+      "members": [
+        "claret",
+        "koleda",
+        "ben"
+      ],
+      "note": "위험 강습 사용률 0.01% · 평균 점수 33307"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/ben"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "ben",
+  "discSets": [
+    {
+      "fourPc": "inferno-metal",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "astral-voice",
+        "hormone-punk",
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "woodpecker-electro",
+      "twoPc": [
+        "branch-blade-song",
+        "inferno-metal",
+        "astral-voice",
+        "hormone-punk",
+        "puffer-electro"
+      ],
+      "rank": 2,
+      "note": ""
+    },
+    {
+      "fourPc": "puffer-electro",
+      "twoPc": [
+        "woodpecker-electro",
+        "branch-blade-song",
+        "inferno-metal",
+        "astral-voice",
+        "hormone-punk"
+      ],
+      "rank": 3,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "critRate",
+      "critDmg"
+    ],
+    "slot5": [
+      "elementDmgBonus",
+      "penRatio"
+    ],
+    "slot6": [
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "critRate",
+    "critDmg",
+    "atkPct",
+    "penFlat",
+    "atkFlat"
+  ]
+}

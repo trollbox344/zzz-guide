@@ -1,0 +1,155 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 16% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.16,
+          "condition": "When the Eclipse effect is active, DMG dealt by the equipper ignores 16% of Ether RES, lasting 45s.",
+          "appliesTo": "all",
+          "element": "ether",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 17.5% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.175,
+          "condition": "When the Eclipse effect is active, DMG dealt by the equipper ignores 17.5% of Ether RES, lasting 45s.",
+          "appliesTo": "all",
+          "element": "ether",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 19% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.19,
+          "condition": "When the Eclipse effect is active, DMG dealt by the equipper ignores 19% of Ether RES, lasting 45s.",
+          "appliesTo": "all",
+          "element": "ether",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 20.5% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.205,
+          "condition": "When the Eclipse effect is active, DMG dealt by the equipper ignores 20.5% of Ether RES, lasting 45s.",
+          "appliesTo": "all",
+          "element": "ether",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 22% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.22,
+          "condition": "When the Eclipse effect is active, DMG dealt by the equipper ignores 22% of Ether RES, lasting 45s.",
+          "appliesTo": "all",
+          "element": "ether",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "sol-exuvia",
+  "gameId": 14155,
+  "nameKo": "태양의 유체",
+  "nameEn": "Sol Exuvia",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.12
+  },
+  "signatureFor": "pyrois",
+  "icon": "/ui/zzz/Weapon_S_Common_04.png"
+}

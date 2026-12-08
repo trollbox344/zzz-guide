@@ -1,0 +1,106 @@
+{
+  "skills": [],
+  "coreSkill": {
+    "levels": []
+  },
+  "mindscapes": [],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "kafka",
+  "gameId": 1651,
+  "nameKo": "카프카",
+  "nameEn": "Kafka",
+  "icon": "/ui/zzz/IconRoleCircle1651.png",
+  "rarity": "S",
+  "attribute": "electric",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 626,
+      "atk": 126,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 114,
+      "anomalyMastery": 112
+    },
+    "growth": {
+      "hp": 84.9779,
+      "atk": 7.586,
+      "def": 6.6882
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 430,
+        "atk": 45,
+        "def": 34
+      },
+      {
+        "hp": 859,
+        "atk": 90,
+        "def": 68
+      },
+      {
+        "hp": 1289,
+        "atk": 134,
+        "def": 101
+      },
+      {
+        "hp": 1719,
+        "atk": 179,
+        "def": 135
+      },
+      {
+        "hp": 2149,
+        "atk": 224,
+        "def": 169
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyProficiency": 0
+      },
+      {
+        "atk": 0,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 54
+      },
+      {
+        "atk": 75,
+        "anomalyProficiency": 54
+      }
+    ]
+  }
+}

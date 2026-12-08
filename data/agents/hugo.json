@@ -1,0 +1,3647 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-dark-abyss-quartet",
+      "type": "basic",
+      "name": "Basic Attack: Dark Abyss Quartet",
+      "description": "Press to activate:\nPerform up to four attacks forward, dealing Physical DMG and Ice DMG.\nThe fourth attack is a shot. During this attack, hold to charge and perform a charged shot.\nAnti-Interrupt level is increased during the fourth attack, and received damage reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 43.1,
+              "dazePct": 21.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 74.1,
+              "dazePct": 54.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 169.6,
+              "dazePct": 128.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 149.1,
+              "dazePct": 125.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 58.6,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 118,
+              "dazePct": 95.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 47.1,
+              "dazePct": 22.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 80.9,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 185.1,
+              "dazePct": 134,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 162.7,
+              "dazePct": 131.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 64,
+              "dazePct": 52.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 128.8,
+              "dazePct": 100.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 51.1,
+              "dazePct": 23.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 87.7,
+              "dazePct": 59.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 200.6,
+              "dazePct": 139.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 176.3,
+              "dazePct": 137.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 69.4,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 139.6,
+              "dazePct": 104.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.1,
+              "dazePct": 24.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 94.5,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 216.1,
+              "dazePct": 145.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 189.9,
+              "dazePct": 143.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 74.8,
+              "dazePct": 57,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 150.4,
+              "dazePct": 108.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 59.1,
+              "dazePct": 25.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 101.3,
+              "dazePct": 64.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 231.6,
+              "dazePct": 151.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 203.5,
+              "dazePct": 149,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 80.2,
+              "dazePct": 59.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 161.2,
+              "dazePct": 113.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 63.1,
+              "dazePct": 26.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 108.1,
+              "dazePct": 67.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 247.1,
+              "dazePct": 157.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 217.1,
+              "dazePct": 154.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 85.6,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 172,
+              "dazePct": 117.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 67.1,
+              "dazePct": 27.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 114.9,
+              "dazePct": 69.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 262.6,
+              "dazePct": 163.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 230.7,
+              "dazePct": 160.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 91,
+              "dazePct": 63.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 182.8,
+              "dazePct": 122.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 71.1,
+              "dazePct": 28.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 121.7,
+              "dazePct": 72.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 278.1,
+              "dazePct": 169.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 244.3,
+              "dazePct": 166.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 96.4,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 193.6,
+              "dazePct": 126.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.1,
+              "dazePct": 29.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 128.5,
+              "dazePct": 74.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 293.6,
+              "dazePct": 175.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 257.9,
+              "dazePct": 172.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 101.8,
+              "dazePct": 68.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 204.4,
+              "dazePct": 130.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 79.1,
+              "dazePct": 30.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 135.3,
+              "dazePct": 77.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 309.1,
+              "dazePct": 181.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 271.5,
+              "dazePct": 178,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 107.2,
+              "dazePct": 70.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 215.2,
+              "dazePct": 135.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 83.1,
+              "dazePct": 31.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 142.1,
+              "dazePct": 79.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 324.6,
+              "dazePct": 187.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 285.1,
+              "dazePct": 183.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 112.6,
+              "dazePct": 73.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 226,
+              "dazePct": 139.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 87.1,
+              "dazePct": 32.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 148.9,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 340.1,
+              "dazePct": 193,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 298.7,
+              "dazePct": 189.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 118,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 236.8,
+              "dazePct": 144.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 91.1,
+              "dazePct": 33.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 155.7,
+              "dazePct": 84.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 355.6,
+              "dazePct": 198.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 312.3,
+              "dazePct": 195.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 123.4,
+              "dazePct": 77.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 247.6,
+              "dazePct": 148.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.1,
+              "dazePct": 34.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 162.5,
+              "dazePct": 87.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 371.1,
+              "dazePct": 204.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 325.9,
+              "dazePct": 201.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 128.8,
+              "dazePct": 80,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 258.4,
+              "dazePct": 152.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 99.1,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 169.3,
+              "dazePct": 89.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 386.6,
+              "dazePct": 210.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 339.5,
+              "dazePct": 207,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 134.2,
+              "dazePct": 82.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 269.2,
+              "dazePct": 157.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 103.1,
+              "dazePct": 36.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 176.1,
+              "dazePct": 92.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 402.1,
+              "dazePct": 216.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Slash",
+              "dmgPct": 353.1,
+              "dazePct": 212.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 139.6,
+              "dazePct": 84.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 280,
+              "dazePct": 161.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-dark-abyss-concerto",
+      "type": "basic",
+      "name": "Basic Attack: Dark Abyss Concerto",
+      "description": "After the 4th hit of Basic Attack: Dark Abyss Quartet, the shot of Dodge Counter: Phantasm - Slash, or the shot of Quick Assist: Elegy, press or hold to activate:\nThrow the scythe forward to perform a slash, followed by a shot, dealing Ice DMG.\nDuring the shot, hold to charge and perform a charged shot.\nAnti-Interrupt level is increased while using this skill, and received damage reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 143.4,
+              "dazePct": 110.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 86.7,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 170.6,
+              "dazePct": 131.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 156.5,
+              "dazePct": 115.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 94.6,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 186.2,
+              "dazePct": 137.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 169.6,
+              "dazePct": 120.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 102.5,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 201.8,
+              "dazePct": 143.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 182.7,
+              "dazePct": 125.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 110.4,
+              "dazePct": 76,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 217.4,
+              "dazePct": 149.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 195.8,
+              "dazePct": 130.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 118.3,
+              "dazePct": 79.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 233,
+              "dazePct": 155.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 208.9,
+              "dazePct": 135.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 126.2,
+              "dazePct": 82.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 248.6,
+              "dazePct": 161.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 222,
+              "dazePct": 140.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 134.1,
+              "dazePct": 85.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 264.2,
+              "dazePct": 167.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 235.1,
+              "dazePct": 146,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 142,
+              "dazePct": 88.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 279.8,
+              "dazePct": 173.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 248.2,
+              "dazePct": 151.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 149.9,
+              "dazePct": 91.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 295.4,
+              "dazePct": 179.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 261.3,
+              "dazePct": 156.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 157.8,
+              "dazePct": 94.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 311,
+              "dazePct": 185.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 274.4,
+              "dazePct": 161.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 165.7,
+              "dazePct": 97.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 326.6,
+              "dazePct": 191.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 287.5,
+              "dazePct": 166.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 173.6,
+              "dazePct": 100.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 342.2,
+              "dazePct": 197.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 300.6,
+              "dazePct": 171.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 181.5,
+              "dazePct": 103.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 357.8,
+              "dazePct": 203.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 313.7,
+              "dazePct": 176.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 189.4,
+              "dazePct": 107,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 373.4,
+              "dazePct": 209.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 326.8,
+              "dazePct": 181.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 197.3,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 389,
+              "dazePct": 215.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 339.9,
+              "dazePct": 186.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Shot",
+              "dmgPct": 205.2,
+              "dazePct": 113.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "Charged Shot",
+              "dmgPct": 404.6,
+              "dazePct": 221.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-phantasm",
+      "type": "dodge",
+      "name": "Dodge: Phantasm",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-phantasm-shatter",
+      "type": "dodge",
+      "name": "Dash Attack: Phantasm - Shatter",
+      "description": "Press during a dodge to activate:\nLaunch a dashing attack at enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.5,
+              "dazePct": 46.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102,
+              "dazePct": 49,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 110.5,
+              "dazePct": 51.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119,
+              "dazePct": 53.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.5,
+              "dazePct": 55.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136,
+              "dazePct": 57.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.5,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 153,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.5,
+              "dazePct": 64.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 170,
+              "dazePct": 66.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.5,
+              "dazePct": 68.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 187,
+              "dazePct": 71,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195.5,
+              "dazePct": 73.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 204,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.5,
+              "dazePct": 77.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 221,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-phantasm-slash",
+      "type": "dodge",
+      "name": "Dodge Counter: Phantasm - Slash",
+      "description": "Press during a Perfect Dodge to activate:\nPerforms a series of attacks on enemies in front, dealing Ice DMG.\nDuring the skill, hold to launch a shot. During the shot, hold to charge and perform a charged shot.\nThe shot is considered a Basic Attack, with its DMG treated as Basic Attack DMG.\nAfter the skill is used, it can be directly followed up with the 4th hit of Basic Attack: Dark Abyss Quartet.\nDuring the skill's ranged phase, Anti-Interrupt Level is increased, and received damage is reduced by 40%.\nInvulnerable during the slashes and ranged retreat of the skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 245.9,
+              "dazePct": 214.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 162.1,
+              "dazePct": 124.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 212.1,
+              "dazePct": 163.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 268.3,
+              "dazePct": 224.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 176.9,
+              "dazePct": 130.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 231.4,
+              "dazePct": 170.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 290.7,
+              "dazePct": 234.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 191.7,
+              "dazePct": 136.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 250.7,
+              "dazePct": 178.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 313.1,
+              "dazePct": 243.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 206.5,
+              "dazePct": 141.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 270,
+              "dazePct": 185.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.5,
+              "dazePct": 253.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 221.3,
+              "dazePct": 147.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 289.3,
+              "dazePct": 193.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357.9,
+              "dazePct": 263.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 236.1,
+              "dazePct": 153.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 308.6,
+              "dazePct": 200.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 380.3,
+              "dazePct": 273.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 250.9,
+              "dazePct": 158.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 327.9,
+              "dazePct": 208.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 402.7,
+              "dazePct": 283.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 265.7,
+              "dazePct": 164.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 347.2,
+              "dazePct": 215.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 425.1,
+              "dazePct": 292.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 280.5,
+              "dazePct": 170.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 366.5,
+              "dazePct": 223.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 447.5,
+              "dazePct": 302.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 295.3,
+              "dazePct": 176,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 385.8,
+              "dazePct": 230.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.9,
+              "dazePct": 312.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 310.1,
+              "dazePct": 181.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 405.1,
+              "dazePct": 238.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 492.3,
+              "dazePct": 322.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 324.9,
+              "dazePct": 187.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 424.4,
+              "dazePct": 245.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.7,
+              "dazePct": 332.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 339.7,
+              "dazePct": 193.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 443.7,
+              "dazePct": 253.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 537.1,
+              "dazePct": 341.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 354.5,
+              "dazePct": 198.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 463,
+              "dazePct": 260.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 559.5,
+              "dazePct": 351.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 369.3,
+              "dazePct": 204.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 482.3,
+              "dazePct": 268.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 581.9,
+              "dazePct": 361.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 384.1,
+              "dazePct": 210.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 501.6,
+              "dazePct": 275.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-elegy",
+      "type": "assist",
+      "name": "Quick Assist: Elegy",
+      "description": "When the active character is launched, press to activate:\nPerforms a series of attacks on enemies in front, dealing Ice DMG.\nDuring the skill, hold to launch a shot. During the shot, hold to charge and perform a charged shot.\nThe shot is considered a Basic Attack, with its DMG treated as Basic Attack DMG.\nAfter the skill is used, it can be directly followed up with the 4th hit of Basic Attack: Dark Abyss Quartet.\nDuring the skill's ranged phase, Anti-Interrupt Level is increased, and received damage is reduced by 40%.\nInvulnerable during the slashes and ranged retreat of the skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104.5,
+              "dazePct": 52.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 124.7,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 163.2,
+              "dazePct": 81.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 136.1,
+              "dazePct": 65.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 178.1,
+              "dazePct": 85.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.5,
+              "dazePct": 57.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 147.5,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 193,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133,
+              "dazePct": 59.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 158.9,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 207.9,
+              "dazePct": 93,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.5,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 170.3,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 222.8,
+              "dazePct": 96.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 152,
+              "dazePct": 64.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 181.7,
+              "dazePct": 76.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 237.7,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 161.5,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 193.1,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 252.6,
+              "dazePct": 104.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 204.5,
+              "dazePct": 82.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 267.5,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 180.5,
+              "dazePct": 71.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 215.9,
+              "dazePct": 85.6,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 282.4,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 190,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 227.3,
+              "dazePct": 88.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 297.3,
+              "dazePct": 115.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199.5,
+              "dazePct": 76.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 238.7,
+              "dazePct": 91.4,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 312.2,
+              "dazePct": 119.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209,
+              "dazePct": 78.7,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 250.1,
+              "dazePct": 94.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 327.1,
+              "dazePct": 123.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 218.5,
+              "dazePct": 81.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 261.5,
+              "dazePct": 97.2,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 342,
+              "dazePct": 127.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228,
+              "dazePct": 83.5,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 272.9,
+              "dazePct": 100.1,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 356.9,
+              "dazePct": 131,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 237.5,
+              "dazePct": 85.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 284.3,
+              "dazePct": 103,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 371.8,
+              "dazePct": 134.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 247,
+              "dazePct": 88.3,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Shot",
+              "dmgPct": 295.7,
+              "dazePct": 105.9,
+              "scaling": "atk",
+              "element": "ice"
+            },
+            {
+              "label": "ALT Charged Shot",
+              "dmgPct": 386.7,
+              "dazePct": 138.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-the-end-has-not-come",
+      "type": "assist",
+      "name": "Defensive Assist: The End Has Not Come",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-ace-reversal",
+      "type": "assist",
+      "name": "Assist Follow-Up: Ace Reversal",
+      "description": "Press after a Defensive Assist to activate:\nDash forward and perform two slashes, dealing Ice DMG.\nAfter the skill is used, it can be directly followed up with the 4th hit of Basic Attack: Dark Abyss Quartet.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 291.7,
+              "dazePct": 249.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 318.3,
+              "dazePct": 260.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 344.9,
+              "dazePct": 271.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.5,
+              "dazePct": 283.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398.1,
+              "dazePct": 294.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 424.7,
+              "dazePct": 306.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 451.3,
+              "dazePct": 317.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 477.9,
+              "dazePct": 328.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 504.5,
+              "dazePct": 340.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 531.1,
+              "dazePct": 351.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 557.7,
+              "dazePct": 363.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 584.3,
+              "dazePct": 374.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 610.9,
+              "dazePct": 385.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 637.5,
+              "dazePct": 397.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 664.1,
+              "dazePct": 408.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 690.7,
+              "dazePct": 420.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-soul-hunter-judgment",
+      "type": "special",
+      "name": "Special Attack: Soul Hunter - Judgment",
+      "description": "Press to activate:\nSpins the scythe and then unleashes a forward slash, dealing Ice DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.3,
+              "dazePct": 85.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93.1,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.9,
+              "dazePct": 93.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108.7,
+              "dazePct": 97,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.5,
+              "dazePct": 100.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 124.3,
+              "dazePct": 104.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 132.1,
+              "dazePct": 108.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 139.9,
+              "dazePct": 112.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.7,
+              "dazePct": 116.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 155.5,
+              "dazePct": 120.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.3,
+              "dazePct": 124.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171.1,
+              "dazePct": 128.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.9,
+              "dazePct": 132.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 186.7,
+              "dazePct": 136,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 194.5,
+              "dazePct": 139.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 202.3,
+              "dazePct": 143.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-soul-hunter-punishment",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Soul Hunter - Punishment",
+      "description": "Press to activate:\nSpins the scythe and then unleashes a forward slash, dealing Ice DMG.\nAnti-Interrupt level is increased while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373.2,
+              "dazePct": 455.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 407.2,
+              "dazePct": 476,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 441.2,
+              "dazePct": 496.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 475.2,
+              "dazePct": 517.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 509.2,
+              "dazePct": 538.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 543.2,
+              "dazePct": 559.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 577.2,
+              "dazePct": 580,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 611.2,
+              "dazePct": 600.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 645.2,
+              "dazePct": 621.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 679.2,
+              "dazePct": 642.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 713.2,
+              "dazePct": 663.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 747.2,
+              "dazePct": 684,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 781.2,
+              "dazePct": 704.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 815.2,
+              "dazePct": 725.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 849.2,
+              "dazePct": 746.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 883.2,
+              "dazePct": 767.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-trick-of-fate",
+      "type": "chain",
+      "name": "Chain Attack: Trick of Fate",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nDash forward to perform a slash across a large area, then launch a shot, dealing massive Ice DMG.\nThe shot activated by this skill is considered a charged shot.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 701.1,
+              "dazePct": 262.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 764.9,
+              "dazePct": 274.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 828.7,
+              "dazePct": 286.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 892.5,
+              "dazePct": 298.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 956.3,
+              "dazePct": 310.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1020.1,
+              "dazePct": 322.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1083.9,
+              "dazePct": 334.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1147.7,
+              "dazePct": 346.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1211.5,
+              "dazePct": 358.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1275.3,
+              "dazePct": 370.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1339.1,
+              "dazePct": 382.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1402.9,
+              "dazePct": 394.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1466.7,
+              "dazePct": 406.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1530.5,
+              "dazePct": 418.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1594.3,
+              "dazePct": 430.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Slash",
+              "dmgPct": 1658.1,
+              "dazePct": 442.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-blaspheme",
+      "type": "ultimate",
+      "name": "Ultimate: Blaspheme",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nThrows the scythe in a powerful spinning attack, then launches a Finishing Move, dealing massive Ice DMG.\nThis skill is not counted as a heavy attack.\nAfter the skill is used, it can be directly followed up with the 4th hit of Basic Attack: Dark Abyss Quartet.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1527.1,
+              "dazePct": 264.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1666,
+              "dazePct": 276.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1804.9,
+              "dazePct": 288.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1943.8,
+              "dazePct": 300.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2082.7,
+              "dazePct": 312.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2221.6,
+              "dazePct": 324.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2360.5,
+              "dazePct": 336.8,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2499.4,
+              "dazePct": 348.9,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2638.3,
+              "dazePct": 361,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2777.2,
+              "dazePct": 373.1,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2916.1,
+              "dazePct": 385.2,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3055,
+              "dazePct": 397.3,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3193.9,
+              "dazePct": 409.4,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3332.8,
+              "dazePct": 421.5,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3471.7,
+              "dazePct": 433.6,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3610.6,
+              "dazePct": 445.7,
+              "scaling": "atk",
+              "element": "ice"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 25/75/500.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 25/75%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 25/75%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 500%. The total increase can raise the skill's DMG multiplier by a maximum of 25/75%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 25,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 25/75/500.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 50/150/583.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 50/150%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 50/150%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 583%. The total increase can raise the skill's DMG multiplier by a maximum of 50/150%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 50,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 50/150/583.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 80/240/667.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 80/240%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 80/240%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 667%. The total increase can raise the skill's DMG multiplier by a maximum of 80/240%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 80,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 80/240/667.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 120/360/750.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 120/360%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 120/360%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 750%. The total increase can raise the skill's DMG multiplier by a maximum of 120/360%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 120,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 120/360/750.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 180/540/833.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 180/540%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 180/540%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 833%. The total increase can raise the skill's DMG multiplier by a maximum of 180/540%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 180,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 180/540/833.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 270/810/917.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 270/810%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 270/810%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 917%. The total increase can raise the skill's DMG multiplier by a maximum of 270/810%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 270,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 270/810/917.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "When Chain Attack: Trick of Fate hits an enemy or Hugo's attacks Stun an enemy, Hugo gains the Dark Abyss Reverb state for 6s, and repeated triggers reset the duration. During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.\nWhen there are 1/2 Stun characters in your squad, Hugo's ATK increases by 300/900/1,000.\nWhen the Finishing Move of EX Special Attack: Soul Hunter - Punishment or Ultimate: Blaspheme hits an enemy while they are Stunned, it triggers the Totalize effect, increasing the DMG Multiplier of the skill's Finishing Move by 300/900%. Additionally, the Totalize effect further increases the skill's DMG multiplier based on the remaining Stun time of the enemy when triggered: for each remaining second of Stun time from the portion that is less than or equal to 5s, the skill's DMG multiplier increases by 300/900%; for each remaining second of Stun time from the portion between 5 and 15s, the skill's DMG multiplier increases by 1,000%. The total increase can raise the skill's DMG multiplier by a maximum of 300/900%.\nAfter Hugo triggers the Totalize effect, the enemy's Stunned state will immediately end. Based on the remaining Stun time at the moment Totalize is triggered, a certain amount of Daze will be accumulated. For every second of Stun time remaining, 5% Daze is accumulated, up to a maximum Daze equivalent to 25% of the enemy's maximum Daze.\nWhen EX Special Attack: Soul Hunter - Punishment hits an enemy, if the enemy is not Stunned, the Daze accumulated by the skill increases by 20%.",
+        "effects": [
+          {
+            "stat": "critRate",
+            "value": 0.12,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "critDmg",
+            "value": 0.25,
+            "condition": "During this state, Hugo's CRIT Rate increases by 12% and CRIT DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          },
+          {
+            "stat": "atkFlat",
+            "value": 300,
+            "condition": "When there are 1/2 Stun characters in your squad, Hugo's ATK increases by 300/900/1,000.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Terminating Verdict",
+    "additionalAbility": {
+      "name": "Additional Ability: Prelude to Finality",
+      "description": "When another character in your squad is a Stun character or shares the same attribute:\nChain Attack: Trick of Fate's DMG increases by 15%, with a further increase of 35% against normal enemies. When Totalize is triggered, the DMG dealt by the skill increases by 40%. EX Special Attack: Soul Hunter - Punishment generates an additional 20 Energy when triggering Totalize on normal enemies. The Energy generation effect can trigger once every 30s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Child of Hatred",
+      "description": "When triggering the Totalize effect in the Dark Abyss Reverb state, the skill's CRIT Rate is increased by an additional 12%, and CRIT DMG by 30%.",
+      "effects": [
+        {
+          "stat": "critDmg",
+          "value": 0.3,
+          "condition": "When triggering the Totalize effect in the Dark Abyss Reverb state, the skill's CRIT Rate is increased by an additional 12%, and CRIT DMG by 30%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "The Child Within",
+      "description": "When Ultimate: Blaspheme triggers Totalize, it will not end the enemy's Stunned state.\nAdditionally, when Totalize is triggered, the skill will ignore 15% of the enemy's DEF.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.15,
+          "condition": "Additionally, when Totalize is triggered, the skill will ignore 15% of the enemy's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Fruit of the Poisonous Tree",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Dramatic Theory",
+      "description": "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's Ice RES for 15s, repeated triggers reset the duration.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Nirvana",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Crown of Thorns",
+      "description": "All shooting attacks that hit enemies trigger the Dark Abyss Reverb state, lasting up to 6s, and repeated triggers reset the duration.\nAdditionally, whenever any skill triggers the Totalize effect, that DMG is further increased by 60%.\nThe Finishing Move of EX Special Attack: Soul Hunter - Punishment also triggers the Totalize effect when hitting an enemy that isn't Stunned, boosting the DMG multiplier of the Finishing Move by a fixed 1,000 %.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "hugo",
+  "gameId": 1291,
+  "nameKo": "휴고",
+  "nameEn": "Hugo",
+  "rarity": "S",
+  "attribute": "ice",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 638,
+      "atk": 132,
+      "impact": 95,
+      "def": 50,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 90,
+      "anomalyMastery": 86
+    },
+    "growth": {
+      "hp": 86.6392,
+      "atk": 8.0729,
+      "def": 6.7222
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 438,
+        "atk": 47,
+        "def": 34
+      },
+      {
+        "hp": 876,
+        "atk": 95,
+        "def": 68
+      },
+      {
+        "hp": 1314,
+        "atk": 142,
+        "def": 102
+      },
+      {
+        "hp": 1753,
+        "atk": 189,
+        "def": 136
+      },
+      {
+        "hp": 2191,
+        "atk": 236,
+        "def": 170
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critRate": 0
+      },
+      {
+        "atk": 0,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.048
+      },
+      {
+        "atk": 25,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.096
+      },
+      {
+        "atk": 50,
+        "critRate": 0.144
+      },
+      {
+        "atk": 75,
+        "critRate": 0.144
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle42.png"
+}

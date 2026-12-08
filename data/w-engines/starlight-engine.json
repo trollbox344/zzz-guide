@@ -1,0 +1,104 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 12% for 12s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.12,
+          "condition": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 12% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 13.8% for 12s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.138,
+          "condition": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 13.8% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 15.6% for 12s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.156,
+          "condition": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 15.6% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 17.4% for 12s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.174,
+          "condition": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 17.4% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 19.2% for 12s.",
+      "effects": [
+        {
+          "stat": "atkPct",
+          "value": 0.192,
+          "condition": "Launching a Dodge Counter or Quick Assist increases the equipper's ATK by 19.2% for 12s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "starlight-engine",
+  "gameId": 13004,
+  "nameKo": "별빛 엔진",
+  "nameEn": "Starlight Engine",
+  "rarity": "A",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "atkPct",
+    "value": 0.1
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_04.png"
+}

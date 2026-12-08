@@ -1,0 +1,124 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "For every 10 Energy accumulated, the equipper's Impact is increased by 2%, stacking up to 8 times. After Energy is consumed, this bonus remains for 8 more seconds. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.02,
+          "condition": "For every 10 Energy accumulated, the equipper's Impact is increased by 2%, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.3%, stacking up to 8 times. After Energy is consumed, this bonus remains for 8 more seconds. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.023,
+          "condition": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.3%, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.6%, stacking up to 8 times. After Energy is consumed, this bonus remains for 8 more seconds. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.026000000000000002,
+          "condition": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.6%, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.9%, stacking up to 8 times. After Energy is consumed, this bonus remains for 8 more seconds. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.028999999999999998,
+          "condition": "For every 10 Energy accumulated, the equipper's Impact is increased by 2.9%, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "For every 10 Energy accumulated, the equipper's Impact is increased by 3.2%, stacking up to 8 times. After Energy is consumed, this bonus remains for 8 more seconds. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "impactPct",
+          "value": 0.032,
+          "condition": "For every 10 Energy accumulated, the equipper's Impact is increased by 3.2%, stacking up to 8 times.",
+          "stacks": {
+            "max": 8,
+            "default": 8
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "steam-oven",
+  "gameId": 13005,
+  "nameKo": "스팀오븐",
+  "nameEn": "Steam Oven",
+  "rarity": "A",
+  "specialty": "stun",
+  "mainStat": {
+    "stat": "atk",
+    "value": 40
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.2
+  },
+  "icon": "/ui/zzz/Weapon_A_Common_05.png"
+}

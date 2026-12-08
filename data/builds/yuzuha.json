@@ -1,0 +1,85 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "miyabi",
+        "nangong-yu",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 5.29% · 평균 점수 27307 / 위험 강습 사용률 9.58% · 평균 점수 24664"
+    },
+    {
+      "members": [
+        "phoenix",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.59% · 평균 점수 34315 / 위험 강습 사용률 0.48% · 평균 점수 28417"
+    },
+    {
+      "members": [
+        "promeia",
+        "velina",
+        "yuzuha"
+      ],
+      "note": "시유 방어전 사용률 0.58% · 평균 점수 31606 / 위험 강습 사용률 0.58% · 평균 점수 25424"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "yuzuha",
+  "discSets": [
+    {
+      "fourPc": "moonlight-lullaby",
+      "twoPc": [
+        "phaethons-melody",
+        "astral-voice",
+        "hormone-punk",
+        "chaos-jazz",
+        "freedom-blues"
+      ],
+      "rank": 1,
+      "note": ""
+    },
+    {
+      "fourPc": "astral-voice",
+      "twoPc": [
+        "phaethons-melody",
+        "hormone-punk",
+        "chaos-jazz",
+        "freedom-blues"
+      ],
+      "rank": 2,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "atkPct",
+      "anomalyProficiency"
+    ],
+    "slot5": [
+      "atkPct",
+      "penRatio"
+    ],
+    "slot6": [
+      "anomalyMasteryPct",
+      "atkPct"
+    ]
+  },
+  "subStatPriority": [
+    "atkPct",
+    "atkFlat",
+    "anomalyProficiency",
+    "penFlat"
+  ]
+}

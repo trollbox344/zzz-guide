@@ -1,0 +1,3226 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-celestial-overture",
+      "type": "basic",
+      "name": "Basic Attack: Celestial Overture",
+      "description": "Press to activate:\nPerform up to 5 slashes forward, dealing Physical DMG.\nWhen Alice triggers Assault through Attribute Anomaly Buildup, the 5th hit of her next Basic Attack is enhanced.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 55.1,
+              "dazePct": 39.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 88,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 66.1,
+              "dazePct": 59.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 111.9,
+              "dazePct": 105.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 130.3,
+              "dazePct": 131.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 218.3,
+              "dazePct": 210.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 60.2,
+              "dazePct": 41.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 96,
+              "dazePct": 73,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 72.2,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 122.1,
+              "dazePct": 109.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 142.2,
+              "dazePct": 137.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 238.2,
+              "dazePct": 220.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 65.3,
+              "dazePct": 43.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 104,
+              "dazePct": 76.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 78.3,
+              "dazePct": 65.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 132.3,
+              "dazePct": 114.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 154.1,
+              "dazePct": 143.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 258.1,
+              "dazePct": 230.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 70.4,
+              "dazePct": 45.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 112,
+              "dazePct": 79.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 84.4,
+              "dazePct": 68.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 142.5,
+              "dazePct": 119.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 166,
+              "dazePct": 149.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 278,
+              "dazePct": 239.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 75.5,
+              "dazePct": 47.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 120,
+              "dazePct": 82.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 90.5,
+              "dazePct": 71.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 152.7,
+              "dazePct": 124.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 177.9,
+              "dazePct": 155.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 297.9,
+              "dazePct": 249.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 80.6,
+              "dazePct": 49.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 128,
+              "dazePct": 85.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 96.6,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 162.9,
+              "dazePct": 129.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 189.8,
+              "dazePct": 161.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 317.8,
+              "dazePct": 258.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 85.7,
+              "dazePct": 51.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 136,
+              "dazePct": 89,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 102.7,
+              "dazePct": 76.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 173.1,
+              "dazePct": 133.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 201.7,
+              "dazePct": 167.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 337.7,
+              "dazePct": 268.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 90.8,
+              "dazePct": 53,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 144,
+              "dazePct": 92.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 108.8,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 183.3,
+              "dazePct": 138.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 213.6,
+              "dazePct": 173.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 357.6,
+              "dazePct": 278.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 95.9,
+              "dazePct": 54.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 152,
+              "dazePct": 95.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 114.9,
+              "dazePct": 82.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 193.5,
+              "dazePct": 143.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 225.5,
+              "dazePct": 179.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 377.5,
+              "dazePct": 287.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 101,
+              "dazePct": 56.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 160,
+              "dazePct": 98.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 121,
+              "dazePct": 85.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 203.7,
+              "dazePct": 148.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 237.4,
+              "dazePct": 185.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 397.4,
+              "dazePct": 297.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 106.1,
+              "dazePct": 58.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 168,
+              "dazePct": 101.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 127.1,
+              "dazePct": 87.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 213.9,
+              "dazePct": 153.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 249.3,
+              "dazePct": 191.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 417.3,
+              "dazePct": 306.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 111.2,
+              "dazePct": 60.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 176,
+              "dazePct": 105,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 133.2,
+              "dazePct": 90.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 224.1,
+              "dazePct": 157.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 261.2,
+              "dazePct": 197.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 437.2,
+              "dazePct": 316.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 116.3,
+              "dazePct": 62.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 184,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 139.3,
+              "dazePct": 93.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 234.3,
+              "dazePct": 162.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 273.1,
+              "dazePct": 203.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 457.1,
+              "dazePct": 326.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 121.4,
+              "dazePct": 64.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 192,
+              "dazePct": 111.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 145.4,
+              "dazePct": 96.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 244.5,
+              "dazePct": 167.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 285,
+              "dazePct": 209.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 477,
+              "dazePct": 335.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 126.5,
+              "dazePct": 66.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 200,
+              "dazePct": 114.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 151.5,
+              "dazePct": 99.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 254.7,
+              "dazePct": 172.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 296.9,
+              "dazePct": 215.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 496.9,
+              "dazePct": 345.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 131.6,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 208,
+              "dazePct": 117.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 157.6,
+              "dazePct": 101.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 264.9,
+              "dazePct": 177.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 308.8,
+              "dazePct": 221.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit (Enhanced)",
+              "dmgPct": 516.8,
+              "dazePct": 354.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-starshine-waltz",
+      "type": "basic",
+      "name": "Basic Attack: Starshine Waltz",
+      "description": "When Alice's Blade Etiquette reaches 1 bar, hold to activate:\nHold to charge, expending up to 3 bars of Blade Etiquette. Release or when Blade Etiquette is below 1 bar, Alice performs a series of slashes in an area centered on the target enemy, with the number of hits determined by charge level, dealing massive Physical DMG.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz hits, it triggers a special Assault effect: Polarized Assault. This deals DMG equal to X% of the original Assault, ignoring Anomaly Buildup, and can interact with other Attribute Anomalies, including Physical, to trigger Disorder.\nBlade Etiquette does not accumulate when hitting an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 188.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 304.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 965.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 206.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 332.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1053.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 223.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 359.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1141.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 240.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 387.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1229.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 257.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 415.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1316.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 274.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 442.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1404.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 292.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 470.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1492.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 309.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 498.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1580.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 326.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 526,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1668.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 343.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 553.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1755.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 360.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 581.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1843.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 378.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 609.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 1931.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 395.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 636.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 2019.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 412.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 664.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 2107.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 429.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 692.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 2194.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "One-Staged Charged Attack",
+              "dmgPct": 446.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Two-Staged Charged Attack",
+              "dmgPct": 719.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Three-Staged Charged Attack",
+              "dmgPct": 2282.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-jumpy-bunny",
+      "type": "dodge",
+      "name": "Dodge: Jumpy Bunny",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-blade-dancers-gale",
+      "type": "dodge",
+      "name": "Dash Attack: Blade-Dancer's Gale",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75.3,
+              "dazePct": 33.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.2,
+              "dazePct": 35.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.1,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.9,
+              "dazePct": 40.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.8,
+              "dazePct": 41.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 116.7,
+              "dazePct": 43.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 123.6,
+              "dazePct": 45.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.5,
+              "dazePct": 46.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 137.4,
+              "dazePct": 48.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.3,
+              "dazePct": 49.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 151.2,
+              "dazePct": 51.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 158.1,
+              "dazePct": 53.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 165,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 171.9,
+              "dazePct": 56.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.8,
+              "dazePct": 57.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-ceremony-of-swordlight",
+      "type": "dodge",
+      "name": "Dodge Counter: Ceremony of Swordlight",
+      "description": "Press during a Perfect Dodge to activate:\nSlash and kick enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284,
+              "dazePct": 219.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 309.9,
+              "dazePct": 229.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 335.8,
+              "dazePct": 239.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 361.7,
+              "dazePct": 249.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 387.6,
+              "dazePct": 259.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 413.5,
+              "dazePct": 269.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 439.4,
+              "dazePct": 279.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 465.3,
+              "dazePct": 289.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 491.2,
+              "dazePct": 299.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 517.1,
+              "dazePct": 309.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 543,
+              "dazePct": 319.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 568.9,
+              "dazePct": 329.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 594.8,
+              "dazePct": 339.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 620.7,
+              "dazePct": 349.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 646.6,
+              "dazePct": 359.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 672.5,
+              "dazePct": 369.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-intertwined-stab",
+      "type": "assist",
+      "name": "Quick Assist: Intertwined Stab",
+      "description": "When the active character is launched, press to activate:\nSlash and kick enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 163.3,
+              "dazePct": 146.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 178.2,
+              "dazePct": 153.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 193.1,
+              "dazePct": 160.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 208,
+              "dazePct": 167,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 222.9,
+              "dazePct": 173.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 237.8,
+              "dazePct": 180.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 252.7,
+              "dazePct": 187.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 267.6,
+              "dazePct": 193.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 282.5,
+              "dazePct": 200.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 297.4,
+              "dazePct": 207.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 312.3,
+              "dazePct": 213.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 327.2,
+              "dazePct": 220.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 342.1,
+              "dazePct": 227.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 357,
+              "dazePct": 234,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.9,
+              "dazePct": 240.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 386.8,
+              "dazePct": 247.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-parry-guard",
+      "type": "assist",
+      "name": "Defensive Assist: Parry Guard",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-cross-riposte",
+      "type": "assist",
+      "name": "Assist Follow-Up: Cross Riposte",
+      "description": "Press after a Defensive Assist to activate:\nCharge forward and slash enemies in front, dealing Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 332.7,
+              "dazePct": 258.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 363,
+              "dazePct": 270.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 393.3,
+              "dazePct": 282,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 423.6,
+              "dazePct": 293.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.9,
+              "dazePct": 305.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 484.2,
+              "dazePct": 317.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.5,
+              "dazePct": 329.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 544.8,
+              "dazePct": 341,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 575.1,
+              "dazePct": 352.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 605.4,
+              "dazePct": 364.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 635.7,
+              "dazePct": 376.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 666,
+              "dazePct": 388.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.3,
+              "dazePct": 400,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 726.6,
+              "dazePct": 411.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 756.9,
+              "dazePct": 423.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 787.2,
+              "dazePct": 435.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-piercing-dawn",
+      "type": "special",
+      "name": "Special Attack: Piercing Dawn",
+      "description": "Press to activate:\nHurl the blade to strike and pass through enemies ahead, dealing Physical DMG.\nUpon activating this skill, a Perfect Dodge can be triggered.\nAfter triggering a Perfect Dodge, press to follow up with the 5th hit of a Basic Attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.4,
+              "dazePct": 56.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.1,
+              "dazePct": 58.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 73.8,
+              "dazePct": 61.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 79.5,
+              "dazePct": 63.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.2,
+              "dazePct": 66.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 90.9,
+              "dazePct": 69.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.6,
+              "dazePct": 71.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 102.3,
+              "dazePct": 74.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 108,
+              "dazePct": 76.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 113.7,
+              "dazePct": 79.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 119.4,
+              "dazePct": 82.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 125.1,
+              "dazePct": 84.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 130.8,
+              "dazePct": 87.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 136.5,
+              "dazePct": 89.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 142.2,
+              "dazePct": 92.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 147.9,
+              "dazePct": 95.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-aurora-thrust-northern-cross",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Aurora Thrust - Northern Cross",
+      "description": "With enough energy, drag the stick/joystick forward and press to activate:\nA thrust attack that goes through enemies ahead, dealing massive Physical DMG.\nActivating the skill can trigger Perfect Dodge and restores 10 Blade Etiquette.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 460,
+              "dazePct": 345.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 501.9,
+              "dazePct": 360.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 543.8,
+              "dazePct": 376.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 585.7,
+              "dazePct": 392.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 627.6,
+              "dazePct": 408,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 669.5,
+              "dazePct": 423.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 711.4,
+              "dazePct": 439.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 753.3,
+              "dazePct": 455.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 795.2,
+              "dazePct": 470.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 837.1,
+              "dazePct": 486.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 879,
+              "dazePct": 502.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 920.9,
+              "dazePct": 517.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 962.8,
+              "dazePct": 533.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1004.7,
+              "dazePct": 549.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1046.6,
+              "dazePct": 565,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1088.5,
+              "dazePct": 580.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-aurora-thrust-southern-cross",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Aurora Thrust - Southern Cross",
+      "description": "With enough energy, and without moving the stick/joystick or when dragging it backwards, press to activate:\nBack away with a slash, then thrust forward, dealing Physical DMG.\nActivating the skill can trigger Perfect Dodge and restores 10 Blade Etiquette.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 532,
+              "dazePct": 405.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 580.4,
+              "dazePct": 423.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 628.8,
+              "dazePct": 442.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 677.2,
+              "dazePct": 460.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 725.6,
+              "dazePct": 479.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 774,
+              "dazePct": 497.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 822.4,
+              "dazePct": 516.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 870.8,
+              "dazePct": 534.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 919.2,
+              "dazePct": 553.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 967.6,
+              "dazePct": 571.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1016,
+              "dazePct": 590.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1064.4,
+              "dazePct": 608.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1112.8,
+              "dazePct": 627.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1161.2,
+              "dazePct": 645.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1209.6,
+              "dazePct": 664.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1258,
+              "dazePct": 682.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-starfall-intermission",
+      "type": "chain",
+      "name": "Chain Attack: Starfall Intermission",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes powerful consecutive slashes at enemies ahead, dealing massive Physical DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 666.3,
+              "dazePct": 204.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 726.9,
+              "dazePct": 214.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 787.5,
+              "dazePct": 223.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 848.1,
+              "dazePct": 232.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 908.7,
+              "dazePct": 242.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 969.3,
+              "dazePct": 251.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1029.9,
+              "dazePct": 261.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1090.5,
+              "dazePct": 270.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1151.1,
+              "dazePct": 279.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1211.7,
+              "dazePct": 289.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1272.3,
+              "dazePct": 298.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1332.9,
+              "dazePct": 308.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1393.5,
+              "dazePct": 317.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1454.1,
+              "dazePct": 326.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1514.7,
+              "dazePct": 336.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1575.3,
+              "dazePct": 345.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-starfall-finale",
+      "type": "ultimate",
+      "name": "Ultimate: Starfall Finale",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes powerful slashes at enemies in a large area ahead, dealing massive Physical DMG.\nActivating this skill restores 200 Blade Etiquette.\nBlade Etiquette does not accumulate when hitting an enemy.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2262,
+              "dazePct": 242.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2467.7,
+              "dazePct": 253.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2673.4,
+              "dazePct": 264.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2879.1,
+              "dazePct": 275.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3084.8,
+              "dazePct": 287,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3290.5,
+              "dazePct": 298.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3496.2,
+              "dazePct": 309.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3701.9,
+              "dazePct": 320.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3907.6,
+              "dazePct": 331.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4113.3,
+              "dazePct": 342.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4319,
+              "dazePct": 353.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4524.7,
+              "dazePct": 364.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4730.4,
+              "dazePct": 375.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4936.1,
+              "dazePct": 386.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5141.8,
+              "dazePct": 398,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 5347.5,
+              "dazePct": 409.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 12.5% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 14.6% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 16.7% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 18.8% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 20.8% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 22.9% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "After any squad member inflicts a Physical Anomaly on an enemy, Alice deals additional DMG each 0.95s of its active duration, equal to 2.5% of the original Physical Anomaly DMG. If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.\nWhen Alice's attacks hit an enemy, she builds up Blade Etiquette. When she triggers an Assault through Anomaly Buildup, she gains 10 Blade Etiquette. Blade Etiquette has a maximum of 300, with each 100 being 1 bar.\nWhen the Finishing Move of a three-stage charged Basic Attack: Starshine Waltz lands, it triggers a special Assault effect: Polarized Assault, dealing 100% of the original Assault DMG, ignoring Anomaly Buildup progress. This can be combined with any Attribute Anomaly, including Physical Anomaly, to trigger Disorder.\nWhen Alice triggers Assault on an enemy, her Physical Anomaly Buildup Rate increases by 25% for 30s.",
+        "effects": [
+          {
+            "stat": "disorderDmgBonus",
+            "value": 0.18,
+            "condition": "If Disorder is triggered while the enemy is suffering a Physical Anomaly, for every 1s of remaining Physical Anomaly duration, the Disorder DMG multiplier increases by 18%, up to a max of 180%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Twin Rainbows of the Swordheart",
+    "additionalAbility": {
+      "name": "Additional Ability: Mystery Hunt",
+      "description": "When another character in your squad is an Anomaly or Support character:\nWhen any squad member triggers Disorder, Alice gains 30 Blade Etiquette.\nIf Alice's Anomaly Mastery exceeds 140, each additional point grants her 1.6 Anomaly Proficiency.\nUpon entering the battlefield, Alice gains 300 Blade Etiquette. This effect can trigger once every 180s in Investigation Zone mode."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Palmful of Cilantro",
+      "description": "When Alice triggers a Polarized Assault, she gains 25 Blade Etiquette.\nWhen she triggers Assault against an enemy, the target's DEF is reduced by 20% for 30s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Sage at the Sword's Tip",
+      "description": "When Ultimate: Starfall Finale's Finishing Move hits an enemy, it triggers Polarized Assault.\nAll squad members' Assault DMG increases by 15%. Disorder DMG against enemies suffering from Physical Anomaly increases by 15%.\nUpon entering the battlefield, Alice immediately gains 1,000 Decibels. Triggers once per 180s in Investigation Zone mode.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.15,
+          "condition": "All squad members' Assault DMG increases by 15%.",
+          "appliesTo": "all",
+          "scope": "team",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Symmetrism",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Rosemary on Her Lips",
+      "description": "Alice ignores 10% of the target's Physical RES.\nEnhanced Basic Attack: Celestial Overture accumulates 25% more Physical Anomaly Buildup.",
+      "effects": [
+        {
+          "stat": "resIgnore",
+          "value": 0.1,
+          "condition": "Alice ignores 10% of the target's Physical RES.",
+          "appliesTo": "all",
+          "element": "physical",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Passion for the Supernatural",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "A Heart of Thyme",
+      "description": "When Alice uses a third-stage charged Basic Attack: Starshine Waltz or Ultimate: Starfall Finale, she enters the Victory State for 30s. During this time, whenever any squad member lands a hit on a target, Alice will follow up with an extra attack against the target, dealing Physical DMG equal to 3,300% of her Anomaly Proficiency. This effect can trigger once every 1s and is guaranteed to CRIT. This effect can trigger up to 6 times. Gaining the Victory State again refreshes the available trigger count.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "alice",
+  "gameId": 1401,
+  "nameKo": "앨리스",
+  "nameEn": "Alice",
+  "rarity": "S",
+  "attribute": "physical",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 617,
+      "atk": 127,
+      "impact": 86,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 118,
+      "anomalyMastery": 106
+    },
+    "growth": {
+      "hp": 83.7238,
+      "atk": 7.6728,
+      "def": 6.6203
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 423,
+        "atk": 45,
+        "def": 33
+      },
+      {
+        "hp": 847,
+        "atk": 90,
+        "def": 67
+      },
+      {
+        "hp": 1270,
+        "atk": 136,
+        "def": 100
+      },
+      {
+        "hp": 1694,
+        "atk": 181,
+        "def": 134
+      },
+      {
+        "hp": 2117,
+        "atk": 226,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyMastery": 0
+      },
+      {
+        "atk": 0,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 12
+      },
+      {
+        "atk": 25,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 24
+      },
+      {
+        "atk": 50,
+        "anomalyMastery": 36
+      },
+      {
+        "atk": 75,
+        "anomalyMastery": 36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle46.png"
+}

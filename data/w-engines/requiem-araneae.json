@@ -1,0 +1,119 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by 35%, and Disorder DMG increases by 15%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 30,
+          "condition": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.35,
+          "condition": "At 3 stacks, DMG dealt by the equipper increases by 35%, and Disorder DMG increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.15,
+          "condition": "At 3 stacks, DMG dealt by the equipper increases by 35%, and Disorder DMG increases by 15%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by ? for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by ?%, and Disorder DMG increases by ?%.",
+      "effects": []
+    },
+    {
+      "overclock": 3,
+      "description": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by ? for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by ?%, and Disorder DMG increases by ?%.",
+      "effects": []
+    },
+    {
+      "overclock": 4,
+      "description": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by ? for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by ?%, and Disorder DMG increases by ?%.",
+      "effects": []
+    },
+    {
+      "overclock": 5,
+      "description": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 48 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by 56%, and Disorder DMG increases by 24%.",
+      "effects": [
+        {
+          "stat": "anomalyProficiency",
+          "value": 48,
+          "condition": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 48 for 30s, stacking up to 3 times.",
+          "stacks": {
+            "max": 3,
+            "default": 3
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "dmgBonus",
+          "value": 0.56,
+          "condition": "At 3 stacks, DMG dealt by the equipper increases by 56%, and Disorder DMG increases by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "disorderDmgBonus",
+          "value": 0.24,
+          "condition": "At 3 stacks, DMG dealt by the equipper increases by 56%, and Disorder DMG increases by 24%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "requiem-araneae",
+  "gameId": 14165,
+  "nameKo": "거미가 남긴 악장",
+  "nameEn": "Requiem Araneae",
+  "icon": "/ui/zzz/Weapon_S_1651.png",
+  "rarity": "S",
+  "specialty": "anomaly",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "energyRegenPct",
+    "value": 0.24
+  },
+  "signatureFor": "kafka"
+}

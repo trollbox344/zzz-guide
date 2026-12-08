@@ -1,0 +1,2826 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-leap",
+      "type": "basic",
+      "name": "Basic Attack: Leap",
+      "description": "Press to activate:\nPerforms up to four attacks ahead, dealing Lumiflux DMG.\nIf the Basic Attack hits the target, gains after the skill ends.\nAfter the 4th hit of the Basic Attack ends, 1 Lumiflux Buildup is applied to enemies hit.",
+      "levels": []
+    },
+    {
+      "id": "basic-attack-solo-dance",
+      "type": "basic",
+      "name": "Basic Attack: Solo Dance",
+      "description": "Hold to activate:\nPerforms a slash in an area ahead, dealing Lumiflux DMG.\nIf it hits a target, gains Floating Radiance after the skill ends.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 96.5,
+              "dazePct": 81.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.3,
+              "dazePct": 85.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.1,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 122.9,
+              "dazePct": 93,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 131.7,
+              "dazePct": 96.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 140.5,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 149.3,
+              "dazePct": 104.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 158.1,
+              "dazePct": 108.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 166.9,
+              "dazePct": 112,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 175.7,
+              "dazePct": 115.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 184.5,
+              "dazePct": 119.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 193.3,
+              "dazePct": 123.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 202.1,
+              "dazePct": 127.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 210.9,
+              "dazePct": 131,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 219.7,
+              "dazePct": 134.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 228.5,
+              "dazePct": 138.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-rainbows-end",
+      "type": "basic",
+      "name": "Basic Attack: Rainbow's End",
+      "description": "When Remielle has stored , hold to activate:\nUnleashes a powerful attack across a large area ahead, dealing Lumiflux DMG.\nGrants a large amount of Floating Radiance when the skill ends.\nIf the attack hits a target, triggers the effect after the skill ends with a X% multiplier.\nConsumes all stored Voidflare upon use.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 195,
+              "dazePct": 165,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 212.8,
+              "dazePct": 172.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 230.6,
+              "dazePct": 180,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.4,
+              "dazePct": 187.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 266.2,
+              "dazePct": 195,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284,
+              "dazePct": 202.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 301.8,
+              "dazePct": 210,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 319.6,
+              "dazePct": 217.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 337.4,
+              "dazePct": 225,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 355.2,
+              "dazePct": 232.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 373,
+              "dazePct": 240,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 390.8,
+              "dazePct": 247.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 408.6,
+              "dazePct": 255,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 426.4,
+              "dazePct": 262.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.2,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 462,
+              "dazePct": 277.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-fleeting-grace",
+      "type": "basic",
+      "name": "Basic Attack: Fleeting Grace",
+      "description": "When Remielle has stored Voidflare and is in the Luminous Reflection state, hold to activate:\nUnleashes a powerful attack across a large area ahead, dealing Lumiflux DMG.\nGrants a large amount of Floating Radiance when the skill ends.\nIf the attack hits a target, triggers the Luminize effect after the skill ends with a X% multiplier.\nConsumes all stored Voidflare upon use.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 597.2,
+              "dazePct": 388.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 651.5,
+              "dazePct": 406.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 705.8,
+              "dazePct": 424.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 760.1,
+              "dazePct": 441.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 814.4,
+              "dazePct": 459.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 868.7,
+              "dazePct": 477.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 923,
+              "dazePct": 494.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 977.3,
+              "dazePct": 512.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1031.6,
+              "dazePct": 530.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1085.9,
+              "dazePct": 548,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1140.2,
+              "dazePct": 565.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1194.5,
+              "dazePct": 583.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1248.8,
+              "dazePct": 601.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1303.1,
+              "dazePct": 618.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1357.4,
+              "dazePct": 636.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1411.7,
+              "dazePct": 654.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-retreating-light",
+      "type": "dodge",
+      "name": "Dodge: Retreating Light",
+      "description": "Press to activate:\nA quick dash dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-keen-light",
+      "type": "dodge",
+      "name": "Dash Attack: Keen Light",
+      "description": "Press during a dodge to activate:\nLaunches a quick attack ahead, dealing Lumiflux DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 39,
+              "dazePct": 33,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 42.6,
+              "dazePct": 34.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 46.2,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49.8,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.4,
+              "dazePct": 39,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57,
+              "dazePct": 40.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 60.6,
+              "dazePct": 42,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.2,
+              "dazePct": 43.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 67.8,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.4,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.6,
+              "dazePct": 49.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.2,
+              "dazePct": 51,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 85.8,
+              "dazePct": 52.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 89.4,
+              "dazePct": 54,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 93,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-mirrored-shadow",
+      "type": "dodge",
+      "name": "Dodge Counter: Mirrored Shadow",
+      "description": "Press during a Perfect Dodge to activate:\nUnleashes a powerful slash at the target, dealing Lumiflux DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 214.5,
+              "dazePct": 165,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234,
+              "dazePct": 172.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 253.5,
+              "dazePct": 180,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 273,
+              "dazePct": 187.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 292.5,
+              "dazePct": 195,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 312,
+              "dazePct": 202.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 331.5,
+              "dazePct": 210,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 351,
+              "dazePct": 217.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.5,
+              "dazePct": 225,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 390,
+              "dazePct": 232.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 409.5,
+              "dazePct": 240,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 429,
+              "dazePct": 247.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 448.5,
+              "dazePct": 255,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 468,
+              "dazePct": 262.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 487.5,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 507,
+              "dazePct": 277.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-featherglow-rebirth",
+      "type": "assist",
+      "name": "Quick Assist: Featherglow Rebirth",
+      "description": "When the active character is launched, press to activate:\nUnleashes a slash at the target, dealing Lumiflux DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 32.5,
+              "dazePct": 27.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 35.5,
+              "dazePct": 28.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 38.5,
+              "dazePct": 30.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 41.5,
+              "dazePct": 31.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 44.5,
+              "dazePct": 32.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 47.5,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50.5,
+              "dazePct": 35.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 53.5,
+              "dazePct": 36.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 56.5,
+              "dazePct": 37.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.5,
+              "dazePct": 39.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62.5,
+              "dazePct": 40.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 65.5,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.5,
+              "dazePct": 43.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.5,
+              "dazePct": 44.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74.5,
+              "dazePct": 45.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.5,
+              "dazePct": 47,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-fleeting-light",
+      "type": "assist",
+      "name": "Defensive Assist: Fleeting Light",
+      "description": "When the on-field character is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-awakening-glimmer",
+      "type": "assist",
+      "name": "Assist Follow-Up: Awakening Glimmer",
+      "description": "Press after a Defensive Assist to activate:\nUnleashes a series of slashes against the target, dealing Lumiflux DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 381.1,
+              "dazePct": 277.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 415.8,
+              "dazePct": 290.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 450.5,
+              "dazePct": 303,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 485.2,
+              "dazePct": 315.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 519.9,
+              "dazePct": 328.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 554.6,
+              "dazePct": 341.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 589.3,
+              "dazePct": 353.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 624,
+              "dazePct": 366.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 658.7,
+              "dazePct": 379.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 693.4,
+              "dazePct": 391.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 728.1,
+              "dazePct": 404.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 762.8,
+              "dazePct": 417.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 797.5,
+              "dazePct": 430,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 832.2,
+              "dazePct": 442.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866.9,
+              "dazePct": 455.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 901.6,
+              "dazePct": 468.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assist-flower-feather-dance",
+      "type": "assist",
+      "name": "Assist: Flower & Feather Dance",
+      "description": "Enters the battlefield and unleashes an attack in a large area, dealing Lumiflux DMG.\nConsumes 40 upon activation. With 90 or fewer Floating Radiance remaining upon activation, this Assist: Flower & Feather Dance does not consume Floating Radiance. Remielle also enters the Luminous Reflection state, and the next Basic Attack: Rainbow's End is upgraded to Basic Attack: Fleeting Grace.\nWhen this skill hits a Stunned enemy, their Stun duration is extended by 3s. Each enemy can be affected by this effect only once per Stun window. This Stun duration increase cannot stack with other effects of the same type.\nIf this skill lands a hit, the effect can be triggered after the skill ends with a multiplier of X%.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 453.5,
+              "dazePct": 295.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 494.8,
+              "dazePct": 308.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 536.1,
+              "dazePct": 322.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 577.4,
+              "dazePct": 335.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 618.7,
+              "dazePct": 349.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 660,
+              "dazePct": 362.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 701.3,
+              "dazePct": 376.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 742.6,
+              "dazePct": 389.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 783.9,
+              "dazePct": 403.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 825.2,
+              "dazePct": 416.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 866.5,
+              "dazePct": 430.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 907.8,
+              "dazePct": 443.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 949.1,
+              "dazePct": 457.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 990.4,
+              "dazePct": 470.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1031.7,
+              "dazePct": 484.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1073,
+              "dazePct": 497.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-sliver-of-light",
+      "type": "special",
+      "name": "Special Attack: Sliver of Light",
+      "description": "Press to activate:\nLaunches a ranged attack ahead, dealing Lumiflux DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 49.9,
+              "dazePct": 42.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.5,
+              "dazePct": 44.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.1,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.7,
+              "dazePct": 48.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 68.3,
+              "dazePct": 50.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 72.9,
+              "dazePct": 52.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 77.5,
+              "dazePct": 54.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 82.1,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.7,
+              "dazePct": 58.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 91.3,
+              "dazePct": 60.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 95.9,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 100.5,
+              "dazePct": 64.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 105.1,
+              "dazePct": 66.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.7,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 114.3,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 118.9,
+              "dazePct": 72.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-ode-to-dawn",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Ode to Dawn",
+      "description": "Upon entering the battlefield, if Remielle has less than 60 Energy, her Energy is recovered to 60. In Investigation Zone Mode, this effect can trigger once every 180s.\nWith enough Energy, press to activate:\nUnleashes a powerful attack across a large area ahead, dealing Lumiflux DMG.\nAfter the skill ends, apply 2 Lumiflux Buildup to all enemies hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 721.5,
+              "dazePct": 283.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 787.1,
+              "dazePct": 296.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 852.7,
+              "dazePct": 309.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 918.3,
+              "dazePct": 322,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 983.9,
+              "dazePct": 334.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1049.5,
+              "dazePct": 347.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1115.1,
+              "dazePct": 360.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1180.7,
+              "dazePct": 373.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1246.3,
+              "dazePct": 386.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1311.9,
+              "dazePct": 399.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1377.5,
+              "dazePct": 412.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1443.1,
+              "dazePct": 425.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1508.7,
+              "dazePct": 438.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1574.3,
+              "dazePct": 451,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1639.9,
+              "dazePct": 463.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1705.5,
+              "dazePct": 476.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-ode-to-dawn-radiant-turn",
+      "type": "special",
+      "name": "Special Attack: Ode to Dawn - Radiant Turn",
+      "description": "When Remielle is in combat and her Floating Radiance reaches its maximum of 120, hold after a Special Attack or EX Special Attack to enter Stance Shift. Switching characters while in Stance Shift causes Remielle to enter the Phase Flow state:\nWhile in the Phase Flow state, Remielle acts autonomously to assist in combat. In this state, Floating Radiance is consumed over time, and some of her attacks apply Lumiflux Buildup to the target. When Floating Radiance is fully depleted or upon leaving combat, Remielle exits the Phase Flow state. Before exiting the Phase Flow state, Remielle cannot be actively switched in except via a Chain Attack.\nIf Remielle triggers 3 reactions in one Phase Flow state, or has at least 1 stored when Floating Radiance is fully depleted, Assist: Flower & Feather Dance becomes available, and her normal switch-in is unlocked. Assist: Flower & Feather Dance is automatically used on Remielle's next normal switch-in.\nUpon entering the Phase Flow state, Remielle increases all squad members's DMG by X% for 60s. Repeated triggers reset the duration.\nWhen Remielle's Floating Radiance has reached its maximum of 120 and her Special Attack or EX Special Attack hits a Stunned enemy, she can also enter the Phase Flow state by switching characters during the Special Attack or EX Special Attack.\nIf no character is switched in after entering Stance Shift, Remielle uses a downward attack to return to the ground instead.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 164.7,
+              "dazePct": 69.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 179.7,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 194.7,
+              "dazePct": 76.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 209.7,
+              "dazePct": 79.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 224.7,
+              "dazePct": 82.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 239.7,
+              "dazePct": 85.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 254.7,
+              "dazePct": 88.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 269.7,
+              "dazePct": 92.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 284.7,
+              "dazePct": 95.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 299.7,
+              "dazePct": 98.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 314.7,
+              "dazePct": 101.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 329.7,
+              "dazePct": 104.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 344.7,
+              "dazePct": 108.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 359.7,
+              "dazePct": 111.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 374.7,
+              "dazePct": 114.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 389.7,
+              "dazePct": 117.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-interwoven-dance-steps",
+      "type": "chain",
+      "name": "Chain Attack: Interwoven Dance Steps",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nLaunches multiple attacks ahead in a large area, dealing Lumiflux DMG.\nEnters the Luminous Reflection state upon activation. The next Basic Attack: Rainbow's End is upgraded to Basic Attack: Fleeting Grace.\nAfter the skill ends, apply 2 Lumiflux Buildup to enemies hit.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 785.2,
+              "dazePct": 225.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 856.6,
+              "dazePct": 235.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 928,
+              "dazePct": 246.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 999.4,
+              "dazePct": 256.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1070.8,
+              "dazePct": 266.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1142.2,
+              "dazePct": 277,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1213.6,
+              "dazePct": 287.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1285,
+              "dazePct": 297.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1356.4,
+              "dazePct": 307.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1427.8,
+              "dazePct": 318.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1499.2,
+              "dazePct": 328.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1570.6,
+              "dazePct": 338.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1642,
+              "dazePct": 349.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1713.4,
+              "dazePct": 359.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1784.8,
+              "dazePct": 369.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1856.2,
+              "dazePct": 380,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-dazzling-curtain-call",
+      "type": "ultimate",
+      "name": "Ultimate: Dazzling Curtain Call",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nLaunches an attack across a large area in front, dealing Lumiflux DMG.\nIf the skill hits, the Luminize effect can be triggered after the skill ends with a multiplier of X%.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2009.7,
+              "dazePct": 260.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2192.4,
+              "dazePct": 272.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2375.1,
+              "dazePct": 284.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2557.8,
+              "dazePct": 296.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2740.5,
+              "dazePct": 308,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2923.2,
+              "dazePct": 319.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3105.9,
+              "dazePct": 331.8,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3288.6,
+              "dazePct": 343.7,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3471.3,
+              "dazePct": 355.6,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3654,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3836.7,
+              "dazePct": 379.4,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4019.4,
+              "dazePct": 391.3,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4202.1,
+              "dazePct": 403.2,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4384.8,
+              "dazePct": 415.1,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4567.5,
+              "dazePct": 427,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4750.2,
+              "dazePct": 438.9,
+              "scaling": "atk",
+              "element": "lumiflux"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.1% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.12% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.14% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.15% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.16% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.18% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "Remielle's Refringe Coefficient is equal to 0.02% of her Anomaly Proficiency. If there are 3 Anomaly characters in the squad, her Refringe Coefficient increases by an additional 10%.\nWhen Remielle triggers a reaction through a teammate, she generates Voidflare based on the enhanced of the current Attribute Anomaly after it has been Refringed. Up to the 3 most recently generated Voidflares can be stored.\nIf Assist: Flower & Feather Dance, Ultimate: Dazzling Curtain Call, Basic Attack: Rainbow's End, or Basic Attack: Fleeting Grace hits a target, Luminize is triggered after the skill ends：\nBased on the Anomaly Effect Strength of all stored Voidflares, deals Attribute Anomaly DMG to the enemy using the corresponding skill's DMG multiplier. This multiplier is further increased by 0.2% of Remielle's Anomaly Proficiency.\nAll stored Voidflares are cleared when Remielle enters the state or after using Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Temporal Patterns = Stilled Colors",
+    "additionalAbility": {
+      "name": "Additional Ability: Invitation to Bloom",
+      "description": "When another character in your squad is an Anomaly character or shares the same faction:\nWhen there are 1/2/3 Anomaly characters in the squad, upon entering the battlefield, all squad members gain an ATK increase equal to 6%/12%/40% of Remielle's initial ATK, up to a maximum increase of 1,600 ATK. Remielle's Daze dealt while in the state increases by 6%/12%/35%.\nWhen applying Lumiflux Buildup to an enemy, Remielle also applies the Prismatic effect: All squad members' attacks against enemies with the Prismatic effect have 15% increased Anomaly Buildup Rate. Prismatic is removed when the enemy no longer has Lumiflux Buildup. After Prismatic is removed, the Anomaly Buildup Rate increase persists for an additional 8s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Naive Oath",
+      "description": "Upon entering the battlefield, Remielle gains 3 special Voidflares. In Investigation Zone mode, this effect can trigger once every 180s.\nWhen Remielle triggers Luminize to deal DMG, she ignores 50% of the target's All-Attribute RES.\nWhen using Assist: Flower & Feather Dance, she gains 200 Decibels. This effect can trigger once every 18s.\nWhile Remielle is in the Phase Flow state, other squad members' Attribute Anomaly DMG increases by 10%.",
+      "effects": [
+        {
+          "stat": "anomalyDmgBonus",
+          "value": 0.1,
+          "condition": "While Remielle is in the Phase Flow state, other squad members' Attribute Anomaly DMG increases by 10%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Fall Into the Noise",
+      "description": "Remielle's Refringe Coefficient increases by 20%.\nWhen an Anomaly character in the squad deals Anomaly DMG to an enemy affected by Prismatic, the attack ignores 15% of the target's DEF. This effect persists for an additional 8s after Prismatic ends.\nWhile Remielle is in the Phase Flow state, the frequency at which she automatically attacks to apply Lumiflux Buildup to enemies increases.",
+      "effects": [
+        {
+          "stat": "defReduction",
+          "value": 0.15,
+          "condition": "When an Anomaly character in the squad deals Anomaly DMG to an enemy affected by Prismatic, the attack ignores 15% of the target's DEF.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "The Garden of Diverging Time",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "The Long Goodbye",
+      "description": "When Remielle triggers Luminize, the DMG multiplier is increased by an additional 12%.\nAfter entering the battlefield and gaining 3 special Voidflares, if all Voidflares are consumed, she immediately gains the maximum number of special Voidflares again. This effect to regain special Voidflares is removed after being triggered once or when Remielle enters the Phase Flow state.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "To Drink Forgetfulness",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Lone Feather's Endless Flight",
+      "description": "When Remielle uses Basic Attack: Rainbow's End or Basic Attack: Fleeting Grace, Luminize is triggered 2 times.\nIf the 4th hit of her Basic Attack lands against a target, Remielle gains 3 special Voidflares after the skill ends. Special Voidflares gained this way deal DMG equal to 25% of the special Voidflares gained upon entering the battlefield.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "remielle",
+  "gameId": 1581,
+  "nameKo": "레미엘",
+  "nameEn": "Remielle",
+  "rarity": "S",
+  "attribute": "lumiflux",
+  "specialty": "anomaly",
+  "stats": {
+    "base": {
+      "hp": 602,
+      "atk": 124,
+      "impact": 83,
+      "def": 48,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 116,
+      "anomalyMastery": 115
+    },
+    "growth": {
+      "hp": 81.6391,
+      "atk": 6.8214,
+      "def": 6.5524
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 413,
+        "atk": 44,
+        "def": 33
+      },
+      {
+        "hp": 826,
+        "atk": 89,
+        "def": 66
+      },
+      {
+        "hp": 1239,
+        "atk": 133,
+        "def": 99
+      },
+      {
+        "hp": 1651,
+        "atk": 177,
+        "def": 133
+      },
+      {
+        "hp": 2064,
+        "atk": 222,
+        "def": 166
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "anomalyProficiency": 0
+      },
+      {
+        "atk": 0,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 18
+      },
+      {
+        "atk": 25,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 36
+      },
+      {
+        "atk": 50,
+        "anomalyProficiency": 54
+      },
+      {
+        "atk": 75,
+        "anomalyProficiency": 54
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle67.png"
+}

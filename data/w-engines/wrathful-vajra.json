@@ -1,0 +1,170 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "CRIT Rate increases by 20%. When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 9%, stacking up to 2 times and lasting 20s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.09,
+          "condition": "When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 9%, stacking up to 2 times and lasting 20s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "CRIT Rate increases by 23%. When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 10.35%, stacking up to 2 times and lasting 20s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.23,
+          "condition": "CRIT Rate increases by 23%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.1035,
+          "condition": "When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 10.35%, stacking up to 2 times and lasting 20s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "CRIT Rate increases by 26%. When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 11.7%, stacking up to 2 times and lasting 20s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "CRIT Rate increases by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.11699999999999999,
+          "condition": "When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 11.7%, stacking up to 2 times and lasting 20s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "CRIT Rate increases by 29%. When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 13.05%, stacking up to 2 times and lasting 20s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.29,
+          "condition": "CRIT Rate increases by 29%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.1305,
+          "condition": "When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 13.05%, stacking up to 2 times and lasting 20s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "CRIT Rate increases by 32%. When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 14.4%, stacking up to 2 times and lasting 20s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "CRIT Rate increases by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "sheerDmgBonus",
+          "value": 0.14400000000000002,
+          "condition": "When the equipper launches an EX Special Attack, their Fire Sheer DMG increases by 14.4%, stacking up to 2 times and lasting 20s.",
+          "stacks": {
+            "max": 2,
+            "default": 2
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "wrathful-vajra",
+  "gameId": 14147,
+  "nameKo": "성난 눈의 금강",
+  "nameEn": "Wrathful Vajra",
+  "rarity": "S",
+  "specialty": "rupture",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "hpPct",
+    "value": 0.12
+  },
+  "signatureFor": "banyue",
+  "icon": "/ui/zzz/Weapon_S_1471.png"
+}

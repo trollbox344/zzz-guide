@@ -1,0 +1,200 @@
+{
+  "passive": [
+    {
+      "overclock": 1,
+      "description": "The equipper's CRIT Rate increases by 20%. When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.2,
+          "condition": "The equipper's CRIT Rate increases by 20%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.1,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.15,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 2,
+      "description": "The equipper's CRIT Rate increases by 23%. When the equipper's Basic Attack hits an enemy, their ATK increases by 11.5%, and their DMG ignores 17.3% of the target's Wind RES for 16s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.23,
+          "condition": "The equipper's CRIT Rate increases by 23%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.115,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 11.5%, and their DMG ignores 17.3% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.17300000000000001,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 11.5%, and their DMG ignores 17.3% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 3,
+      "description": "The equipper's CRIT Rate increases by 26%. When the equipper's Basic Attack hits an enemy, their ATK increases by 13%, and their DMG ignores 19.5% of the target's Wind RES for 16s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.26,
+          "condition": "The equipper's CRIT Rate increases by 26%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.13,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 13%, and their DMG ignores 19.5% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.195,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 13%, and their DMG ignores 19.5% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 4,
+      "description": "The equipper's CRIT Rate increases by 29%. When the equipper's Basic Attack hits an enemy, their ATK increases by 14.5%, and their DMG ignores 21.8% of the target's Wind RES for 16s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.29,
+          "condition": "The equipper's CRIT Rate increases by 29%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.145,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 14.5%, and their DMG ignores 21.8% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.218,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 14.5%, and their DMG ignores 21.8% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "overclock": 5,
+      "description": "The equipper's CRIT Rate increases by 32%. When the equipper's Basic Attack hits an enemy, their ATK increases by 16%, and their DMG ignores 24% of the target's Wind RES for 16s.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.32,
+          "condition": "The equipper's CRIT Rate increases by 32%.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": false,
+          "auto": true
+        },
+        {
+          "stat": "atkPct",
+          "value": 0.16,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 16%, and their DMG ignores 24% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        },
+        {
+          "stat": "resIgnore",
+          "value": 0.24,
+          "condition": "When the equipper's Basic Attack hits an enemy, their ATK increases by 16%, and their DMG ignores 24% of the target's Wind RES for 16s.",
+          "appliesTo": "all",
+          "element": "wind",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "incarcerating-grip",
+  "gameId": 14163,
+  "nameKo": "금단의 감옥",
+  "nameEn": "Incarcerating Grip",
+  "rarity": "S",
+  "specialty": "attack",
+  "mainStat": {
+    "stat": "atk",
+    "value": 48
+  },
+  "subStat": {
+    "stat": "critRate",
+    "value": 0.096
+  },
+  "signatureFor": "severian",
+  "icon": "/ui/zzz/Weapon_S_1631.png"
+}

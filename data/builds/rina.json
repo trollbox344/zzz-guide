@@ -1,0 +1,79 @@
+{
+  "role": "",
+  "rank": 1,
+  "wEngines": [],
+  "teams": [
+    {
+      "members": [
+        "claret",
+        "roxy",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 1.25% · 평균 점수 29175 / 위험 강습 사용률 7.2% · 평균 점수 35462"
+    },
+    {
+      "members": [
+        "claret",
+        "norma",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 0.48% · 평균 점수 28705 / 위험 강습 사용률 6.88% · 평균 점수 36135"
+    },
+    {
+      "members": [
+        "sigrid",
+        "norma",
+        "rina"
+      ],
+      "note": "시유 방어전 사용률 0.4% · 평균 점수 35014"
+    },
+    {
+      "members": [
+        "claret",
+        "koleda",
+        "rina"
+      ],
+      "note": "위험 강습 사용률 7.16% · 평균 점수 29845"
+    }
+  ],
+  "meta": {
+    "source": [
+      "https://www.prydwen.gg/zenless/characters/rina"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "agentId": "rina",
+  "discSets": [
+    {
+      "fourPc": "moonlight-lullaby",
+      "twoPc": [
+        "puffer-electro"
+      ],
+      "rank": 1,
+      "note": ""
+    }
+  ],
+  "mainStats": {
+    "slot4": [
+      "atkPct",
+      "anomalyProficiency",
+      "critRate"
+    ],
+    "slot5": [
+      "penRatio"
+    ],
+    "slot6": [
+      "energyRegenPct"
+    ]
+  },
+  "subStatPriority": [
+    "anomalyProficiency",
+    "critRate",
+    "atkPct",
+    "critDmg",
+    "penFlat",
+    "atkFlat"
+  ]
+}

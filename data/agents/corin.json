@@ -1,0 +1,2975 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-wipeout",
+      "type": "basic",
+      "name": "Basic Attack: Wipeout",
+      "description": "Press to activate:\nUnleashes up to 5 slashes, dealing Physical DMG.\nRepeatedly press or hold the button during the 3rd and 5th hits to extend the chainsaw slash attack.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 82,
+              "dazePct": 41,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 76.6,
+              "dazePct": 70.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 179.2,
+              "dazePct": 123.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 233.4,
+              "dazePct": 186.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 421.2,
+              "dazePct": 342,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 89.5,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 83.6,
+              "dazePct": 73.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 195.5,
+              "dazePct": 129.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 254.7,
+              "dazePct": 194.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 459.5,
+              "dazePct": 357.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 97,
+              "dazePct": 44.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 90.6,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 211.8,
+              "dazePct": 135.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 276,
+              "dazePct": 203.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 497.8,
+              "dazePct": 373.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 104.5,
+              "dazePct": 46.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 97.6,
+              "dazePct": 79.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 228.1,
+              "dazePct": 140.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 297.3,
+              "dazePct": 211.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 536.1,
+              "dazePct": 388.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 112,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 104.6,
+              "dazePct": 83,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 244.4,
+              "dazePct": 146.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 318.6,
+              "dazePct": 220.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 574.4,
+              "dazePct": 404.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 119.5,
+              "dazePct": 50.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 111.6,
+              "dazePct": 86.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 260.7,
+              "dazePct": 152.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 339.9,
+              "dazePct": 228.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 612.7,
+              "dazePct": 420,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 127,
+              "dazePct": 52.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 118.6,
+              "dazePct": 89.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 277,
+              "dazePct": 158,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 361.2,
+              "dazePct": 237.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 651,
+              "dazePct": 435.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 134.5,
+              "dazePct": 54.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 125.6,
+              "dazePct": 92.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 293.3,
+              "dazePct": 163.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 382.5,
+              "dazePct": 245.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 689.3,
+              "dazePct": 451.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 142,
+              "dazePct": 56.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 132.6,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 309.6,
+              "dazePct": 169.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 403.8,
+              "dazePct": 254.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 727.6,
+              "dazePct": 466.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 149.5,
+              "dazePct": 58.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 139.6,
+              "dazePct": 99,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 325.9,
+              "dazePct": 175.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 425.1,
+              "dazePct": 262.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 765.9,
+              "dazePct": 482.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 157,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 146.6,
+              "dazePct": 102.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 342.2,
+              "dazePct": 180.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 446.4,
+              "dazePct": 271.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 804.2,
+              "dazePct": 498,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 164.5,
+              "dazePct": 61.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 153.6,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 358.5,
+              "dazePct": 186.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 467.7,
+              "dazePct": 279.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 842.5,
+              "dazePct": 513.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 172,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 160.6,
+              "dazePct": 108.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 374.8,
+              "dazePct": 192.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 489,
+              "dazePct": 288.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 880.8,
+              "dazePct": 529.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 179.5,
+              "dazePct": 65.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 167.6,
+              "dazePct": 111.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 391.1,
+              "dazePct": 197.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 510.3,
+              "dazePct": 296.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 919.1,
+              "dazePct": 544.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 187,
+              "dazePct": 67.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 174.6,
+              "dazePct": 115,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 407.4,
+              "dazePct": 203.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 531.6,
+              "dazePct": 305.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 957.4,
+              "dazePct": 560.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit",
+              "dmgPct": 194.5,
+              "dazePct": 69.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "2nd-Hit",
+              "dmgPct": 181.6,
+              "dazePct": 118.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "3rd-Hit",
+              "dmgPct": 423.7,
+              "dazePct": 209.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "4th-Hit",
+              "dmgPct": 552.9,
+              "dazePct": 313.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "5th-Hit",
+              "dmgPct": 995.7,
+              "dazePct": 576,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-shoo",
+      "type": "dodge",
+      "name": "Dodge: Shoo!",
+      "description": "Press to dodge:\nA rapid dodge.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-oopsy-daisy",
+      "type": "dodge",
+      "name": "Dash Attack: Oopsy-Daisy!",
+      "description": "Press during a dodge to activate:\nSlashes enemies in front, dealing Physical DMG.\nRepeatedly press or hold to enter Crouching Shot to extend the attack duration.\nRepeatedly press or hold the button to extend the chainsaw attack's duration.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 96.7,
+              "dazePct": 48.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 105.5,
+              "dazePct": 50.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 114.3,
+              "dazePct": 52.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 123.1,
+              "dazePct": 55,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 131.9,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 140.7,
+              "dazePct": 59.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 149.5,
+              "dazePct": 61.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 158.3,
+              "dazePct": 63.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 167.1,
+              "dazePct": 66,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 175.9,
+              "dazePct": 68.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 184.7,
+              "dazePct": 70.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 193.5,
+              "dazePct": 72.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 202.3,
+              "dazePct": 74.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 211.1,
+              "dazePct": 77,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 219.9,
+              "dazePct": 79.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Maximum",
+              "dmgPct": 228.7,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-nope",
+      "type": "dodge",
+      "name": "Dodge Counter: Nope!",
+      "description": "Press during a Perfect Dodge to activate:\nSlashes enemies in front, before detonating her chainsaw, dealing Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 271.2,
+              "dazePct": 131.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 296,
+              "dazePct": 137.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 320.8,
+              "dazePct": 143.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 345.6,
+              "dazePct": 149.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 370.4,
+              "dazePct": 155.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 395.2,
+              "dazePct": 161.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 420,
+              "dazePct": 167.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 444.8,
+              "dazePct": 173.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.6,
+              "dazePct": 179.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 494.4,
+              "dazePct": 185.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 519.2,
+              "dazePct": 191.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 544,
+              "dazePct": 197.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 568.8,
+              "dazePct": 203.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 593.6,
+              "dazePct": 209.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 618.4,
+              "dazePct": 215.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 643.2,
+              "dazePct": 221.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-emergency-measures",
+      "type": "assist",
+      "name": "Quick Assist: Emergency Measures",
+      "description": "When the on-field character is launched, press to activate:\nSlashes enemies in front before detonating her chainsaw, dealing Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215,
+              "dazePct": 215,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 234.6,
+              "dazePct": 224.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 254.2,
+              "dazePct": 234.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 273.8,
+              "dazePct": 244.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 293.4,
+              "dazePct": 254.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 313,
+              "dazePct": 264,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 332.6,
+              "dazePct": 273.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 352.2,
+              "dazePct": 283.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 371.8,
+              "dazePct": 293.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 391.4,
+              "dazePct": 303.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 411,
+              "dazePct": 313,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 430.6,
+              "dazePct": 322.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 450.2,
+              "dazePct": 332.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 469.8,
+              "dazePct": 342.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 489.4,
+              "dazePct": 352.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 509,
+              "dazePct": 362,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-p-please-allow-me",
+      "type": "assist",
+      "name": "Defensive Assist: P—Please Allow Me!",
+      "description": "When the character on-field is about to be attacked, press to activate:\nParries the enemy's attack, dealing massive Daze.\nThis skill excels at parrying enemy attacks and reduces the consumption of Assist Points when the character is under intense attacks.\nCharacter is invulnerable while using this skill.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-quick-sweep",
+      "type": "assist",
+      "name": "Assist Follow-Up: Quick Sweep",
+      "description": "Press after a Defensive Assist to activate:\nUnleash a series of slashes against enemies in front followed by an explosive chainsaw, dealing Physical DMG.\nRepeatedly press or hold to extend the chainsaw slash attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 547.5,
+              "dazePct": 488.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 597.3,
+              "dazePct": 510.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 647.1,
+              "dazePct": 533.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 696.9,
+              "dazePct": 555.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 746.7,
+              "dazePct": 577.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 796.5,
+              "dazePct": 600.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 846.3,
+              "dazePct": 622.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 896.1,
+              "dazePct": 644.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 945.9,
+              "dazePct": 667,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 995.7,
+              "dazePct": 689.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1045.5,
+              "dazePct": 711.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1095.3,
+              "dazePct": 733.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1145.1,
+              "dazePct": 756.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1194.9,
+              "dazePct": 778.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1244.7,
+              "dazePct": 800.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1294.5,
+              "dazePct": 823.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-clean-sweep",
+      "type": "special",
+      "name": "Special Attack: Clean Sweep",
+      "description": "Press to activate:\nUnleashes a series of slashes upon enemies in front, before detonating the chainsaw, dealing Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack.\nAnti-Interrupt level is increased while using this skill, and DMG taken is reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 66.7,
+              "dazePct": 66.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 37.5,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 25,
+              "dazePct": 25,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 72.8,
+              "dazePct": 69.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 41,
+              "dazePct": 39.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 27.3,
+              "dazePct": 26.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 78.9,
+              "dazePct": 72.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 44.5,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 29.6,
+              "dazePct": 27.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 85,
+              "dazePct": 76,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 48,
+              "dazePct": 42.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 31.9,
+              "dazePct": 28.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 91.1,
+              "dazePct": 79.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 51.5,
+              "dazePct": 44.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 34.2,
+              "dazePct": 29.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 97.2,
+              "dazePct": 82.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 55,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 36.5,
+              "dazePct": 31,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 103.3,
+              "dazePct": 85.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 58.5,
+              "dazePct": 48.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 38.8,
+              "dazePct": 32.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 109.4,
+              "dazePct": 88.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 62,
+              "dazePct": 50.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 41.1,
+              "dazePct": 33.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 115.5,
+              "dazePct": 91.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 65.5,
+              "dazePct": 51.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 43.4,
+              "dazePct": 34.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 121.6,
+              "dazePct": 94.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 69,
+              "dazePct": 53.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 45.7,
+              "dazePct": 35.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 127.7,
+              "dazePct": 97.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 72.5,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 48,
+              "dazePct": 37,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 133.8,
+              "dazePct": 100.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 76,
+              "dazePct": 57.3,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 50.3,
+              "dazePct": 38.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 139.9,
+              "dazePct": 103.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 79.5,
+              "dazePct": 59.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 52.6,
+              "dazePct": 39.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 146,
+              "dazePct": 107,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 83,
+              "dazePct": 60.9,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 54.9,
+              "dazePct": 40.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 152.1,
+              "dazePct": 110.1,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 86.5,
+              "dazePct": 62.7,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 57.2,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 158.2,
+              "dazePct": 113.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 90,
+              "dazePct": 64.5,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 59.5,
+              "dazePct": 43,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-skirt-alert",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Skirt Alert",
+      "description": "With enough Energy, press to activate:\nUnleashes a series of slashes upon enemies in front, before detonating the chainsaw, dealing massive Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack at the cost of Energy if the attack connects.\nCharacter is invulnerable during the spinning slash.\nAnti-Interrupt level is increased during the extended slash, and DMG taken is reduced by 40%.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 345.1,
+              "dazePct": 206.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1035.2,
+              "dazePct": 619,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 345.1,
+              "dazePct": 206.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 376.5,
+              "dazePct": 215.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1129.4,
+              "dazePct": 647.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 376.5,
+              "dazePct": 215.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 407.9,
+              "dazePct": 225.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1223.6,
+              "dazePct": 675.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 407.9,
+              "dazePct": 225.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 439.3,
+              "dazePct": 234.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1317.8,
+              "dazePct": 703.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 439.3,
+              "dazePct": 234.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 470.7,
+              "dazePct": 244,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1412,
+              "dazePct": 731.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 470.7,
+              "dazePct": 244,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 502.1,
+              "dazePct": 253.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1506.2,
+              "dazePct": 760,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 502.1,
+              "dazePct": 253.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 533.5,
+              "dazePct": 262.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1600.4,
+              "dazePct": 788.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 533.5,
+              "dazePct": 262.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 564.9,
+              "dazePct": 272.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1694.6,
+              "dazePct": 816.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 564.9,
+              "dazePct": 272.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 596.3,
+              "dazePct": 281.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1788.8,
+              "dazePct": 844.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 596.3,
+              "dazePct": 281.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 627.7,
+              "dazePct": 291,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1883,
+              "dazePct": 872.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 627.7,
+              "dazePct": 291,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 659.1,
+              "dazePct": 300.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 1977.2,
+              "dazePct": 901,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 659.1,
+              "dazePct": 300.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 690.5,
+              "dazePct": 309.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 2071.4,
+              "dazePct": 929.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 690.5,
+              "dazePct": 309.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 721.9,
+              "dazePct": 319.2,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 2165.6,
+              "dazePct": 957.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 721.9,
+              "dazePct": 319.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 753.3,
+              "dazePct": 328.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 2259.8,
+              "dazePct": 985.6,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 753.3,
+              "dazePct": 328.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 784.7,
+              "dazePct": 338,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 2354,
+              "dazePct": 1013.8,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 784.7,
+              "dazePct": 338,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Spinning Slash",
+              "dmgPct": 816.1,
+              "dazePct": 347.4,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Extended Slash Maximum",
+              "dmgPct": 2448.2,
+              "dazePct": 1042,
+              "scaling": "atk",
+              "element": "physical"
+            },
+            {
+              "label": "Explosion",
+              "dmgPct": 816.1,
+              "dazePct": 347.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-sorry",
+      "type": "chain",
+      "name": "Chain Attack: Sorry...",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful slash at enemies in a small area, dealing massive Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 687.3,
+              "dazePct": 288.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 749.8,
+              "dazePct": 301.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 812.3,
+              "dazePct": 314.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 874.8,
+              "dazePct": 327.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 937.3,
+              "dazePct": 341.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 999.8,
+              "dazePct": 354.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1062.3,
+              "dazePct": 367.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1124.8,
+              "dazePct": 380.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1187.3,
+              "dazePct": 393.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1249.8,
+              "dazePct": 407.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1312.3,
+              "dazePct": 420.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1374.8,
+              "dazePct": 433.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1437.3,
+              "dazePct": 446.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1499.8,
+              "dazePct": 459.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1562.3,
+              "dazePct": 473.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 1624.8,
+              "dazePct": 486.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-very-very-sorry",
+      "type": "ultimate",
+      "name": "Ultimate: Very, Very Sorry!",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful slash at enemies in a small area, dealing massive Physical DMG.\nRepeatedly press or hold the button to extend the chainsaw slash attack.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2028.8,
+              "dazePct": 406.7,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2213.3,
+              "dazePct": 425.2,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2397.8,
+              "dazePct": 443.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2582.3,
+              "dazePct": 462.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2766.8,
+              "dazePct": 480.8,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 2951.3,
+              "dazePct": 499.3,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3135.8,
+              "dazePct": 517.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3320.3,
+              "dazePct": 536.4,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3504.8,
+              "dazePct": 554.9,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3689.3,
+              "dazePct": 573.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 3873.8,
+              "dazePct": 592,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4058.3,
+              "dazePct": 610.5,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4242.8,
+              "dazePct": 629.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4427.3,
+              "dazePct": 647.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4611.8,
+              "dazePct": 666.1,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 4796.3,
+              "dazePct": 684.6,
+              "scaling": "atk",
+              "element": "physical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 18.7%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.187,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 18.7%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "A",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 21.8%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.218,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 21.8%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "B",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 25%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.25,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 25%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "C",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 28.1%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.281,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 28.1%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "D",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 31.2%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.312,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 31.2%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "E",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 34.3%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.34299999999999997,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 34.3%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      },
+      {
+        "level": "F",
+        "description": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 37.5%.",
+        "effects": [
+          {
+            "stat": "dmgBonus",
+            "value": 0.375,
+            "condition": "After holding or tapping repeatedly, when Corin unleashes a continuous extended slash with her Chainsaw, the skill's DMG increases by 37.5%.",
+            "appliesTo": "all",
+            "scope": "self",
+            "inCombatOnly": true,
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "name": "Core Passive: Hyperfocus",
+    "additionalAbility": {
+      "name": "Additional Ability: Cleanup Assistance",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nCorin deals 35% more DMG to Stunned enemies."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Open Trauma",
+      "description": "When Corin's Chain Attack or Ultimate hits an enemy, her DMG against the target increases by 12% for 15s.",
+      "effects": [
+        {
+          "stat": "dmgBonus",
+          "value": 0.12,
+          "condition": "When Corin's Chain Attack or Ultimate hits an enemy, her DMG against the target increases by 12% for 15s.",
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Atomic Smash",
+      "description": "When Corin's EX Special Attack, Chain Attack or Ultimate hits an enemy, the target's Physical RES is reduced by 0.5%, stacking up to 20 times and lasting 5s. The duration of each stack is calculated separately.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "Amateur Maid",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Battlefield Retainer",
+      "description": "When Corin uses a Quick Assist, Defensive Assist, or Chain Attack, she recovers 7.2 Energy. This effect can trigger once every 16s.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Special Ops Maid",
+      "description": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Accumulated Release",
+      "description": "When Corin's extended slash hits an enemy, she obtains a stack of Charge (max 40 stacks).\nDuring a Dodge Counter, Special Attack, EX Special Attack, Quick Assist, or Assist Follow-Up, when her chainsaw detonation hits an enemy, consumes all stacks of Charge. Each stack consumed causes the attack to deal an additional 3% of ATK as DMG.",
+      "effects": []
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "corin",
+  "gameId": 1061,
+  "nameKo": "코린",
+  "nameEn": "Corin",
+  "rarity": "A",
+  "attribute": "physical",
+  "specialty": "attack",
+  "stats": {
+    "base": {
+      "hp": 561,
+      "atk": 116,
+      "impact": 93,
+      "def": 49,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 96,
+      "anomalyMastery": 93
+    },
+    "growth": {
+      "hp": 76.1177,
+      "atk": 6.9346,
+      "def": 6.5864
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 385,
+        "atk": 41,
+        "def": 33
+      },
+      {
+        "hp": 770,
+        "atk": 83,
+        "def": 67
+      },
+      {
+        "hp": 1155,
+        "atk": 124,
+        "def": 100
+      },
+      {
+        "hp": 1540,
+        "atk": 166,
+        "def": 133
+      },
+      {
+        "hp": 1925,
+        "atk": 207,
+        "def": 167
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "critDmg": 0
+      },
+      {
+        "atk": 0,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.096
+      },
+      {
+        "atk": 25,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.192
+      },
+      {
+        "atk": 50,
+        "critDmg": 0.288
+      },
+      {
+        "atk": 75,
+        "critDmg": 0.288
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle09.png"
+}

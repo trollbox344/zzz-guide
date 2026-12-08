@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "king-of-the-summit",
+  "gameId": 33200,
+  "nameKo": "산림의 왕",
+  "nameEn": "King of the Summit",
+  "twoPiece": [],
+  "fourPiece": {
+    "description": "When the equipper is a Stun character and uses an EX Special Attack or Chain Attack, increases CRIT DMG of all squad members by 15%, and when the equipper's CRIT Rate is more than or equal to 50%, further increases CRIT DMG by 15%, lasting 15s. Repeated triggers reset the duration. Passive effects of the same name do not stack.",
+    "effects": [
+      {
+        "stat": "critDmg",
+        "value": 0.15,
+        "condition": "When the equipper is a Stun character and uses an EX Special Attack or Chain Attack, increases CRIT DMG of all squad members by 15%, and when the equipper's CRIT Rate is more than or equal to 50%, further increases CRIT DMG by 15%, lasting 15s.",
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      },
+      {
+        "stat": "critDmg",
+        "value": 0.15,
+        "condition": "When the equipper is a Stun character and uses an EX Special Attack or Chain Attack, increases CRIT DMG of all squad members by 15%, and when the equipper's CRIT Rate is more than or equal to 50%, further increases CRIT DMG by 15%, lasting 15s.",
+        "appliesTo": "all",
+        "scope": "team",
+        "inCombatOnly": true,
+        "auto": true
+      }
+    ]
+  },
+  "icon": "/ui/zzz/SuitKingoftheSummit.png"
+}

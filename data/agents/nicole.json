@@ -1,0 +1,3421 @@
+{
+  "skills": [
+    {
+      "id": "basic-attack-cunning-combo",
+      "type": "basic",
+      "name": "Basic Attack: Cunning Combo",
+      "description": "Press to activate:\nUnleashes up to 3 strikes, dealing Physical DMG.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 47.9,
+              "dazePct": 26.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 44.3,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 133.3,
+              "dazePct": 111.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 52.4,
+              "dazePct": 27.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 48.400000000000006,
+              "dazePct": 37.699999999999996,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 145.4,
+              "dazePct": 116.39999999999999,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 56.8,
+              "dazePct": 28.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 52.599999999999994,
+              "dazePct": 39.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 157.6,
+              "dazePct": 121.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 61.2,
+              "dazePct": 30.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 56.7,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 169.7,
+              "dazePct": 126.60000000000001,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 65.7,
+              "dazePct": 31.400000000000002,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 60.8,
+              "dazePct": 42.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 181.8,
+              "dazePct": 131.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 70.1,
+              "dazePct": 32.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 65,
+              "dazePct": 44.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 193.9,
+              "dazePct": 136.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 74.5,
+              "dazePct": 33.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 69.1,
+              "dazePct": 46.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 206,
+              "dazePct": 142,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 79,
+              "dazePct": 35.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 73.2,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 218.20000000000002,
+              "dazePct": 147.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 83.4,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 77.3,
+              "dazePct": 49.800000000000004,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 230.29999999999998,
+              "dazePct": 152.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 87.8,
+              "dazePct": 37.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 81.4,
+              "dazePct": 51.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 242.4,
+              "dazePct": 157.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 92.30000000000001,
+              "dazePct": 38.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 85.6,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 254.5,
+              "dazePct": 162.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 96.7,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 89.69999999999999,
+              "dazePct": 54.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 266.6,
+              "dazePct": 167.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 101.1,
+              "dazePct": 41.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 93.80000000000001,
+              "dazePct": 56.599999999999994,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 278.79999999999995,
+              "dazePct": 172.70000000000002,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 105.6,
+              "dazePct": 42.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 98,
+              "dazePct": 58.400000000000006,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 290.9,
+              "dazePct": 177.79999999999998,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 110,
+              "dazePct": 43.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 102.1,
+              "dazePct": 60.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 303,
+              "dazePct": 182.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-Hit (% + %*3)",
+              "dmgPct": 114.4,
+              "dazePct": 45,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-Hit (% + %*4)",
+              "dmgPct": 106.19999999999999,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-Hit (% + %*20)",
+              "dmgPct": 315.1,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-attack-do-as-i-please",
+      "type": "basic",
+      "name": "Basic Attack: Do As I Please",
+      "description": "After using a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, and her Basic Attack and Dash Attack are enhanced, increasing the power of her bullets.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 47.9,
+              "dazePct": 26.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 44.3,
+              "dazePct": 35.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 133.3,
+              "dazePct": 111.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 52.3,
+              "dazePct": 27.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 48.400000000000006,
+              "dazePct": 37.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 145.4,
+              "dazePct": 116.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 56.7,
+              "dazePct": 28.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 52.5,
+              "dazePct": 39.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 157.5,
+              "dazePct": 121.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 61.2,
+              "dazePct": 30.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 56.7,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 169.6,
+              "dazePct": 126.60000000000001,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 65.6,
+              "dazePct": 31.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 60.8,
+              "dazePct": 42.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 181.8,
+              "dazePct": 131.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 70,
+              "dazePct": 32.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 64.89999999999999,
+              "dazePct": 44.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 193.9,
+              "dazePct": 136.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 74.5,
+              "dazePct": 33.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 69,
+              "dazePct": 46.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 206,
+              "dazePct": 141.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 78.89999999999999,
+              "dazePct": 35,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 73.2,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 218.1,
+              "dazePct": 147,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 83.3,
+              "dazePct": 36.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 77.3,
+              "dazePct": 49.75,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 230.2,
+              "dazePct": 152.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 87.8,
+              "dazePct": 37.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 81.4,
+              "dazePct": 51.400000000000006,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 242.4,
+              "dazePct": 157.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 92.2,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 85.5,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 254.5,
+              "dazePct": 162.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 96.6,
+              "dazePct": 40,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 89.69999999999999,
+              "dazePct": 54.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 266.6,
+              "dazePct": 167.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 101,
+              "dazePct": 41.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 93.80000000000001,
+              "dazePct": 56.599999999999994,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 278.7,
+              "dazePct": 172.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 105.5,
+              "dazePct": 42.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 97.9,
+              "dazePct": 58.300000000000004,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 290.8,
+              "dazePct": 177.79999999999998,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 109.9,
+              "dazePct": 43.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 102,
+              "dazePct": 60.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 303,
+              "dazePct": 182.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "1st-move (% + %*2)",
+              "dmgPct": 114.30000000000001,
+              "dazePct": 44.91,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "2nd-move (% + %*4)",
+              "dmgPct": 106.19999999999999,
+              "dazePct": 61.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "3rd-move (% + %*20)",
+              "dmgPct": 315.1,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-speed-demon",
+      "type": "dodge",
+      "name": "Dodge: Speed Demon",
+      "description": "Press to activate:\nA rapid dodge.\nCharacter is invulnerable while using this skill.\nDrag the joystick to dodge, then hold down to reload while dodging, enhancing Basic Attacks and Dash Attacks up to 8 times.",
+      "levels": []
+    },
+    {
+      "id": "dash-attack-jack-in-the-box",
+      "type": "dodge",
+      "name": "Dash Attack: Jack in the Box",
+      "description": "When dragging the (stick/joystick) during a dodge, press :\nDashes in the target direction and strikes nearby enemies, dealing Physical DMG.\nWhen not dragging the (stick/joystick) during a dodge, press :\nVaults backward and launches a ranged strike against enemies in front, dealing Physical DMG.\nAutomatically reloads after the attack to enhance her Basic Attack and Dash Attack, up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 50.2,
+              "dazePct": 32.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 60,
+              "dazePct": 60,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 54.8,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 65.5,
+              "dazePct": 62.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 59.4,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 71,
+              "dazePct": 65.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 64.1,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 76.5,
+              "dazePct": 68.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 68.7,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 82,
+              "dazePct": 71.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 73.3,
+              "dazePct": 40.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 87.5,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 77.9,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 93,
+              "dazePct": 76.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 82.5,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 98.5,
+              "dazePct": 79.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 87.19999999999999,
+              "dazePct": 44.900000000000006,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 104,
+              "dazePct": 82.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 91.80000000000001,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 109.5,
+              "dazePct": 85.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 96.4,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 115,
+              "dazePct": 88,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 101,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 120.5,
+              "dazePct": 90.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 105.69999999999999,
+              "dazePct": 51.199999999999996,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 126,
+              "dazePct": 93.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 110.3,
+              "dazePct": 52.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 131.5,
+              "dazePct": 96.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 114.9,
+              "dazePct": 54.300000000000004,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 137,
+              "dazePct": 99.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 119.5,
+              "dazePct": 55.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Backward Vault",
+              "dmgPct": 142.5,
+              "dazePct": 102,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dash-attack-do-as-i-please",
+      "type": "dodge",
+      "name": "Dash Attack: Do As I Please",
+      "description": "After using a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, and her Basic Attack and Dash Attack are enhanced, increasing the power of her bullets.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 50.2,
+              "dazePct": 32.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 54.8,
+              "dazePct": 34,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 59.4,
+              "dazePct": 35.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 64.1,
+              "dazePct": 37.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 68.7,
+              "dazePct": 38.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 73.3,
+              "dazePct": 40.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 77.9,
+              "dazePct": 41.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 82.5,
+              "dazePct": 43.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 87.19999999999999,
+              "dazePct": 44.900000000000006,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 91.80000000000001,
+              "dazePct": 46.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 96.4,
+              "dazePct": 48,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 101,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 105.69999999999999,
+              "dazePct": 51.199999999999996,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 110.3,
+              "dazePct": 52.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 114.9,
+              "dazePct": 54.300000000000004,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Forward Dash (% + %*13)",
+              "dmgPct": 119.5,
+              "dazePct": 55.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge-counter-diverted-bombard",
+      "type": "dodge",
+      "name": "Dodge Counter: Diverted Bombard",
+      "description": "Press during a Perfect Dodge to activate:\nDodge backwards and sends a ranged strike at enemies in front Ether DMG.\nCharacter is invulnerable while using this skill.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 182.4,
+              "dazePct": 163.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 199,
+              "dazePct": 171,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 215.6,
+              "dazePct": 178.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 232.2,
+              "dazePct": 186.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 248.8,
+              "dazePct": 193.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 265.4,
+              "dazePct": 201.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 282,
+              "dazePct": 209,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 298.6,
+              "dazePct": 216.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 315.2,
+              "dazePct": 224.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 331.8,
+              "dazePct": 231.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 348.4,
+              "dazePct": 239.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 365,
+              "dazePct": 247,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 381.6,
+              "dazePct": 254.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 398.2,
+              "dazePct": 262.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 414.8,
+              "dazePct": 269.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 431.4,
+              "dazePct": 277.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-assist-emergency-bombard",
+      "type": "assist",
+      "name": "Quick Assist: Emergency Bombard",
+      "description": "When the on-field character is launched, press to activate:\nDodge backwards and sends a ranged strike at enemies in front Ether DMG.\nCharacter is invulnerable while using this skill.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 63.4,
+              "dazePct": 63.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.2,
+              "dazePct": 66.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 75,
+              "dazePct": 69.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 80.8,
+              "dazePct": 72.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86.6,
+              "dazePct": 75.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 92.4,
+              "dazePct": 78.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 98.2,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 104,
+              "dazePct": 84.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 109.8,
+              "dazePct": 87.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 115.6,
+              "dazePct": 90.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 121.4,
+              "dazePct": 93.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 127.2,
+              "dazePct": 96.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 133,
+              "dazePct": 99.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 138.8,
+              "dazePct": 102.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 144.6,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 150.4,
+              "dazePct": 108.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensive-assist-the-hare-strikes-back",
+      "type": "assist",
+      "name": "Defensive Assist: The Hare Strikes Back!",
+      "description": "When the on-field character is about to be attacked, press to activate:\nDodge backwards and sends a ranged strike at enemies in front Ether DMG.\nCharacter is invulnerable while using this skill.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": []
+    },
+    {
+      "id": "assist-follow-up-window-of-opportunity",
+      "type": "assist",
+      "name": "Assist Follow-Up: Window of Opportunity",
+      "description": "When the on-field character is launched, press to activate:\nDodge backwards and sends a ranged strike at enemies in front, dealing Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 377.1,
+              "dazePct": 330.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 411.4,
+              "dazePct": 345.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 445.7,
+              "dazePct": 360.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 480,
+              "dazePct": 375.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 514.3,
+              "dazePct": 390.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 548.6,
+              "dazePct": 405.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 582.9,
+              "dazePct": 420.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 617.2,
+              "dazePct": 436,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 651.5,
+              "dazePct": 451.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 685.8,
+              "dazePct": 466.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 720.1,
+              "dazePct": 481.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 754.4,
+              "dazePct": 496.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 788.7,
+              "dazePct": 511.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 823,
+              "dazePct": 526.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 857.3,
+              "dazePct": 541.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 891.6,
+              "dazePct": 556.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-attack-sugarcoated-bullet",
+      "type": "special",
+      "name": "Special Attack: Sugarcoated Bullet",
+      "description": "Press to launch this attack.\nUnleashes a ranged attack against enemies in front, dealing Ether DMG.\nAnti-Interrupt level is increased while using this skill.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 50,
+              "dazePct": 52.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 52.4,
+              "dazePct": 57.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 54.8,
+              "dazePct": 62.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 57.2,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 59.6,
+              "dazePct": 71.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 62,
+              "dazePct": 76.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 64.4,
+              "dazePct": 81.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 66.8,
+              "dazePct": 86.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 69.2,
+              "dazePct": 91,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 71.6,
+              "dazePct": 95.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 74,
+              "dazePct": 100.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 76.4,
+              "dazePct": 105.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 78.8,
+              "dazePct": 110.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 81.2,
+              "dazePct": 115,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 83.6,
+              "dazePct": 119.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Hit",
+              "dmgPct": 86,
+              "dazePct": 124.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-special-attack-stuffed-sugarcoated-bullet",
+      "type": "exSpecial",
+      "name": "EX Special Attack: Stuffed Sugarcoated Bullet",
+      "description": "With enough Energy, press to activate:\nA powerful ranged strike, generating an energy field that pulls enemies towards its center to deal Ether DMG.\nHold down to charge up this attack, during which a small energy field is generated at the muzzle as Energy is consumed, dealing bonus DMG to enemies nearby.\nCharacter is invulnerable while using this skill.\nA Quick Assist is triggered when this skill hits an enemy.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 215,
+              "dazePct": 179.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 215,
+              "dazePct": 179.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 387,
+              "dazePct": 323.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 234.6,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 234.6,
+              "dazePct": 188,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 422.2,
+              "dazePct": 338.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 254.2,
+              "dazePct": 196.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 254.2,
+              "dazePct": 196.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 457.4,
+              "dazePct": 353.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 273.8,
+              "dazePct": 204.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 273.8,
+              "dazePct": 204.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 492.6,
+              "dazePct": 368,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 293.4,
+              "dazePct": 212.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 293.4,
+              "dazePct": 212.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 527.8,
+              "dazePct": 382.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 313,
+              "dazePct": 220.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 313,
+              "dazePct": 220.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 563,
+              "dazePct": 397.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 332.6,
+              "dazePct": 229,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 332.6,
+              "dazePct": 229,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 598.2,
+              "dazePct": 412.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 352.2,
+              "dazePct": 237.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 352.2,
+              "dazePct": 237.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 633.4,
+              "dazePct": 427.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 371.8,
+              "dazePct": 245.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 371.8,
+              "dazePct": 245.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 668.6,
+              "dazePct": 442,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 391.4,
+              "dazePct": 253.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 391.4,
+              "dazePct": 253.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 703.8,
+              "dazePct": 456.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 411,
+              "dazePct": 261.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 411,
+              "dazePct": 261.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 739,
+              "dazePct": 471.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 430.6,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 430.6,
+              "dazePct": 270,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 774.2,
+              "dazePct": 486.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 450.2,
+              "dazePct": 278.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 450.2,
+              "dazePct": 278.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 809.4,
+              "dazePct": 501.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 469.8,
+              "dazePct": 286.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 469.8,
+              "dazePct": 286.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 844.6,
+              "dazePct": 516,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 489.4,
+              "dazePct": 294.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 489.4,
+              "dazePct": 294.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 879.8,
+              "dazePct": 530.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Charged Attack",
+              "dmgPct": 509,
+              "dazePct": 302.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Bombard",
+              "dmgPct": 509,
+              "dazePct": 302.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 915,
+              "dazePct": 545.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-attack-ether-shellacking",
+      "type": "chain",
+      "name": "Chain Attack: Ether Shellacking",
+      "description": "When a Chain Attack is triggered, select the character to activate:\nUnleashes a powerful ranged strike at enemies in a small area, generating an energy field that pulls enemies towards its center to deal Ether DMG.\nCharacter is invulnerable while using this skill.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 209.6,
+              "dazePct": 50,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 283,
+              "dazePct": 67.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 228.8,
+              "dazePct": 52.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 308.8,
+              "dazePct": 70.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 248,
+              "dazePct": 54.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 334.6,
+              "dazePct": 73.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 267.2,
+              "dazePct": 57.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 360.4,
+              "dazePct": 76.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 286.4,
+              "dazePct": 59.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 386.2,
+              "dazePct": 79.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 305.6,
+              "dazePct": 62,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 412,
+              "dazePct": 83,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 324.8,
+              "dazePct": 64.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 437.8,
+              "dazePct": 86.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 344,
+              "dazePct": 66.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 463.6,
+              "dazePct": 89.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 363.2,
+              "dazePct": 69.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 489.4,
+              "dazePct": 92.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 382.4,
+              "dazePct": 71.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 515.2,
+              "dazePct": 95.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 401.6,
+              "dazePct": 74,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 541,
+              "dazePct": 98.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 420.8,
+              "dazePct": 76.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 566.8,
+              "dazePct": 101.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 440,
+              "dazePct": 78.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 592.6,
+              "dazePct": 104.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 459.2,
+              "dazePct": 81.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 618.4,
+              "dazePct": 107.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 478.4,
+              "dazePct": 83.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 644.2,
+              "dazePct": 110.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 497.6,
+              "dazePct": 86,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 670,
+              "dazePct": 114,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate-ether-grenade",
+      "type": "ultimate",
+      "name": "Ultimate: Ether Grenade",
+      "description": "When Decibel Rating is at Maximum, press to activate:\nUnleashes a powerful ranged strike at enemies in a small area, generating an energy field that pulls enemies towards its center to deal Ether DMG.\nWhen using this skill, other squad members recover 10 Energy.\nThe next character to switch in gains an additional 20 energy\nCharacter is invulnerable while using this skill.\nA Quick Assist is triggered when this skill hits an enemy.\nAutomatically reloads after the attack to enhance Basic Attack and Dash Attack up to 8 times.",
+      "levels": [
+        {
+          "level": 1,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 646.8,
+              "dazePct": 36,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 873.2,
+              "dazePct": 48.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 705.6,
+              "dazePct": 37.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 952.6,
+              "dazePct": 50.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 764.4,
+              "dazePct": 39.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1032,
+              "dazePct": 53.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 823.2,
+              "dazePct": 41.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1111.4,
+              "dazePct": 55.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 882,
+              "dazePct": 42.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1190.8,
+              "dazePct": 57.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 940.8,
+              "dazePct": 44.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1270.2,
+              "dazePct": 60.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 999.6,
+              "dazePct": 46.2,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1349.6,
+              "dazePct": 62.4,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1058.4,
+              "dazePct": 47.9,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1429,
+              "dazePct": 64.7,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1117.2,
+              "dazePct": 49.6,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1508.4,
+              "dazePct": 67,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1176,
+              "dazePct": 51.3,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1587.8,
+              "dazePct": 69.3,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1234.8,
+              "dazePct": 53,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1667.2,
+              "dazePct": 71.6,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1293.6,
+              "dazePct": 54.7,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1746.6,
+              "dazePct": 73.9,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1352.4,
+              "dazePct": 56.4,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1826,
+              "dazePct": 76.2,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1411.2,
+              "dazePct": 58.1,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1905.4,
+              "dazePct": 78.5,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1470,
+              "dazePct": 59.8,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 1984.8,
+              "dazePct": 80.8,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "multipliers": [
+            {
+              "label": "Bombard",
+              "dmgPct": 1528.8,
+              "dazePct": 61.5,
+              "scaling": "atk",
+              "element": "ether"
+            },
+            {
+              "label": "Energy Field",
+              "dmgPct": 2064.2,
+              "dazePct": 83.1,
+              "scaling": "atk",
+              "element": "ether"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coreSkill": {
+    "levels": [
+      {
+        "level": "0",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 20% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "A",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 25% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "B",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 30% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "C",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 34% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "D",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 36% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "E",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 38% for 3.5s.",
+        "effects": []
+      },
+      {
+        "level": "F",
+        "description": "After hitting an enemy with a Special Attack, EX Special Attack, Chain Attack, or Ultimate, Nicole can reload, enhance her Basic Attack and Dash Attack. When her enhanced bullets or Energy Field hits an enemy, the target's DEF is reduced by 40% for 3.5s.",
+        "effects": []
+      }
+    ],
+    "name": "Core Passive: Mechanical Case",
+    "additionalAbility": {
+      "name": "Additional Ability: Hare of Many Burrows",
+      "description": "When another character in your squad shares the same Attribute or Faction:\nWhen Nicole's Core Passive: Mechanical Case applies a debuff to an enemy, all units deal 25% more Ether DMG to the target for 3.5s."
+    }
+  },
+  "mindscapes": [
+    {
+      "rank": 1,
+      "name": "Supercharged Bomb",
+      "description": "The DMG and the Anomaly Buildup inflicted by Nicole's EX Special Attack increases by 16%. For each additional 0.1s of charging when Nicole activates her EX Special Attack, the duration of the energy field created at the target location increases by 0.15s.",
+      "effects": []
+    },
+    {
+      "rank": 2,
+      "name": "Charging Device",
+      "description": "Nicole recovers 5 Energy when Core Passive: Mechanical Case's debuff is triggered. This effect can trigger once every 15s.",
+      "effects": []
+    },
+    {
+      "rank": 3,
+      "name": "A Hare's Cunning",
+      "description": "Basic Attack, Dodge, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 4,
+      "name": "Field Expansion",
+      "description": "When Nicole uses her EX Special Attack, Chain Attack, or Ultimate, the diameter of the energy field generated at the target location is increased by 3m.",
+      "effects": []
+    },
+    {
+      "rank": 5,
+      "name": "Industry Star",
+      "description": "Basic Attack, Dodge, Special Attack, and Chain Attack Lv. +2",
+      "effects": []
+    },
+    {
+      "rank": 6,
+      "name": "Corrupting Energy Field",
+      "description": "When Nicole's energy fields deal DMG to an enemy, all units' CRIT Rate against that enemy increases by 1.5%, stacking up to 10 times, and lasting 12s. The duration of each stack is calculated separately.",
+      "effects": [
+        {
+          "stat": "critRate",
+          "value": 0.015,
+          "condition": "When Nicole's energy fields deal DMG to an enemy, all units' CRIT Rate against that enemy increases by 1.5%, stacking up to 10 times, and lasting 12s.",
+          "stacks": {
+            "max": 10,
+            "default": 10
+          },
+          "appliesTo": "all",
+          "scope": "self",
+          "inCombatOnly": true,
+          "auto": true
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "synergyAgents": [],
+  "meta": {
+    "source": [
+      "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/"
+    ],
+    "gameVersion": "3.4",
+    "updatedAt": "2026-12-05",
+    "verified": false
+  },
+  "id": "nicole",
+  "gameId": 1031,
+  "nameKo": "니콜",
+  "nameEn": "Nicole",
+  "rarity": "A",
+  "attribute": "ether",
+  "specialty": "support",
+  "stats": {
+    "base": {
+      "hp": 655,
+      "atk": 93,
+      "impact": 88,
+      "def": 50,
+      "critRate": 0.05,
+      "critDmg": 0.5,
+      "penRatio": 0,
+      "energyRegen": 1.2,
+      "anomalyProficiency": 93,
+      "anomalyMastery": 90
+    },
+    "growth": {
+      "hp": 88.8787,
+      "atk": 5.3249,
+      "def": 6.7901
+    },
+    "promotion": [
+      {
+        "hp": 0,
+        "atk": 0,
+        "def": 0
+      },
+      {
+        "hp": 449,
+        "atk": 33,
+        "def": 34
+      },
+      {
+        "hp": 899,
+        "atk": 67,
+        "def": 69
+      },
+      {
+        "hp": 1348,
+        "atk": 100,
+        "def": 103
+      },
+      {
+        "hp": 1798,
+        "atk": 133,
+        "def": 137
+      },
+      {
+        "hp": 2247,
+        "atk": 167,
+        "def": 172
+      }
+    ],
+    "core": [
+      {
+        "atk": 0,
+        "energyRegen": 0
+      },
+      {
+        "atk": 0,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.12
+      },
+      {
+        "atk": 25,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.24
+      },
+      {
+        "atk": 50,
+        "energyRegen": 0.36
+      },
+      {
+        "atk": 75,
+        "energyRegen": 0.36
+      }
+    ]
+  },
+  "icon": "/ui/zzz/IconRoleCircle12.png"
+}
